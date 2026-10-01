@@ -36,6 +36,7 @@
             <a href="solutions.html#consulting">Consulting Services</a>
             <a href="solutions.html#outsourcing">Outsourcing &amp; Contracting</a>
             <a href="solutions.html#custom-software">Custom Software Development</a>
+            <a href="cmms.html">CMMS Platform</a>
           </div>
         </div>
 
@@ -54,7 +55,7 @@
   </header>
 
   <!-- ================= HERO ================= -->
-  <section class="hero">
+  <section class="hero hero--home">
     <span class="hero__blob hero__blob--1" aria-hidden="true"></span>
     <span class="hero__blob hero__blob--2" aria-hidden="true"></span>
     <div class="container hero__grid">
@@ -70,21 +71,6 @@
         <div class="hero__actions">
           <a href="contact.html" class="btn btn--accent">Contact Us Today</a>
           <a href="solutions.html" class="btn btn--ghost">Explore Solutions</a>
-        </div>
-
-        <div class="hero__stats">
-          <div>
-            <div class="stat__num" data-count="24" data-suffix="/7">0</div>
-            <div class="stat__label">Monitoring &amp; Support</div>
-          </div>
-          <div>
-            <div class="stat__num" data-count="6" data-suffix="+">0</div>
-            <div class="stat__label">Core Service Lines</div>
-          </div>
-          <div>
-            <div class="stat__num" data-count="100" data-suffix="%">0</div>
-            <div class="stat__label">Client-Focused Delivery</div>
-          </div>
         </div>
       </div>
 
@@ -127,24 +113,24 @@
   </section>
 
   <!-- ================= STATS BAND ================= -->
-  <section class="section">
+  <section class="home-stats" aria-label="CraniumIT at a glance">
     <div class="container">
-      <div class="stats-band">
-        <div class="stat-card reveal reveal--zoom">
-          <div class="stat-card__num" data-count="20" data-suffix="+">0</div>
+      <div class="home-stats__panel">
+        <div class="home-stat">
+          <div class="stat-card__num" data-count="20" data-suffix="+">20+</div>
           <div class="stat-card__label">Years of combined expertise</div>
         </div>
-        <div class="stat-card reveal reveal--zoom">
-          <div class="stat-card__num" data-count="3" data-suffix="">0</div>
+        <div class="home-stat">
+          <div class="stat-card__num" data-count="3" data-suffix="">3</div>
           <div class="stat-card__label">Global offices — India, UAE &amp; USA</div>
         </div>
-        <div class="stat-card reveal reveal--zoom">
-          <div class="stat-card__num" data-count="24" data-suffix="/7">0</div>
+        <div class="home-stat">
+          <div class="stat-card__num" data-count="24" data-suffix="/7">24/7</div>
           <div class="stat-card__label">Monitoring &amp; incident response</div>
         </div>
-        <div class="stat-card reveal reveal--zoom">
-          <div class="stat-card__num" data-count="100" data-suffix="%">0</div>
-          <div class="stat-card__label">Client-focused delivery</div>
+        <div class="home-stat">
+          <div class="stat-card__num" data-count="6" data-suffix="">6</div>
+          <div class="stat-card__label">Core service lines</div>
         </div>
       </div>
     </div>
@@ -195,78 +181,94 @@
   <!-- ================= SERVICES ================= -->
   <section class="section" id="solutions">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our Expertise</span>
-        <h2>Solutions we offer</h2>
-        <p>End-to-end technology services designed to protect, modernize and grow your business.</p>
+      <div class="home-solutions">
+        <div class="home-solutions__intro reveal">
+          <h2>Solutions built to protect, modernize and grow</h2>
+          <p>
+            End-to-end technology services — from securing what you have to building
+            what comes next — delivered by one accountable partner.
+          </p>
+          <a href="solutions.html" class="btn btn--primary">Explore all solutions</a>
+        </div>
+
+        <div class="home-services">
+          <a class="home-service reveal" href="solutions.html#cybersecurity">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+            </span>
+            <h3>Cyber Security</h3>
+            <p>Advanced protection against cyber threats, and cybersecurity compliance services.</p>
+          </a>
+
+          <a class="home-service reveal" href="solutions.html#project-implementation">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+            </span>
+            <h3>Project Implementation</h3>
+            <p>Seamless execution of IT projects for efficiency and success.</p>
+          </a>
+
+          <a class="home-service reveal" href="solutions.html#it-infrastructure">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+            </span>
+            <h3>IT Infrastructure</h3>
+            <p>Scalable, secure, and high-performance IT frameworks.</p>
+          </a>
+
+          <a class="home-service reveal" href="solutions.html#consulting">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            </span>
+            <h3>Consulting Services</h3>
+            <p>Expert guidance to optimize IT investments.</p>
+          </a>
+
+          <a class="home-service reveal" href="solutions.html#outsourcing">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+            </span>
+            <h3>Outsourcing &amp; Contracting</h3>
+            <p>Access elite IT talent to scale operations.</p>
+          </a>
+
+          <a class="home-service reveal" href="solutions.html#custom-software">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+            </span>
+            <h3>Custom Software Development</h3>
+            <p>Bespoke solutions for unique business needs.</p>
+          </a>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="grid grid-3">
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
-          </span>
-          <h3>Cyber Security</h3>
-          <p>Advanced protection against cyber threats, and cybersecurity compliance services.</p>
-          <a class="card__link" href="solutions.html#cybersecurity">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
-          </span>
-          <h3>Project Implementation</h3>
-          <p>Seamless execution of IT projects for efficiency and success.</p>
-          <a class="card__link" href="solutions.html#project-implementation">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
-          </span>
-          <h3>IT Infrastructure</h3>
-          <p>Scalable, secure, and high-performance IT frameworks.</p>
-          <a class="card__link" href="solutions.html#it-infrastructure">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-          </span>
-          <h3>Consulting Services</h3>
-          <p>Expert guidance to optimize IT investments.</p>
-          <a class="card__link" href="solutions.html#consulting">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
-          </span>
-          <h3>Outsourcing &amp; Contracting</h3>
-          <p>Access elite IT talent to scale operations.</p>
-          <a class="card__link" href="solutions.html#outsourcing">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
-          </span>
-          <h3>Custom Software Development</h3>
-          <p>Bespoke solutions for unique business needs.</p>
-          <a class="card__link" href="solutions.html#custom-software">Learn more
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </article>
+  <!-- ================= PRODUCT SPOTLIGHT: CMMS ================= -->
+  <section class="section band-dark">
+    <div class="container spotlight">
+      <div class="reveal reveal--left">
+        <span class="eyebrow">Product Spotlight</span>
+        <h2>CMMS for healthcare &amp; biomedical engineering</h2>
+        <p>
+          Our maintenance management platform keeps medical devices and hospital
+          facilities safe, compliant and available — from calibration and recalls
+          to work orders, spare parts and audit-ready reports.
+        </p>
+        <a href="cmms.html" class="btn btn--accent">Discover the CMMS</a>
+      </div>
+      <div class="reveal reveal--right">
+        <ul class="feature-list">
+          <li><span class="tick">&#10003;</span> Preventive maintenance and calibration schedules</li>
+          <li><span class="tick">&#10003;</span> UDI, recall and electrical safety tracking</li>
+          <li><span class="tick">&#10003;</span> Smart technician assignment and mobile app</li>
+          <li><span class="tick">&#10003;</span> Downtime, cost and compliance reporting</li>
+        </ul>
+        <div class="sector__tags">
+          <span>Hospitals</span>
+          <span>Clinical Engineering</span>
+          <span>Facilities</span>
+        </div>
       </div>
     </div>
   </section>
@@ -318,33 +320,41 @@
   <!-- ================= WHY CHOOSE US ================= -->
   <section class="section">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Why Choose Us</span>
-        <h2>Our competitive advantages</h2>
-        <p>We prioritize innovation, expertise and proactive security so your business stays ahead.</p>
-      </div>
+      <div class="home-why reveal">
+        <div class="home-why__body">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2>Our competitive advantages</h2>
+          <p class="home-why__lead">We prioritize innovation, expertise and proactive security so your business stays ahead.</p>
 
-      <div class="grid grid-3">
-        <div class="advantage reveal">
-          <span class="advantage__num">01</span>
-          <div>
-            <h3>Vision-Driven Approach</h3>
-            <p>We prioritize innovation and strategic foresight to ensure businesses stay ahead.</p>
-          </div>
-        </div>
-        <div class="advantage reveal">
-          <span class="advantage__num">02</span>
-          <div>
-            <h3>Industry-Leading Expertise</h3>
-            <p>Decades of combined experience in IT consulting, cybersecurity, and digital transformation.</p>
-          </div>
-        </div>
-        <div class="advantage reveal">
-          <span class="advantage__num">03</span>
-          <div>
-            <h3>Proactive Support &amp; Security</h3>
-            <p>24/7 monitoring and rapid incident response to keep your business operational and secure.</p>
-          </div>
+          <ul class="home-why__list">
+            <li>
+              <span class="home-why__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <div>
+                <h3>Vision-Driven Approach</h3>
+                <p>We prioritize innovation and strategic foresight to ensure businesses stay ahead.</p>
+              </div>
+            </li>
+            <li>
+              <span class="home-why__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.2L7 22l5-3 5 3-1.2-8.8"/></svg>
+              </span>
+              <div>
+                <h3>Industry-Leading Expertise</h3>
+                <p>Decades of combined experience in IT consulting, cybersecurity, and digital transformation.</p>
+              </div>
+            </li>
+            <li>
+              <span class="home-why__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4l2 2"/></svg>
+              </span>
+              <div>
+                <h3>Proactive Support &amp; Security</h3>
+                <p>24/7 monitoring and rapid incident response to keep your business operational and secure.</p>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </div>
@@ -352,13 +362,15 @@
   <!-- ================= INDUSTRIES TEASER ================= -->
   <section class="section section--soft">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Who We Serve</span>
-        <h2>Industries we empower</h2>
-        <p>Tailored technology solutions for the sectors that drive our economy.</p>
+      <div class="home-head reveal">
+        <div>
+          <h2>Industries we empower</h2>
+          <p>Tailored technology solutions for the sectors that drive our economy.</p>
+        </div>
+        <a href="industries.html" class="btn btn--outline">View all industries</a>
       </div>
 
-      <div class="grid grid-4">
+      <div class="grid grid-3">
         <article class="industry reveal">
           <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l1.5-5.5A2 2 0 0 0 18.6 9H5.4a2 2 0 0 0-1.9 2.5L5 17z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>
@@ -407,17 +419,13 @@
           <p>Enhance the learning experience and improve operational efficiency.</p>
         </article>
       </div>
-
-      <div class="section-head" style="margin-top:40px;margin-bottom:0;">
-        <a href="industries.html" class="btn btn--outline">View all industries</a>
-      </div>
     </div>
   </section>
   <!-- ================= CLIENTS (dark band + marquee) ================= -->
   <section class="section band-dark">
     <div class="container">
       <div class="section-head section-head--light reveal">
-        <span class="eyebrow">Who We Serve</span>
+        <span class="eyebrow">Our Clients</span>
         <h2>Trusted by industry leaders</h2>
         <p>
           At CraniumIT, we assist businesses in understanding the in-depth features of
@@ -481,7 +489,6 @@
   <section class="section">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Client Voices</span>
         <h2>What our partners say</h2>
         <p>Long-term partnerships built on reliability, expertise and measurable results.</p>
       </div>
@@ -510,7 +517,7 @@
           </div>
         </article>
 
-        <article class="testimonial reveal">
+        <article class="testimonial testimonial--feature reveal">
           <span class="testimonial__quote" aria-hidden="true">&ldquo;</span>
           <div class="testimonial__stars" aria-label="5 out of 5 stars">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 1-5 5 1.5 7L12 18l-6.5 4L7 15l-5-5 7-1z"/></svg>
@@ -582,10 +589,10 @@
             digital operations with innovative, reliable and secure IT solutions.
           </p>
           <div class="socials">
-            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
-            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
-            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+            <a href="https://www.facebook.com/icranium" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
+            <a href="https://www.instagram.com/craniuminformationtechnology/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://x.com/craniumIT" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
+            <a href="https://www.linkedin.com/company/cranium-information-technology" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
           </div>
         </div>
 
@@ -608,6 +615,7 @@
             <li><a href="solutions.html#it-infrastructure">IT Infrastructure</a></li>
             <li><a href="solutions.html#consulting">Consulting Services</a></li>
             <li><a href="solutions.html#custom-software">Custom Software</a></li>
+            <li><a href="cmms.html">CMMS Platform</a></li>
           </ul>
         </div>
 

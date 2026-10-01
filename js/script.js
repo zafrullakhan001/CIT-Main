@@ -148,6 +148,11 @@
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      var honeypot = form.querySelector("[name='website']");
+      if (honeypot && honeypot.value) {
+        return;
+      }
+
       var alertBox = form.querySelector(".form-alert");
       var submitBtn = form.querySelector("button[type='submit']");
 
@@ -170,7 +175,7 @@
         form.reset();
         if (submitBtn) {
           submitBtn.disabled = false;
-          submitBtn.textContent = "Send Message";
+          submitBtn.textContent = "Send message";
         }
       }, 700);
     });

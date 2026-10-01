@@ -1145,7 +1145,7 @@ p { color: var(--ink-500); }
   display: block;
 }
 
-.header .logo__img { height: 38px; }
+.header .logo__img { height: 54px; }
 .footer .logo__img { height: 46px; }
 
 /* ---------- Section head variants ---------- */
@@ -1587,7 +1587,7 @@ p { color: var(--ink-500); }
   .process { grid-template-columns: 1fr; }
   .certs { gap: 20px; }
   .cert img { height: 74px; }
-  .header .logo__img { height: 30px; }
+  .header .logo__img { height: 42px; }
   .footer .logo__img { height: 38px; }
   .logo__img { height: 34px; }
 }
@@ -1631,6 +1631,43 @@ p { color: var(--ink-500); }
 .page-hero--industries { --hero-img: url("../assets/img/pages/feat-img-industries.jpg"); }
 .page-hero--contact { --hero-img: url("../assets/img/pages/feat-img-abstractface.jpg"); }
 .page-hero--solutions { --hero-img: url("../assets/img/bg/section-bkgnd-twisted-circle.jpg"); }
+.page-hero--cmms { --hero-img: url("../assets/img/industries/industry-healthcare.jpg"); }
+
+.page-hero .eyebrow {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent-400);
+}
+
+.page-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.text-link { color: var(--brand-500); font-weight: 600; }
+.text-link:hover { text-decoration: underline; }
+
+.sector__body .card__link + .card__link { margin-left: 22px; }
+
+/* ---------- Home: product spotlight ---------- */
+.spotlight {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: clamp(28px, 5vw, 60px);
+  align-items: center;
+}
+
+.spotlight h2 { color: var(--white); }
+.spotlight p { color: rgba(255, 255, 255, 0.72); margin: 16px 0 26px; font-size: 1.05rem; }
+.spotlight .eyebrow { background: rgba(255, 255, 255, 0.1); color: var(--accent-400); }
+.spotlight .sector__tags span { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.16); color: var(--white); }
+.spotlight .feature-list li { color: rgba(255, 255, 255, 0.85); }
+
+@media (max-width: 860px) {
+  .spotlight { grid-template-columns: 1fr; }
+}
 
 /* ---------- Client logos (white artwork on dark band) ---------- */
 .marquee__item img { opacity: 0.8; }
@@ -1681,7 +1718,7 @@ p { color: var(--ink-500); }
   margin-bottom: 20px;
   border-radius: calc(var(--radius) - 4px);
   overflow: hidden;
-  background: linear-gradient(135deg, var(--brand-500), var(--accent-500));
+  background: var(--bg-soft);
 }
 
 .team-card__photo img {
@@ -1734,6 +1771,7 @@ a.team-card__photo:focus-visible {
 
 .office__flag {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 7;
   object-fit: cover;
 }
@@ -1835,4 +1873,948 @@ a.team-card__photo:focus-visible {
   .media-frame--right::before { inset: 14px 10px -14px -10px; }
   .faq details p { padding-right: 0; }
 }
+
+
+/* ==========================================================================
+   V4 — SOLUTIONS PAGE UPLIFT
+   ========================================================================== */
+
+/* ---------- Overview: quick-jump anchor index ---------- */
+.sol-index {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.sol-index__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px 24px 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+    border-color 0.35s var(--ease);
+}
+
+.sol-index__card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand-400), var(--accent-400));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s var(--ease);
+}
+
+.sol-index__card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+  border-color: transparent;
+}
+
+.sol-index__card:hover::before { transform: scaleX(1); }
+
+.sol-index__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sol-index__card .card__icon { margin-bottom: 0; }
+
+.sol-index__card:hover .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.sol-index__num {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ink-300);
+}
+
+.sol-index__card h3 { font-size: 1.1rem; }
+.sol-index__card p { font-size: 0.9rem; }
+
+.sol-index__card .card__link { margin-top: auto; }
+.sol-index__card:hover .card__link { gap: 12px; }
+
+/* ---------- Solution detail cards (stacked) ---------- */
+.solutions-list { display: grid; gap: 30px; }
+
+.sol {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  scroll-margin-top: 110px;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.sol:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+.sol__aside {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 44px 38px;
+  background-color: var(--brand-900);
+  background-image:
+    linear-gradient(180deg, rgba(5, 11, 31, 0.92), rgba(7, 17, 44, 0.66)),
+    var(--sol-img, linear-gradient(160deg, var(--brand-800), var(--brand-700)));
+  background-position: center, center;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  color: var(--white);
+  overflow: hidden;
+}
+
+/* Per-solution CC0 photography (StockSnap) sits behind the dark panel gradient */
+#cybersecurity .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-cybersecurity.jpg");
+}
+#project-implementation .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-project.jpg");
+}
+#it-infrastructure .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-infrastructure.jpg");
+}
+#consulting .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-consulting.jpg");
+}
+#outsourcing .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-outsourcing.jpg");
+}
+#custom-software .sol__aside {
+  --sol-img: url("../assets/img/solutions/solutions-software.jpg");
+}
+
+.sol__aside::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.055) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 46px 46px;
+  -webkit-mask-image: radial-gradient(circle at 82% 18%, #000, transparent 72%);
+  mask-image: radial-gradient(circle at 82% 18%, #000, transparent 72%);
+  pointer-events: none;
+}
+
+.sol__aside > * { position: relative; z-index: 1; }
+
+.sol__index {
+  position: absolute;
+  top: 14px;
+  right: 26px;
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.09);
+  z-index: 0;
+}
+
+.sol__aside .card__icon {
+  width: 62px;
+  height: 62px;
+  margin-bottom: 0;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent-400);
+}
+
+.sol__aside .card__icon svg { width: 30px; height: 30px; }
+
+.sol__aside h2 {
+  color: var(--white);
+  font-size: clamp(1.5rem, 2.4vw, 1.85rem);
+}
+
+.sol__aside .eyebrow {
+  margin: 0;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--accent-400);
+  align-self: flex-start;
+}
+
+.sol__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 44px 40px;
+}
+
+.sol__body > p { font-size: 1rem; }
+
+.sol__tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.sol__tag {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--brand-500);
+  background: var(--bg-soft-2);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.sol__body .card__link { margin-top: 0; }
+
+/* ---------- V4 Responsive ---------- */
+@media (max-width: 1024px) {
+  .sol-index { grid-template-columns: repeat(2, 1fr); }
+  .sol { grid-template-columns: 1fr; }
+  .sol__aside { padding: 36px 34px 30px; }
+  .sol__body { padding: 34px 34px 38px; }
+}
+
+@media (max-width: 860px) {
+  .sol-index { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  .sol-index__card { padding: 22px 20px; }
+  .sol__aside { padding: 30px 24px 26px; }
+  .sol__body { padding: 28px 24px 32px; }
+  .sol__index { font-size: 2.9rem; top: 10px; right: 18px; }
+}
+
+
+/* ==========================================================================
+   V5 — CONTACT PAGE UPLIFT
+   ========================================================================== */
+
+/* ---------- Left column wrapper ---------- */
+.contact-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-self: start;
+}
+
+/* Stacked info cards (replaces inline spacing) */
+.info-stack { display: grid; gap: 18px; }
+
+/* Info card refinements */
+.info-card .card__icon { flex-shrink: 0; }
+
+.info-card:hover .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.flag-row a { font-weight: 600; color: var(--ink-700); }
+.flag-row a:hover { color: var(--brand-500); }
+
+/* ---------- Dark "urgent support" panel ---------- */
+.support-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  background: linear-gradient(160deg, var(--brand-800), var(--brand-700));
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.support-card::after {
+  content: "";
+  position: absolute;
+  inset: -40% -30% auto auto;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 212, 160, 0.3), transparent 70%);
+  pointer-events: none;
+}
+
+.support-card__icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--accent-400);
+  margin-bottom: 16px;
+}
+
+.support-card__icon svg { width: 26px; height: 26px; }
+
+.support-card h3 {
+  color: var(--white);
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.support-card p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 1;
+}
+
+.support-card .btn { position: relative; z-index: 1; }
+
+/* ---------- Form card head + actions ---------- */
+.form-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.form-card__head .card__icon { margin-bottom: 0; flex-shrink: 0; }
+.form-card__head h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.form-card__head p { font-size: 0.92rem; }
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form-actions .form-note { margin-top: 0; flex: 1 1 220px; }
+
+/* ---------- V5 Responsive ---------- */
+@media (max-width: 860px) {
+  .form-card__head { flex-direction: column; gap: 12px; }
+  .support-card { padding: 24px 22px; }
+}
+
+
+/* ==========================================================================
+   V6 — INDUSTRIES PAGE POLISH
+   ========================================================================== */
+
+/* ---------- Industry card: header row + chips + link ---------- */
+.industry {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.industry::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand-400), var(--accent-400));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s var(--ease);
+}
+
+.industry:hover::before { transform: scaleX(1); }
+
+.industry__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.industry__top .card__icon { margin-bottom: 0; }
+
+.industry:hover .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.industry__num {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ink-300);
+  transition: color 0.35s var(--ease);
+}
+
+.industry:hover .industry__num { color: var(--brand-400); }
+
+.industry__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.industry__tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--brand-500);
+  background: var(--bg-soft-2);
+  border: 1px solid var(--line);
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+}
+
+.industry .card__link { margin-top: auto; padding-top: 16px; }
+.industry:hover .card__link { gap: 12px; }
+
+
+/* ==========================================================================
+   V7 — ABOUT PAGE UPLIFT
+   ========================================================================== */
+
+/* Stacked advantage variant (replaces inline flex-direction: column) */
+.advantage--stack { flex-direction: column; align-items: flex-start; }
+
+/* Vision & Mission media split (illustration sizing) */
+.split--media { align-items: center; }
+.split--media .media-frame { max-width: 420px; }
+
+/* Stats row inside the leadership section (replaces inline margin) */
+.team-stats { margin-top: 56px; }
+
+/* Leadership: role shown as a pill badge */
+.team-card__role {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-soft-2);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+
+/* ==========================================================================
+   V7 — HOME PAGE POLISH
+   ========================================================================== */
+
+.split__body > h2 + p { margin-top: 16px; }
+
+/* ---------- Hero + overlapping stats panel ---------- */
+.hero--home { padding-bottom: 170px; }
+
+.home-stats {
+  position: relative;
+  z-index: 3;
+  margin-top: -80px;
+  background: linear-gradient(to bottom, transparent 80px, var(--bg-soft) 80px);
+}
+
+.home-stats__panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.home-stat {
+  background: var(--white);
+  padding: 32px 30px;
+}
+
+.home-stat .stat-card__label { margin-top: 10px; }
+
+/* ---------- Solutions: sticky intro + service list ---------- */
+.home-solutions {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: clamp(40px, 6vw, 84px);
+  align-items: start;
+}
+
+.home-solutions__intro {
+  position: sticky;
+  top: 120px;
+}
+
+.home-solutions__intro p { margin: 18px 0 30px; font-size: 1.05rem; }
+
+.home-services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 40px;
+}
+
+.home-service {
+  position: relative;
+  display: block;
+  padding: 30px 40px 30px 0;
+  border-top: 1px solid var(--line);
+}
+
+.home-service::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--brand-400), var(--accent-400));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease);
+}
+
+.home-service::after {
+  content: "";
+  position: absolute;
+  top: 46px;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid var(--ink-300);
+  border-right: 2px solid var(--ink-300);
+  transform: rotate(45deg);
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.home-service .card__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.home-service .card__icon svg { width: 24px; height: 24px; }
+
+.home-service h3 {
+  font-size: 1.12rem;
+  margin-bottom: 8px;
+  transition: color 0.3s var(--ease);
+}
+
+.home-service p { font-size: 0.93rem; }
+
+.home-service:hover::before,
+.home-service:focus-visible::before { transform: scaleX(1); }
+
+.home-service:hover::after,
+.home-service:focus-visible::after {
+  transform: translateX(5px) rotate(45deg);
+  border-color: var(--accent-500);
+}
+
+.home-service:hover h3,
+.home-service:focus-visible h3 { color: var(--brand-500); }
+
+.home-service:hover .card__icon,
+.home-service:focus-visible .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+}
+
+.home-service:focus-visible {
+  outline: 3px solid var(--accent-400);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ---------- Why choose us: photo panel ---------- */
+.home-why {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  padding: clamp(36px, 6vw, 72px);
+  background:
+    linear-gradient(90deg, var(--brand-900) 32%, rgba(5, 11, 31, 0.72) 58%, rgba(5, 11, 31, 0.08)),
+    url("../assets/img/pages/feat-img-abstractface.jpg") right center / cover no-repeat,
+    var(--brand-900);
+  box-shadow: var(--shadow-lg);
+}
+
+.home-why__body { max-width: 560px; }
+
+.home-why .eyebrow {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent-400);
+}
+
+.home-why h2 { color: var(--white); }
+
+.home-why__lead {
+  margin-top: 14px;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.home-why__list {
+  display: grid;
+  gap: 26px;
+  margin-top: 36px;
+}
+
+.home-why__list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.home-why__icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 212, 160, 0.14);
+  border: 1px solid rgba(53, 230, 187, 0.28);
+  color: var(--accent-400);
+}
+
+.home-why__icon svg { width: 24px; height: 24px; }
+
+.home-why__list h3 {
+  color: var(--white);
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.home-why__list p { color: rgba(255, 255, 255, 0.66); font-size: 0.95rem; }
+
+/* ---------- Left-aligned section head with action ---------- */
+.home-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px 40px;
+  margin-bottom: clamp(32px, 4vw, 52px);
+}
+
+.home-head > div { max-width: 620px; }
+.home-head p { margin-top: 12px; font-size: 1.05rem; }
+
+/* ---------- Featured testimonial ---------- */
+.testimonial--feature {
+  background: linear-gradient(160deg, var(--brand-800), var(--brand-700));
+  border-color: transparent;
+  box-shadow: var(--shadow-lg);
+}
+
+.testimonial--feature p { color: rgba(255, 255, 255, 0.84); }
+.testimonial--feature .testimonial__quote { color: rgba(255, 255, 255, 0.08); }
+.testimonial--feature .testimonial__name { color: var(--white); }
+.testimonial--feature .testimonial__role { color: rgba(255, 255, 255, 0.55); }
+
+/* ---------- V7 Responsive ---------- */
+@media (max-width: 960px) {
+  .home-solutions { grid-template-columns: 1fr; }
+  .home-solutions__intro { position: static; max-width: 640px; }
+}
+
+@media (max-width: 860px) {
+  .home-stats__panel { grid-template-columns: repeat(2, 1fr); }
+
+  .home-why {
+    background:
+      linear-gradient(180deg, rgba(5, 11, 31, 0.78), rgba(5, 11, 31, 0.94)),
+      url("../assets/img/pages/feat-img-abstractface.jpg") 70% center / cover no-repeat,
+      var(--brand-900);
+  }
+}
+
+@media (max-width: 520px) {
+  .hero--home { padding-bottom: 140px; }
+  .home-stat { padding: 22px 18px; }
+  .home-services { grid-template-columns: 1fr; }
+  .home-service { padding-right: 32px; }
+  .home-why { padding: 32px 22px; }
+  .home-why__list li { gap: 14px; }
+}
+
+
+/* ==========================================================================
+   V8 — INDUSTRIES & CONTACT UPLIFT
+   ========================================================================== */
+
+:focus-visible {
+  outline: 3px solid var(--accent-400);
+  outline-offset: 3px;
+}
+
+/* ---------- Industries: typographic sector directory ---------- */
+.sector-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px 40px;
+  margin-bottom: clamp(12px, 2vw, 20px);
+}
+
+.sector-intro > div { max-width: 620px; }
+.sector-intro p { margin-top: 12px; font-size: 1.05rem; }
+
+.sector-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 420px;
+}
+
+.sector-jump a {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--white);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-700);
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease),
+    background 0.2s var(--ease);
+}
+
+.sector-jump a:hover {
+  border-color: var(--brand-400);
+  color: var(--brand-500);
+  background: var(--bg-soft);
+}
+
+.sector {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 5vw, 72px);
+  padding: clamp(40px, 6vw, 68px) 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 110px;
+}
+
+.sector__title .card__icon { margin-bottom: 20px; }
+
+.sector__title h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.4rem);
+  transition: color 0.3s var(--ease);
+}
+
+.sector:hover .sector__title h2,
+.sector:focus-within .sector__title h2 { color: var(--brand-500); }
+
+.sector:hover .card__icon,
+.sector:focus-within .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.sector__body > p { font-size: 1.02rem; margin-bottom: 18px; }
+.sector__body .card__link { margin-top: 20px; }
+
+.sector__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.sector__tags span {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--brand-500);
+  background: var(--bg-soft-2);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.home-why--cascade {
+  background:
+    linear-gradient(90deg, var(--brand-900) 32%, rgba(5, 11, 31, 0.72) 58%, rgba(5, 11, 31, 0.08)),
+    url("../assets/img/pages/feat-img-cascade.jpg") right center / cover no-repeat,
+    var(--brand-900);
+}
+
+/* ---------- Contact: overlapping shortcut dock ---------- */
+.page-hero--dock { padding-bottom: 150px; }
+
+.contact-dock {
+  position: relative;
+  z-index: 3;
+  margin-top: -72px;
+}
+
+.contact-dock__panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.contact-dock__item {
+  background: var(--white);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background 0.25s var(--ease);
+}
+
+a.contact-dock__item:hover { background: var(--bg-soft); }
+
+.contact-dock__item .card__icon { margin-bottom: 12px; }
+.contact-dock__item h3 { font-size: 1rem; }
+.contact-dock__item p { font-size: 0.9rem; }
+
+a.contact-dock__item:hover .card__icon {
+  background: linear-gradient(120deg, var(--brand-500), var(--brand-400));
+  color: var(--white);
+}
+
+.form-wrap { max-width: 820px; margin-inline: auto; }
+
+.form-card__head h2 {
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  margin-bottom: 6px;
+}
+
+#offices { scroll-margin-top: 110px; }
+
+.hp {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.presence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.presence {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.presence:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+
+.presence__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.presence__top img {
+  width: 28px;
+  height: 18px;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+.presence__top span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brand-500);
+}
+
+.presence h3 { font-size: 1.12rem; margin-bottom: 10px; }
+.presence p { font-size: 0.92rem; margin-bottom: 14px; }
+
+.presence a {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--brand-500);
+  margin-top: 4px;
+}
+
+.presence a:hover { color: var(--accent-500); }
+
+/* ---------- V8 Responsive ---------- */
+@media (max-width: 1024px) {
+  .sector { grid-template-columns: 1fr; gap: 20px; padding: 40px 0; }
+  .contact-dock__panel { grid-template-columns: repeat(2, 1fr); }
+  .presence-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 860px) {
+  .home-why--cascade {
+    background:
+      linear-gradient(180deg, rgba(5, 11, 31, 0.78), rgba(5, 11, 31, 0.94)),
+      url("../assets/img/pages/feat-img-cascade.jpg") center / cover no-repeat,
+      var(--brand-900);
+  }
+
+  .page-hero--dock { padding-bottom: 110px; }
+  .contact-dock { margin-top: -48px; }
+}
+
+@media (max-width: 520px) {
+  .sector-jump { max-width: none; }
+  .contact-dock__panel { grid-template-columns: 1fr; }
+  .contact-dock__item { padding: 20px 18px; }
+}
+
+
+/* ==========================================================================
+   V6b — INDUSTRIES SECTOR IMAGERY
+   ========================================================================== */
+
+/* Photo beneath each sector heading */
+.sector__media {
+  margin-top: clamp(20px, 3vw, 28px);
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--bg-soft);
+  box-shadow: var(--shadow-sm);
+}
+
+.sector__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s var(--ease);
+}
+
+.sector:hover .sector__media img,
+.sector:focus-within .sector__media img { transform: scale(1.05); }
+
 
