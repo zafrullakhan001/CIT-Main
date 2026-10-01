@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkNest — Self-Hosted Application Portal &amp; URL Governance | CraniumIT</title>
+  <meta name="description" content="LinkNest turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Self-hosted, LDAP &amp; SAML SSO, uptime monitoring, SSL and URL-safety intelligence, version history and audit — for small teams through to global enterprises running thousands of links." />
+  <meta name="theme-color" content="#050b1f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="CraniumIT home">
+        <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+
+        <div class="nav__item">
+          <a href="solutions.html" class="nav__link">
+            Solutions <span class="nav__toggle-caret">&#9662;</span>
+          </a>
+          <div class="dropdown">
+            <a href="solutions.html#cybersecurity">Cyber Security</a>
+            <a href="solutions.html#project-implementation">Project Implementation</a>
+            <a href="solutions.html#it-infrastructure">IT Infrastructure</a>
+            <a href="solutions.html#consulting">Consulting Services</a>
+            <a href="solutions.html#outsourcing">Outsourcing &amp; Contracting</a>
+            <a href="solutions.html#custom-software">Custom Software Development</a>
+            <a href="cmms.html">CMMS Platform</a>
+            <a href="mercury.html">Mercury Mail Server</a>
+            <a href="linknest.html">LinkNest Platform</a>
+          </div>
+        </div>
+
+        <a href="industries.html" class="nav__link">Industries</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header__cta">
+        <a href="contact.html" class="btn btn--accent btn--sm">Contact Us</a>
+        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero page-hero--photo page-hero--linknest">
+    <div class="container">
+      <span class="eyebrow">LinkNest Platform</span>
+      <h1>One front door for the thousands of URLs your business runs on</h1>
+      <p>
+        LinkNest is a self-hosted application portal and URL governance platform.
+        It turns a sprawl of internal links — ERP, CRM, HR, ticketing, dashboards,
+        monitoring, warehouse tools and vendor portals — into one curated,
+        searchable, permissioned and health-checked launch page.
+      </p>
+      <div class="page-hero__actions">
+        <a href="contact.html" class="btn btn--accent">Request a Demo</a>
+        <a href="#capabilities" class="btn btn--ghost">Explore Features</a>
+      </div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="solutions.html">Solutions</a>
+        <span class="sep">/</span>
+        <span>LinkNest Platform</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ================= WHAT IT IS ================= -->
+  <section class="section">
+    <div class="container split split--media">
+      <div class="split__body reveal reveal--left">
+        <span class="eyebrow">What Is LinkNest</span>
+        <h2>Your intranet front door — and the console IT uses to keep it accurate</h2>
+        <p>
+          Most organisations running a few hundred internal applications do not have a
+          link problem, they have a trust problem. The URL exists — but nobody knows
+          which of the three &ldquo;HR portal&rdquo; links is the official one, whether the
+          application is up, or who is actually allowed to open it.
+        </p>
+        <p>
+          LinkNest gives every application one canonical, permissioned home inside a
+          shared <strong>Space</strong>, and gives IT a console to monitor, scope, version
+          and audit it. It is a single PHP&nbsp;+&nbsp;SQLite application with a React UI that
+          you host on your own server — no SaaS dependency, no per-user licensing, and
+          no data leaving your network.
+        </p>
+        <ul class="split__list">
+          <li><span class="tick">&#10003;</span> Every application gets one official URL, in a Space your teams can actually find</li>
+          <li><span class="tick">&#10003;</span> <span>Health, latency, certificate expiry and safety grading shown <em>before</em> someone clicks</span></li>
+          <li><span class="tick">&#10003;</span> Role, group, invitation and rule-based access on every space and every link</li>
+          <li><span class="tick">&#10003;</span> Self-hosted on Windows&nbsp;/&nbsp;XAMPP, Apache or Docker — and it works fully air-gapped</li>
+        </ul>
+        <div class="sector__tags">
+          <span>Self-Hosted</span>
+          <span>No Per-User Licence</span>
+          <span>Air-Gap Ready</span>
+        </div>
+      </div>
+      <div class="media-frame reveal reveal--right">
+        <img src="assets/img/products/linknest-portal.jpg" alt="Desktop monitor displaying an application dashboard with a sidebar of menu entries" width="960" height="640" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THE THREE PROBLEMS ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why It Matters</span>
+        <h2>Three problems a bookmark bar cannot solve</h2>
+        <p>
+          Once an estate passes a couple of hundred links, the cost is no longer the
+          software — it is the time everyone loses hunting, guessing and re-checking.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Findability</h3>
+          <p>
+            Links live in personal bookmarks, e-mail threads, spreadsheets and sticky
+            notes. Nobody knows the <em>official</em> URL, so people ask, guess or build a
+            shadow copy.
+          </p>
+          <p>
+            <strong>With LinkNest:</strong> every URL belongs to a shared Space with tabs,
+            sections, tags, categories and global search — one canonical place per
+            application.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+          </span>
+          <h3>Trust</h3>
+          <p>
+            Nobody knows whether the application is up, whether the certificate expires
+            next week, whether a URL is a convincing phishing clone, or which of five
+            &ldquo;HR portal&rdquo; links is real.
+          </p>
+          <p>
+            <strong>With LinkNest:</strong> uptime monitors, SSL / WHOIS / CT checks,
+            redirect-chain and iframe probes, URL safety grading and reputation
+            blocklists answer that before anyone clicks.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 15V9a6 6 0 0 1 6-6"/><path d="M18 9v6a6 6 0 0 1-6 6"/></svg>
+          </span>
+          <h3>Governance</h3>
+          <p>
+            Anyone can edit a link, and there is no history, no named owner, no audit
+            trail and no access control below &ldquo;it is on the intranet somewhere&rdquo;.
+          </p>
+          <p>
+            <strong>With LinkNest:</strong> version history with restore / compare / lock,
+            recycle bin, expiry scheduling, role and group permissions, private sharing
+            and time / IP / Geo restrictions on every space and link.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= UNIQUE FEATURES ================= -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What Makes It Different</span>
+        <h2>Not just another start page</h2>
+        <p>
+          A shared bookmarks folder or a SaaS start page shows a title and a URL.
+          LinkNest treats each entry as a governed application record — with health,
+          security, ownership and access attached to it.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+          </span>
+          <h3>It manages applications, not bookmarks</h3>
+          <p>
+            A single entry can carry health status, latency, certificate expiry,
+            WHOIS and CT data, its redirect chain, notes, tags, a short URL, a
+            preferred browser, an allowed time window and a GeoIP restriction.
+            Typical start pages stop at title + URL.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </span>
+          <h3>Health-aware launching</h3>
+          <p>
+            Link health checks paint status colours, shapes and latency badges on
+            every link, uptime monitors track real availability with incidents and
+            e-mail alerts, and recovery mails confirm when a service is back. Users
+            see whether the target system is up <em>before</em> they raise a ticket.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v5h5"/><path d="M3.05 13a9 9 0 1 0 2.5-6.4L3 8"/><path d="M12 7v5l4 2"/></svg>
+          </span>
+          <h3>Governance is built in, not bolted on</h3>
+          <p>
+            Per-space version history you can compare, tag, comment, lock and
+            restore; duplicate-URL detection; a <em>Scan &amp; Fix URLs</em> workspace;
+            recycle bin, archive and schedule-based publish / expiry. URL
+            maintenance becomes a controlled process instead of ad-hoc edits.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Access scoping far beyond public or private</h3>
+          <p>
+            Spaces and individual links support public, authenticated or private
+            visibility, user and group allow-lists, invite &rarr; accept &rarr; revoke
+            private sharing, and rule-based restrictions by day of week, time window,
+            IP / CIDR / network pattern, reverse DNS and GeoIP country. Vendor-only
+            and plant-only links can safely share one portal.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M11 12L21 2"/><path d="M17 6l3 3"/></svg>
+          </span>
+          <h3>Enterprise identity out of the box</h3>
+          <p>
+            Local accounts, <strong>LDAP</strong> bind and search with group mapping and
+            display-name sync so real names appear next to login ids, <strong>SAML 2.0</strong>
+            single sign-on with SP metadata and connection testing, and optional
+            <strong>Passkeys / WebAuthn</strong> — plus login allow-lists, browser
+            fingerprint locking and a self-registration approval queue.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </span>
+          <h3>One install, many branded instances</h3>
+          <p>
+            Clone the application into sibling folders — <strong>ArchLinks</strong>,
+            <strong>ERP3</strong> and so on — using <em>empty</em>, <em>structure</em>,
+            <em>full</em> or <em>demo</em> presets. Each clone gets its own database,
+            branding and install identity so logins and cookies never collide, while a
+            single portable release updates all of them.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          </span>
+          <h3>Operationally self-sufficient</h3>
+          <p>
+            In-app application updates from GitHub commits or releases, with an
+            automatic SQLite snapshot and one-click database restore. Database
+            snapshot / export / import / vacuum, index optimisation, an Apache
+            monitoring dashboard (mod_status, top access-log paths, OPcache, PHP
+            memory, disk, log purge) and built-in load-test tooling.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+          </span>
+          <h3>AI and MCP automation over your URL estate</h3>
+          <p>
+            The bundled MCP server lets Cursor, Claude Desktop or Claude Code list,
+            search, create and bulk-edit spaces and links with the token user's own
+            permissions — so onboarding a department's 300 URLs becomes a prompt
+            instead of a data-entry project. Tokens are SHA-256 hashed with explicit
+            scopes and immediate revocation.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3>Device-aware by design</h3>
+          <p>
+            Device Preview emulates phones, tablets, watches and <strong>Zebra handheld
+            scanners</strong> — TC73, TC58, MC3300 / MC9300, ET60 / ET51 and more — so you
+            can verify how a warehouse or line-side application renders on the exact
+            hardware, with no device lab required.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CAPABILITY CATALOGUE ================= -->
+  <section class="section section--soft" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Feature Catalogue</span>
+        <h2>Everything a large URL estate needs, in one platform</h2>
+        <p>
+          Grouped the way an IT team actually works: build the portal, keep the links
+          healthy, control who sees what, and prove it afterwards.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="advantage reveal">
+          <span class="advantage__num">01</span>
+          <div>
+            <h3>Spaces, tabs, sections &amp; links</h3>
+            <p>
+              Spaces as tiles with icons, header images, 17 theme colours, gradients
+              and custom backgrounds. A tabs &rarr; sections &rarr; links hierarchy with
+              drag-and-drop reordering and transfer, tab and section cloning, and
+              hierarchy / compact / grid / list views. Bulk link add, CSV import
+              templates, rich-text content blocks, media library inserts, YouTube
+              embeds and per-section backgrounds.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">02</span>
+          <div>
+            <h3>Link intelligence, health &amp; URL safety</h3>
+            <p>
+              Status colours, shapes and latency badges from live link checks, with
+              per-link exceptions. SSL certificate chain and expiry checks with OCSP /
+              CRL lookups and bulk SSL imports, plus WHOIS and Certificate
+              Transparency lookups. Redirect-chain and iframe probes, reputation
+              blocklist feeds, local heuristics, WAF / CDN detection and URL grading.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">03</span>
+          <div>
+            <h3>Search, favourites &amp; bookmarks</h3>
+            <p>
+              Global search across spaces, tabs, sections, links, notes and tags.
+              Free-text categories plus an admin category-preset catalogue to keep
+              grouping consistent across hundreds of links. Server-backed favourites
+              for spaces and links, role-based &ldquo;Your Assigned Apps&rdquo; launch tabs,
+              branded QR codes and short URLs with click tracking and scheduled
+              rotation.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">04</span>
+          <div>
+            <h3>Access, identity &amp; security</h3>
+            <p>
+              Four authentication routes — local, LDAP, SAML 2.0 SSO and optional
+              Passkeys / WebAuthn — with guest mode for kiosks and shop-floor
+              displays, a pending-user approval queue, blocked-user and login
+              allow-lists, fingerprint locking, roles with widget and space
+              permissions, teams, user groups and per-user granular space-admin
+              rights.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">05</span>
+          <div>
+            <h3>Governance, audit &amp; lifecycle</h3>
+            <p>
+              Every save creates a version you can compare side by side, tag, comment
+              and lock, then restore. Recycle bin, archive, scheduled and expired tabs
+              keep the active portal clean, while scheduled publishing and expiry make
+              campaign or seasonal applications appear and disappear automatically. A
+              per-space message board carries notices to the people who need them.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">06</span>
+          <div>
+            <h3>Monitoring, alerting &amp; observability</h3>
+            <p>
+              Built-in uptime monitors for HTTP(S), keyword, header, port, ping, DNS,
+              SSL and JSON checks, with intervals, timeouts, warning thresholds,
+              maintenance windows, status board, uptime calendar and incident history.
+              A notification engine with per-monitor rules, templates, multiple SMTP
+              servers, a Python outbox and recovery e-mails.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">07</span>
+          <div>
+            <h3>AI, MCP &amp; automation</h3>
+            <p>
+              An MCP server over JSON-RPC gives LLM clients tools to list, search,
+              create and bulk-edit spaces and links, and admin-scoped tokens can
+              manage users, roles, LDAP / SAML and database export / import. Optional
+              Google Gemini integration adds content generation and an in-app Space AI
+              Analysis, with AI import templates for staging bulk content.
+            </p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">08</span>
+          <div>
+            <h3>Remote access &amp; integrations</h3>
+            <p>
+              SSH, RDP and VNC widgets with bundled portable runtimes so a space can
+              act as a jump-host directory, and live SSH sessions that survive a
+              browser refresh. Plus a browser bookmark sync / out-sync extension,
+              preferred-browser launching (new tab, popup, full window, InPrivate),
+              LDAP / SAML identity and optional PostgreSQL + TimescaleDB add-ons.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ENTERPRISE LANDING: BUILT FOR ANY SCALE ================= -->
+  <section class="section band-dark" id="enterprise">
+    <div class="container">
+      <div class="section-head section-head--light reveal">
+        <span class="eyebrow">Built For Any Scale</span>
+        <h2>From one office to a group with 5,000 application links</h2>
+        <p>
+          The same platform serves a 40-person company and a multi-plant enterprise.
+          You do not migrate between editions when you grow — you switch on the next
+          capability, against the same spaces, the same links and the same history.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="tier reveal">
+          <div class="tier__band">
+            <span class="tier__size">Small business &amp; single site</span>
+            <span class="tier__range">up to ~250 links</span>
+          </div>
+          <p class="tier__lead">
+            You have outgrown the shared bookmarks folder, but you do not need an
+            identity project to fix it.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick">&#10003;</span> One front door — a space per department: HR, Finance, IT, Operations</li>
+            <li><span class="tick">&#10003;</span> Search, categories and favourites replace personal bookmark bars</li>
+            <li><span class="tick">&#10003;</span> Guest mode for reception kiosks and shared terminals</li>
+            <li><span class="tick">&#10003;</span> Bulk import and CSV templates to load the first few hundred links</li>
+            <li><span class="tick">&#10003;</span> Local accounts today, LDAP whenever you have a directory</li>
+          </ul>
+        </article>
+
+        <article class="tier reveal">
+          <div class="tier__band">
+            <span class="tier__size">Mid-size &amp; multi-department</span>
+            <span class="tier__range">250 – 1,000 links</span>
+          </div>
+          <p class="tier__lead">
+            Several teams own their own applications and support needs to stop being
+            the help desk for &ldquo;which link is right&rdquo;.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick">&#10003;</span> LDAP / SAML single sign-on with group mapping and display-name sync</li>
+            <li><span class="tick">&#10003;</span> Roles, teams and user groups with per-space permissions</li>
+            <li><span class="tick">&#10003;</span> Private space sharing by invitation, with accept and instant revoke</li>
+            <li><span class="tick">&#10003;</span> Uptime monitors and e-mail alerts across the whole estate</li>
+            <li><span class="tick">&#10003;</span> Space version history, recycle bin and a searchable user audit log</li>
+          </ul>
+        </article>
+
+        <article class="tier reveal">
+          <div class="tier__band">
+            <span class="tier__size">Large &amp; multi-site enterprise</span>
+            <span class="tier__range">1,000 – 5,000+ links</span>
+          </div>
+          <p class="tier__lead">
+            Many plants, many brands, vendors on-site and auditors asking who changed
+            what — on one server you control.
+          </p>
+          <ul class="feature-list">
+            <li><span class="tick">&#10003;</span> Multi-site and multi-brand clones, each with its own database and identity</li>
+            <li><span class="tick">&#10003;</span> Restrict spaces by IP / CIDR / subnet, reverse DNS, GeoIP country and time window</li>
+            <li><span class="tick">&#10003;</span> Vendor and contractor spaces with an expiry date and a full revocation trail</li>
+            <li><span class="tick">&#10003;</span> MCP-assisted bulk onboarding, plus PostgreSQL + TimescaleDB monitor analytics</li>
+            <li><span class="tick">&#10003;</span> Air-gapped and offline bundles, load-tested with k6 before rollout</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ENTERPRISE USE CASES ================= -->
+  <section class="section" id="use-cases">
+    <div class="container split split--media">
+      <div class="media-frame reveal reveal--left">
+        <img src="assets/img/products/linknest-warehouse.jpg" alt="Large distribution warehouse with workers and boxed goods across the floor" width="960" height="640" loading="lazy" />
+      </div>
+
+      <div class="split__body reveal reveal--right">
+        <span class="eyebrow">Enterprise Use Cases</span>
+        <h2>Where a governed URL portal earns its keep</h2>
+        <p>
+          The bigger the estate, the more the same handful of patterns repeat. These
+          are the ones we see most often once an organisation passes a few hundred
+          links.
+        </p>
+        <ul class="feature-list">
+          <li><span class="tick">&#10003;</span> <span><strong>Intranet app portal.</strong> One space per department, so employees bookmark a single URL and reach every application from there.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>IT service desk &amp; operations.</strong> A &ldquo;Runbooks &amp; Tools&rdquo; space with monitoring dashboards, jump hosts, VPN, ticketing, vendor support portals and on-call links — restricted to the support group.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>Warehouse &amp; shop floor.</strong> Zebra handheld and tablet previews, large-touch layouts and LAN-only links restricted by IP subnet, still usable on a 5-inch scanner.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>Multi-plant manufacturing.</strong> Plant-specific spaces restricted by IP range or GeoIP, so a line operator never sees another site's MES or SCADA links.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>Vendor &amp; contractor onboarding.</strong> Private spaces shared by invitation with an end date, revoked the day the contract ends — with an audit trail.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>URL migrations &amp; cutovers.</strong> Publish short URLs with scheduled rotation for the old links, keep both entries with notes, and use version history to document the change and roll back.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>Compliance &amp; audit.</strong> Space version history with tags and comments, user and monitor audit logs, short-URL rotation logs, e-mail logs and visitor statistics.</span></li>
+          <li><span class="tick">&#10003;</span> <span><strong>Certificate &amp; availability hygiene.</strong> Bulk SSL imports, expiry tracking, WHOIS and CT lookups, uptime calendars and alerts — raised before anyone else notices a broken link.</span></li>
+        </ul>
+        <div class="sector__tags">
+          <span>Manufacturing</span>
+          <span>Logistics &amp; Warehouse</span>
+          <span>Banking &amp; Finance</span>
+          <span>Healthcare</span>
+          <span>Government</span>
+          <span>IT Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHO IT'S FOR ================= -->
+  <section class="section section--soft" id="who">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Who It's For</span>
+        <h2>Value for every team in the organisation</h2>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Run It</span>
+          <h3>IT Operations &amp; DevOps</h3>
+          <p>
+            One place to publish, monitor, scope and retire application links — with
+            health checks, uptime alerts and an Apache monitoring dashboard.
+          </p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Govern It</span>
+          <h3>Security &amp; Compliance</h3>
+          <p>
+            URL safety grading, SSL and CT intelligence, IP / Geo restrictions,
+            version history and audit logs that answer an auditor's questions.
+          </p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Own It</span>
+          <h3>Department &amp; App Owners</h3>
+          <p>
+            Granular space-admin rights let each team maintain its own applications
+            without waiting on IT for every change — inside rules you set.
+          </p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Use It</span>
+          <h3>Employees &amp; Frontline Teams</h3>
+          <p>
+            A single bookmark that works on a desk PC, a tablet in the warehouse or a
+            Zebra scanner on the line — with search instead of memorising URLs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PLATFORM & DEPLOYMENT ================= -->
+  <section class="section" id="platform">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Platform &amp; Deployment</span>
+        <h2>Boring where it counts — easy to run, easy to recover</h2>
+        <p>
+          Built on a stack your team already knows, with no managed service in the
+          middle and no mandatory cloud dependency.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </span>
+          <h3>Modern interface</h3>
+          <p>
+            A React 19 and TypeScript UI built with Tailwind, including drag-and-drop
+            reordering, dark mode, a Theme Editor and Style Manager with multiple
+            style profiles, and a mobile-first experience for editing on the move.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+          </span>
+          <h3>Proven backend, nothing to install</h3>
+          <p>
+            PHP 8.2+ (8.4 and 8.5 supported) with PDO and SQLite — a single database
+            file, no separate database server to licence, patch or back up. Optional
+            PostgreSQL + TimescaleDB add-ons when you want long-term monitor analytics.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg>
+          </span>
+          <h3>Runs where you already run things</h3>
+          <p>
+            Windows with XAMPP, vanilla Apache + PHP 8.5, Windows Server, or a single
+            Docker container. Portable runtime bundles and pre-built releases mean an
+            offline site can be deployed without reaching the internet.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </span>
+          <h3>Background workers</h3>
+          <p>
+            Python workers run uptime checks, the e-mail outbox and scheduled speed
+            tests outside the web server — on Windows Task Scheduler, Linux cron or the
+            Docker entrypoint — and are managed from an in-app scheduler panel.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
+          </span>
+          <h3>Upgrade without fear</h3>
+          <p>
+            In-app updates apply from GitHub commits or versioned releases and take an
+            automatic SQLite snapshot first, so the pre-update database can be restored
+            from history in one click if anything looks wrong.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+          </span>
+          <h3>Yours, on your own network</h3>
+          <p>
+            No per-user licence, no seat counting and no vendor holding your link
+            inventory. All data stays in your own SQLite file, and the platform keeps
+            working with the internet unplugged.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROLLOUT ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Delivered By CraniumIT</span>
+        <h2>From URL chaos to a governed portal</h2>
+        <p>
+          We deploy and run LinkNest end to end — you keep working while your link
+          estate gets sorted out.
+        </p>
+      </div>
+
+      <div class="process">
+        <article class="process__step reveal reveal--left">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Assess</h3>
+          <p>We inventory your URL estate, departments, ownership and the access rules each application already implies.</p>
+        </article>
+
+        <article class="process__step reveal">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+          </span>
+          <h3>Configure</h3>
+          <p>Spaces, tabs, sections, branding, roles, groups and LDAP / SAML sign-on set up to match how your organisation works.</p>
+        </article>
+
+        <article class="process__step reveal">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+          </span>
+          <h3>Migrate &amp; Integrate</h3>
+          <p>Bulk and CSV import, browser bookmark sync, link health baselining and MCP-assisted onboarding for large departments.</p>
+        </article>
+
+        <article class="process__step reveal reveal--right">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+          </span>
+          <h3>Train &amp; Support</h3>
+          <p>Admin and editor training, documentation, then ongoing support with monitored updates and database snapshots.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta cta--photo reveal">
+        <h2>See LinkNest with your own application list</h2>
+        <p>Book a walkthrough with our team and we will show you how your departments, plants, vendors and legacy systems would look inside one governed portal.</p>
+        <a href="contact.html" class="btn btn--accent">Request a Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
+          </a>
+          <p>
+            Edifies Technology. We help businesses scale, optimize, and secure their
+            digital operations with innovative, reliable and secure IT solutions.
+          </p>
+          <div class="socials">
+            <a href="https://www.facebook.com/icranium" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
+            <a href="https://www.instagram.com/craniuminformationtechnology/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://x.com/craniumIT" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
+            <a href="https://www.linkedin.com/company/cranium-information-technology" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Solutions</h4>
+          <ul class="footer__links">
+            <li><a href="solutions.html#cybersecurity">Cyber Security</a></li>
+            <li><a href="solutions.html#project-implementation">Project Implementation</a></li>
+            <li><a href="solutions.html#it-infrastructure">IT Infrastructure</a></li>
+            <li><a href="solutions.html#consulting">Consulting Services</a></li>
+            <li><a href="solutions.html#custom-software">Custom Software</a></li>
+            <li><a href="cmms.html">CMMS Platform</a></li>
+            <li><a href="linknest.html">LinkNest Platform</a></li>
+            <li><a href="mercury.html">Mercury Mail Server</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer__contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+              <a href="mailto:info@craniumit.com">info@craniumit.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/></svg>
+              <a href="tel:+919731599227">+91 97315 99227</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>India &middot; UAE &middot; USA</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> CraniumIT. All Rights Reserved.</span>
+        <span>
+          <a href="#">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="#">Privacy Policy</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
