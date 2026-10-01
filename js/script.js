@@ -147,10 +147,25 @@
 
   if (form) {
     var params = new URLSearchParams(window.location.search);
+    var productKey = (params.get("product") || "").toLowerCase().replace(/[^a-z]/g, "");
     var plan = (params.get("plan") || "").replace(/[^A-Za-z0-9 +.-]/g, "").trim();
-    if (plan) {
-      var service = form.querySelector("[name='service']");
-      var message = form.querySelector("[name='message']");
+    var service = form.querySelector("[name='service']");
+    var message = form.querySelector("[name='message']");
+
+    var productMap = {
+      mercury: "Mercury Mail Server",
+      linknest: "LinkNest / Application Portal",
+      browserlauncher: "Browser Launcher Pro"
+    };
+    var productName = productMap[productKey];
+
+    if (productName) {
+      if (service) service.value = productName;
+      if (message && !message.value) {
+        message.value = "I am interested in " + productName +
+          (plan ? " (" + plan + " plan)" : "") + ". Please send a quote.";
+      }
+    } else if (plan) {
       if (service) service.value = "CMMS / Maintenance Management";
       if (message && !message.value) {
         message.value = "I am interested in the CMMS " + plan + " plan. Please send a quote.";
