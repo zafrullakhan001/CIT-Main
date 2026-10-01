@@ -146,6 +146,17 @@
   var form = document.querySelector("[data-contact-form]");
 
   if (form) {
+    var params = new URLSearchParams(window.location.search);
+    var plan = (params.get("plan") || "").replace(/[^A-Za-z0-9 +.-]/g, "").trim();
+    if (plan) {
+      var service = form.querySelector("[name='service']");
+      var message = form.querySelector("[name='message']");
+      if (service) service.value = "CMMS / Maintenance Management";
+      if (message && !message.value) {
+        message.value = "I am interested in the CMMS " + plan + " plan. Please send a quote.";
+      }
+    }
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var honeypot = form.querySelector("[name='website']");

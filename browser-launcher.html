@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser Launcher Pro — Multi-Browser Launcher, Version Tracker &amp; WSL Manager | CraniumIT</title>
+  <meta name="description" content="Browser Launcher Pro is a Manifest V3 extension for Chrome and Edge that launches, version-tracks, diagnoses and updates every browser your business depends on — Stable, Beta and Dev channels, unlimited custom browsers, WSL distros, Windows Sandbox isolation and multi-engine search, all local-first." />
+  <meta name="theme-color" content="#050b1f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="CraniumIT home">
+        <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+
+        <div class="nav__item">
+          <a href="solutions.html" class="nav__link">
+            Solutions <span class="nav__toggle-caret">&#9662;</span>
+          </a>
+          <div class="dropdown">
+            <a href="solutions.html#cybersecurity">Cyber Security</a>
+            <a href="solutions.html#project-implementation">Project Implementation</a>
+            <a href="solutions.html#it-infrastructure">IT Infrastructure</a>
+            <a href="solutions.html#consulting">Consulting Services</a>
+            <a href="solutions.html#outsourcing">Outsourcing &amp; Contracting</a>
+            <a href="solutions.html#custom-software">Custom Software Development</a>
+          </div>
+        </div>
+
+        <div class="nav__item">
+          <button type="button" class="nav__link is-active">
+            Our Products <span class="nav__toggle-caret">&#9662;</span>
+          </button>
+          <div class="dropdown">
+            <div class="dropdown__group">
+              <a class="dropdown__parent" href="cmms.html">CMMS Platform <span class="dropdown__caret" aria-hidden="true">&#8250;</span></a>
+              <div class="dropdown__sub">
+                <a href="cmms-pricing.html">CMMS Pricing</a>
+              </div>
+            </div>
+            <a href="mercury.html">Mercury Mail Server</a>
+            <a href="linknest.html">LinkNest Platform</a>
+            <a href="browser-launcher.html">Browser Launcher Pro</a>
+            <a href="ssl-forge.html">SSL Forge</a>
+          </div>
+        </div>
+
+        <a href="industries.html" class="nav__link">Industries</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header__cta">
+        <a href="contact.html" class="btn btn--accent btn--sm">Contact Us</a>
+        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero page-hero--photo page-hero--browser">
+    <div class="container">
+      <span class="eyebrow">Browser Launcher Pro</span>
+      <h1>One control center for every browser, channel and WSL distro your business depends on</h1>
+      <p>
+        Browser Launcher Pro is a Manifest V3 extension for Chrome and Microsoft
+        Edge that launches, version-tracks, diagnoses and updates the browsers and
+        Linux environments your solutions rely on — from a single, local-first
+        control panel spanning Windows and WSL.
+      </p>
+      <div class="page-hero__actions">
+        <a href="contact.html" class="btn btn--accent">Request a Demo</a>
+        <a href="#capabilities" class="btn btn--ghost">Explore Features</a>
+      </div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="solutions.html">Solutions</a>
+        <span class="sep">/</span>
+        <span>Browser Launcher Pro</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ================= WHAT IT IS ================= -->
+  <section class="section">
+    <div class="container split split--media">
+      <div class="split__body reveal reveal--left">
+        <span class="eyebrow">What It Is</span>
+        <h2>Your browser estate, finally under one roof</h2>
+        <p>
+          Browser Launcher Pro turns the browser toolbar into a full control center
+          for <strong>every browser installed on the machine</strong> — Chrome and
+          Edge on Windows across Stable, Beta and Dev channels, plus Firefox, Opera,
+          Brave, Chromium and Edge running inside <strong>WSL</strong> distros. It
+          pairs the extension with a small Python <strong>native messaging host</strong>
+          and a library of PowerShell / Bash helper scripts to do what an ordinary
+          extension cannot: probe the Windows registry for installed versions, launch
+          executables on demand, and manage WSL instances end to end.
+        </p>
+        <p>
+          Everything runs on your own workstation. There is no cloud account, no
+          telemetry and no per-user licence — it is a self-contained part of your
+          engineering toolchain, installed and supported by CraniumIT alongside the
+          applications your teams build and run.
+        </p>
+        <ul class="split__list">
+          <li><span class="tick">&#10003;</span> Launch Chrome and Edge across Stable, Beta and Dev channels in one click</li>
+          <li><span class="tick">&#10003;</span> Launch Firefox, Opera, Brave, Edge and Chrome inside WSL distros</li>
+          <li><span class="tick">&#10003;</span> Unlimited custom browsers with name, path, platform and icon</li>
+          <li><span class="tick">&#10003;</span> Version tracking, desktop update notifications and an exportable version log</li>
+        </ul>
+        <div class="sector__tags">
+          <span>Chrome &amp; Edge</span>
+          <span>Windows 10 / 11</span>
+          <span>WSL 1 / 2</span>
+          <span>Local-First</span>
+          <span>16 Languages</span>
+        </div>
+      </div>
+
+      <div class="reveal reveal--right">
+        <div class="bl-panel">
+          <img class="bl-panel__mark" src="assets/img/products/browser-launcher/icon128.png" alt="Browser Launcher Pro extension icon" width="128" height="128" loading="lazy" />
+          <figure class="bl-browsers">
+            <img src="assets/img/products/browser-launcher/chrome.png" alt="Google Chrome" height="38" loading="lazy" />
+            <img src="assets/img/products/browser-launcher/edge.png" alt="Microsoft Edge" height="38" loading="lazy" />
+            <img src="assets/img/products/browser-launcher/firefox.png" alt="Mozilla Firefox" height="38" loading="lazy" />
+            <img src="assets/img/products/browser-launcher/opera.png" alt="Opera" height="38" loading="lazy" />
+            <img src="assets/img/products/browser-launcher/brave.png" alt="Brave" height="38" loading="lazy" />
+            <figcaption>Windows channels and WSL distro browsers — launched from one panel.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY IT MATTERS ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why It Matters</span>
+        <h2>Browser sprawl is a delivery risk, not just an inconvenience</h2>
+        <p>
+          Applications today are certified against specific engines, channels and
+          versions. When the wrong browser opens, users see broken layouts, missing
+          features or silent failures — and the support tickets follow.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="advantage reveal">
+          <span class="advantage__num">01</span>
+          <div>
+            <h3>Four to six browsers per machine</h3>
+            <p>Stable, Beta and Dev channels of Chrome and Edge, plus Firefox, Opera and Brave — often on Windows and inside WSL at the same time. Finding the right executable becomes a daily tax.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">02</span>
+          <div>
+            <h3>Version drift breaks certified apps</h3>
+            <p>ERP, banking, healthcare and legacy web clients are validated on exact browser versions. A silent auto-update elsewhere can quietly undermine that assurance.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">03</span>
+          <div>
+            <h3>Windows and WSL are two toolboxes</h3>
+            <p>Teams test the same application against Windows engines and against Linux engines inside WSL. Moving between them usually means leaving the task at hand.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">04</span>
+          <div>
+            <h3>Context switching steals hours</h3>
+            <p>Hunting through Start menus, shortcuts and profiles for the "right" browser interrupts flow on every test cycle. A single panel removes that friction entirely.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CORE CAPABILITIES ================= -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2>Everything needed to run a multi-browser estate</h2>
+        <p>
+          From launching the right engine to keeping it current, every module works
+          together so developers, QA and IT stop fighting their browsers.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9z"/></svg>
+          </span>
+          <h3>Multi-Channel Launching</h3>
+          <p>Launch Chrome and Edge on Stable, Beta and Dev channels, plus Firefox, Opera and Brave — in one click, or straight from the right-click menu.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+          </span>
+          <h3>Unlimited Custom Browsers</h3>
+          <p>Add any executable with a name, path, Windows or WSL platform and an emoji icon. Test it before saving, then export the whole list as JSON.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.3L23 10M1 14l4.6 4.3A9 9 0 0 0 20.5 15"/></svg>
+          </span>
+          <h3>Version Tracking</h3>
+          <p>Registry-based probes report the installed version of every supported Edge and Chrome channel on a 1–60 minute schedule, with per-browser toggles.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 8h8M7 12h10M7 16h6"/></svg>
+          </span>
+          <h3>Version Update Log</h3>
+          <p>A sortable, filterable history of every detected version bump with Clear filters, Refresh and CSV export — plus one-click local and WSL update actions.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5"/><path d="M12 19h8"/></svg>
+          </span>
+          <h3>WSL Integration</h3>
+          <p>Set your distro and default user once; probe installed Linux browsers, keep instances alive, and install or update them from the panel.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+          </span>
+          <h3>Full-Page WSL Manager</h3>
+          <p>Create, clone, rename, export, reinstate or delete distros, install Linux browsers with live progress, and open terminals — all from a dedicated page.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l7.5 18 2.5-7 7-2.5z"/></svg>
+          </span>
+          <h3>Context-Menu Launch Hub</h3>
+          <p>Right-click any link or page to open it in any browser, channel, profile mode, WSL distro or Windows Sandbox — including private modes.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Multi-Engine Search</h3>
+          <p>Google, DuckDuckGo, Bing, Brave, YouTube, Amazon, Maps and ten AI engines — plus your own, added with a simple search-terms URL template.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+          </span>
+          <h3>Windows Sandbox Isolation</h3>
+          <p>Inspect an untrusted or vendor-supplied link in a disposable Windows Sandbox instead of exposing your live, logged-in browser profile.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></svg>
+          </span>
+          <h3>Customization &amp; 16 Languages</h3>
+          <p>Light and dark themes, 70–150% UI zoom, entrance animations and a fully localized interface covering sixteen languages.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          </span>
+          <h3>Import / Export &amp; Repair</h3>
+          <p>Move browser paths, custom browsers, search config and icons between machines as JSON, with one-click repair and diagnostic scripts when something drifts.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+          </span>
+          <h3>Web-Page Integration API</h3>
+          <p>Drive launches from your own internal pages with data-browser attributes or a small bridge script — so any portal can offer "Open in…" actions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHO IT'S FOR ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Who It's For</span>
+        <h2>Built for the people who live in more than one browser</h2>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Developers</span>
+          <h3>Web &amp; Full-Stack Teams</h3>
+          <p>Test features and fixes against the exact browser, channel and engine your product must support — Windows or Linux.</p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">QA</span>
+          <h3>QA &amp; Test Automation</h3>
+          <p>Spin up a repeatable cross-engine matrix from one panel, including private-window passes, without extra machines.</p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">IT Ops</span>
+          <h3>IT &amp; Desktop Admins</h3>
+          <p>See which browser channels are installed and when they change, and give staff a standard way to reach the right one.</p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__kicker">Enterprise</span>
+          <h3>App &amp; Platform Owners</h3>
+          <p>Guarantee that applications certified on a specific engine, channel or version are always opened in exactly that browser.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= USE CASES: DEVELOPERS ================= -->
+  <section class="section" id="use-cases-developers">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Use Cases — Developers</span>
+        <h2>Ship and test against every engine, from one panel</h2>
+        <p>
+          Development and QA teams use Browser Launcher Pro to remove the browser
+          hunt from every bug fix, feature branch and release.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="advantage reveal">
+          <span class="advantage__num">01</span>
+          <div>
+            <h3>Cross-browser feature testing</h3>
+            <p>Launch Chrome Stable, Chrome Canary, Edge Dev and Firefox Beta side by side to confirm a feature renders and behaves identically on every engine.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">02</span>
+          <div>
+            <h3>Browser-version regression testing</h3>
+            <p>Keep an older channel available on the workstation so you can prove a fix works on the exact version a customer or business unit still runs.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">03</span>
+          <div>
+            <h3>Linux-engine testing through WSL</h3>
+            <p>Run Firefox, Brave or Chromium inside a WSL distro to catch Linux rendering, font and networking differences without dedicated hardware.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">04</span>
+          <div>
+            <h3>Identical setups for every developer</h3>
+            <p>Export browser paths, custom browsers and search configuration as JSON, then import them on a new machine or a teammate's laptop in seconds.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">05</span>
+          <div>
+            <h3>Private and incognito QA passes</h3>
+            <p>Open any page in an incognito, private or InPrivate window using the correct per-engine flag — no copy-pasting URLs or losing your working session.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">06</span>
+          <div>
+            <h3>Faster debugging loops</h3>
+            <p>Open the current tab or a selected link directly in the browser you need, so switching engines takes a click instead of a detour through the file system.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= USE CASES: ENTERPRISES ================= -->
+  <section class="section section--soft" id="use-cases-enterprise">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Use Cases — Large Enterprises</span>
+        <h2>When your solutions depend on a specific browser</h2>
+        <p>
+          Large organisations rarely run one browser. They run a portfolio of
+          applications — each certified against a particular engine, channel or
+          version. Browser Launcher Pro makes that dependency explicit and reliable
+          instead of a support risk.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="advantage reveal">
+          <span class="advantage__num">01</span>
+          <div>
+            <h3>Certified-browser assurance</h3>
+            <p>When an app is supported only on, say, Edge Stable or a specific Chrome version, staff launch exactly that browser deterministically — not whatever happens to be the default that week.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">02</span>
+          <div>
+            <h3>Fleet version visibility</h3>
+            <p>Registry probes plus the version-update log, with CSV export, give IT a record of which channels changed and when across managed workstations.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">03</span>
+          <div>
+            <h3>Safe evaluation of new channels</h3>
+            <p>Pilot Beta or Dev builds of a browser for one business unit — validate a critical app before any change is allowed to reach the wider estate.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">04</span>
+          <div>
+            <h3>Isolated inspection of untrusted links</h3>
+            <p>Route suspicious or vendor-supplied links into Windows Sandbox so nothing unknown ever touches a protected, logged-in production profile.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">05</span>
+          <div>
+            <h3>Regulated &amp; air-gapped friendly</h3>
+            <p>Local-first by design: no analytics, no telemetry and no browsing-history collection, and the tool keeps working with no internet access at all.</p>
+          </div>
+        </article>
+
+        <article class="advantage reveal">
+          <span class="advantage__num">06</span>
+          <div>
+            <h3>Portal-driven launches</h3>
+            <p>Embed "Open in…" actions in internal dashboards using the integration API — pairing naturally with LinkNest, so users reach the right engine from the right tool.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="bl-note reveal">
+        Common enterprise dependencies that benefit: ERP and HR portals with strict
+        browser requirements, banking and payments consoles, healthcare viewers,
+        legacy web clients that still expect a specific engine, and vendor support
+        portals that only certify one channel.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= WHERE IT FITS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Straight Talk</span>
+        <h2>Where Browser Launcher Pro fits — and where it doesn't</h2>
+        <p>
+          We would rather you succeed than oversell. This is an excellent tool for
+          Windows and WSL browser estates, and it is honest about its boundaries.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="pillar reveal">
+          <span class="pillar__kicker">A Strong Fit</span>
+          <h3>Windows &amp; WSL browser estates</h3>
+          <p>Developer and QA workstations that juggle several browsers and channels; teams who run WSL and also test Linux engines; enterprises whose applications are tied to specific browser versions or channels; and regulated or air-gapped environments that cannot send telemetry to a cloud service.</p>
+        </article>
+        <article class="pillar reveal">
+          <span class="pillar__kicker">Know The Boundaries</span>
+          <h3>Not a universal fleet agent</h3>
+          <p>It is a Windows + WSL tool today, not a macOS or Linux desktop manager. It is installed manually as an unpacked extension, not auto-updated from a web store, and its registry probing, launching and WSL features depend on the small Python native host running on each workstation.</p>
+        </article>
+      </div>
+
+      <p class="bl-note reveal">
+        Note: Browser Launcher Pro is distributed directly rather than through the
+        Chrome Web Store or Microsoft Edge Add-ons. CraniumIT installs it, registers
+        the native host and configures it as part of rollout, and keeps it updated
+        alongside your other tooling.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= ROLLOUT ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Delivered By CraniumIT</span>
+        <h2>From browser chaos to a managed estate</h2>
+        <p>Our team installs and configures everything, so your engineers keep shipping while their browsers just work.</p>
+      </div>
+
+      <div class="process">
+        <article class="process__step reveal reveal--left">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Assess</h3>
+          <p>We map the browsers, channels and WSL distros your teams depend on, and the applications that require a specific one.</p>
+        </article>
+
+        <article class="process__step reveal">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+          </span>
+          <h3>Install &amp; Register</h3>
+          <p>The extension is loaded, the Python native host registered for Chrome and Edge, and browser paths detected on each workstation.</p>
+        </article>
+
+        <article class="process__step reveal">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+          </span>
+          <h3>Configure</h3>
+          <p>Custom browsers, WSL instances, version-check intervals, context-menu items and search engines are set to match how your teams work.</p>
+        </article>
+
+        <article class="process__step reveal reveal--right">
+          <span class="process__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
+          </span>
+          <h3>Train &amp; Support</h3>
+          <p>Hands-on handover, runbooks for the common cases, and ongoing support with diagnostic and repair scripts when a workstation drifts.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta cta--photo reveal">
+        <h2>Put every browser your business depends on behind one panel</h2>
+        <p>Book a walkthrough and see your own browsers, channels and WSL distros managed from a single control center.</p>
+        <a href="contact.html" class="btn btn--accent">Request a Demo</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
+          </a>
+          <p>
+            Edifies Technology. We help businesses scale, optimize, and secure their
+            digital operations with innovative, reliable and secure IT solutions.
+          </p>
+          <div class="socials">
+            <a href="https://www.facebook.com/icranium" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
+            <a href="https://www.instagram.com/craniuminformationtechnology/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://x.com/craniumIT" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
+            <a href="https://www.linkedin.com/company/cranium-information-technology" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Solutions</h4>
+          <ul class="footer__links">
+            <li><a href="solutions.html#cybersecurity">Cyber Security</a></li>
+            <li><a href="solutions.html#project-implementation">Project Implementation</a></li>
+            <li><a href="solutions.html#it-infrastructure">IT Infrastructure</a></li>
+            <li><a href="solutions.html#consulting">Consulting Services</a></li>
+            <li><a href="solutions.html#custom-software">Custom Software</a></li>
+          </ul>
+          <h4 class="footer__subhead">Our Products</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="cmms.html">CMMS Platform</a>
+              <ul class="footer__links">
+                <li><a href="cmms-pricing.html">CMMS Pricing</a></li>
+              </ul>
+            </li>
+            <li><a href="mercury.html">Mercury Mail Server</a></li>
+            <li><a href="linknest.html">LinkNest Platform</a></li>
+            <li><a href="browser-launcher.html">Browser Launcher Pro</a></li>
+            <li><a href="ssl-forge.html">SSL Forge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer__contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+              <a href="mailto:info@craniumit.com">info@craniumit.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/></svg>
+              <a href="tel:+919731599227">+91 97315 99227</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>India &middot; UAE &middot; USA</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> CraniumIT. All Rights Reserved.</span>
+        <span>
+          <a href="#">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="#">Privacy Policy</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
