@@ -1,0 +1,40 @@
+# Deploy the CIT static site to the VPS at http://198.251.72.41/cit/
+# Usage: powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\CIT\deploy-cit.ps1
+# Requires the "tunnel-vm" host alias in ~/.ssh/config (root@198.251.72.41).
+
+$ErrorActionPreference = 'Stop'
+$src  = $PSScriptRoot
+$zip  = Join-Path (Split-Path $src -Parent) "cit-site-$(Get-Date -Format yyyyMMdd-HHmm).zip"
+$name = Split-Path $zip -Leaf
+$url  = 'http://198.251.72.41/cit/'
+
+Write-Host "1/4 Building $zip"
+$html = Get-ChildItem -Path $src -File -Filter *.html | Where-Object Name -notlike '.tmp*' | ForEach-Object Name
+tar -a -c -f $zip -C $src @html css js assets
+if ($LASTEXITCODE) { throw 'Building the zip failed' }
+
+Write-Host '2/4 Uploading to VPS'
+scp $zip "tunnel-vm:/tmp/$name"
+if ($LASTEXITCODE) { throw 'Upload failed' }
+
+Write-Host '3/4 Extracting on VPS (previous version kept in /var/www/cit.old)'
+$remote = @(
+    'set -e'
+    'rm -rf /var/www/cit.new'
+    'mkdir /var/www/cit.new'
+    "unzip -q /tmp/$name -d /var/www/cit.new"
+    "rm /tmp/$name"
+    'chown -R www-data:www-data /var/www/cit.new'
+    'find /var/www/cit.new -type d -exec chmod 755 {} +'
+    'find /var/www/cit.new -type f -exec chmod 644 {} +'
+    'rm -rf /var/www/cit.old'
+    'if [ -d /var/www/cit ]; then mv /var/www/cit /var/www/cit.old; fi'
+    'mv /var/www/cit.new /var/www/cit'
+) -join '; '
+ssh tunnel-vm $remote
+if ($LASTEXITCODE) { throw 'Remote extract failed' }
+
+Write-Host '4/4 Checking live site'
+$code = curl.exe -s -o NUL -w '%{http_code}' $url
+if ($code -ne '200') { throw "Site returned HTTP $code at $url" }
+Write-Host "Done: $url is live (HTTP 200)"
