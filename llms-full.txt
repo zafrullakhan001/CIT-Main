@@ -87,10 +87,10 @@ https://craniumit.com/industries.html
 ### 4.2 LinkNest
 
 - **Pages:** https://craniumit.com/linknest.html · https://craniumit.com/linknest-pricing.html  
-- **Purpose:** Self-hosted application portal and URL governance  
-- **Key features:** Spaces; link health; SSL; URL safety; LDAP/SAML SSO; audit; MCP  
-- **Deployment:** Self-hosted or managed cloud  
-- **Plans:** Community $0; Team; Business; Enterprise  
+- **Purpose:** Application portal and URL governance (v4.0)  
+- **Key features:** Spaces; link health; SSL; URL safety; LDAP/SAML/Passkeys/TOTP 2FA; space sync; link topics; speed test; MCP; audit  
+- **Deployment:** Free self-hosted / on-prem / air-gap; optional CraniumIT cloud SaaS  
+- **Plans:** Self-Hosted $0; Cloud Starter $500/org/yr (≤1k users); Growth $1,800 (≤5k); Business $4,500 (≤15k); Scale $9,900 (≤50k); Enterprise Cloud quote  
 
 ### 4.3 Mercury Mail Server
 
@@ -120,10 +120,10 @@ https://craniumit.com/industries.html
 
 ---
 
-## 5. Pricing pattern (OpenCMMS, LinkNest, Mercury, Browser Launcher)
+## 5. Pricing pattern
 
-- **Community:** $0 USD, full features, local or Docker, community support  
-- **Team / Business / Enterprise:** Paid support; optional CraniumIT SaaS hosting; SLA tiers; included customization hours  
+- **OpenCMMS, Mercury, Browser Launcher Pro:** Community $0; Team / Business / Enterprise paid support; optional CraniumIT SaaS  
+- **LinkNest:** Self-Hosted $0 forever (full features); cloud is organisation annual fee by user band (Starter→Scale); Enterprise Cloud quote via sales — not per-user seats  
 - **RelayDesk:** Free forever on the public service (no paid tiers); private deploy by quote  
 - **Quote:** https://craniumit.com/contact.html  
 

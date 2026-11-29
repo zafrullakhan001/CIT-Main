@@ -1,6 +1,6 @@
 # CraniumIT — Product pricing overview
 
-Paid support plans follow a common pattern across **OpenCMMS**, **LinkNest**, **Mercury Mail Server**, and **Browser Launcher Pro**: **Community** ($0, local or Docker, community support), **Team**, **Business**, and **Enterprise** with optional **SaaS** or **in-house** deployment. **SSL Forge** has no separate pricing page on craniumit.com — contact for licensing. **RelayDesk** is **Free forever** ($0) for everyone on the public service — no paid tiers.
+**OpenCMMS**, **Mercury Mail Server**, and **Browser Launcher Pro** follow a common pattern: **Community** ($0), **Team**, **Business**, and **Enterprise** with optional **SaaS** or **in-house** deployment. **LinkNest** is different: **Self-Hosted $0 forever**, and cloud is an **organisation annual fee** by named-user band (not per user), with **Enterprise Cloud** quote-only. **SSL Forge** has no separate pricing page — contact for licensing. **RelayDesk** is **Free forever** ($0) on the public service.
 
 All listed USD prices are before tax unless noted on product pricing pages.
 
@@ -14,8 +14,9 @@ All listed USD prices are before tax unless noted on product pricing pages.
 ## LinkNest
 
 - **Page:** https://craniumit.com/linknest-pricing.html  
-- **Plans:** Community $0; Team; Business; Enterprise  
-- **Deployment:** Self-hosted or managed  
+- **Plans:** Self-Hosted $0 forever; Cloud Starter $500/org/yr (≤1,000 users); Cloud Growth $1,800 (≤5,000); Cloud Business $4,500 (≤15,000); Cloud Scale $9,900 (≤50,000); Enterprise Cloud quote  
+- **Deployment:** Free self-hosted / on-prem / air-gap; paid CraniumIT SaaS/cloud only  
+- **Notes:** Full feature set on every plan; cloud billed as organisation subscription, not per-user seats  
 
 ## Mercury Mail Server
 
@@ -42,4 +43,4 @@ All listed USD prices are before tax unless noted on product pricing pages.
 
 ## How to buy
 
-Use https://craniumit.com/contact.html with query params such as `?plan=Business` or `?product=linknest&plan=Team` where supported on pricing pages.
+Use https://craniumit.com/contact.html with query params such as `?plan=Business` or `?product=linknest&plan=CloudBusiness` / `?product=linknest&plan=Enterprise` where supported on pricing pages.

@@ -44,7 +44,7 @@
     {
       "id": "linknest",
       "name": "LinkNest",
-      "tagline": "Self-hosted application portal and URL governance",
+      "tagline": "Application portal and URL governance — free self-hosted, org-flat cloud",
       "urls": {
         "product": "https://craniumit.com/linknest.html",
         "pricing": "https://craniumit.com/linknest-pricing.html",
@@ -52,16 +52,28 @@
       },
       "features": [
         "Spaces, tabs, sections, and links",
-        "Uptime and SSL monitoring",
+        "Uptime, SSL monitoring, and speed tests",
         "URL safety grading",
-        "LDAP and SAML 2.0 SSO",
+        "LDAP, SAML 2.0, Passkeys, and TOTP 2FA",
+        "Space sync, link topics, Message Board",
         "Roles, groups, audit trail",
         "MCP automation over URL estate"
       ],
       "deployment": ["cloud_saas", "in_house"],
-      "pricing_plans": ["Community", "Team", "Business", "Enterprise"],
+      "pricing_plans": ["Self-Hosted", "Cloud Starter", "Cloud Growth", "Cloud Business", "Cloud Scale", "Enterprise Cloud"],
       "pricing_notes": {
-        "Community_price_usd": 0
+        "self_hosted_price_usd": 0,
+        "self_hosted": "Free forever — unlimited users and links",
+        "cloud_billing": "Organisation annual subscription by named-user band, not per-user",
+        "cloud_starter_usd_per_year": 500,
+        "cloud_starter_users": 1000,
+        "cloud_growth_usd_per_year": 1800,
+        "cloud_growth_users": 5000,
+        "cloud_business_usd_per_year": 4500,
+        "cloud_business_users": 15000,
+        "cloud_scale_usd_per_year": 9900,
+        "cloud_scale_users": 50000,
+        "enterprise_cloud": "Quote via enterprise sales — 50000+ users, private cloud, custom SLA"
       }
     },
     {

@@ -1,12 +1,13 @@
-# Deploy the CIT static site to the VPS at http://198.251.72.41/cit/
+# Deploy the CIT static site to https://cit.198-251-72-41.nip.io/
 # Usage: powershell -ExecutionPolicy Bypass -File C:\xampp\htdocs\CIT\deploy-cit.ps1
 # Requires the "tunnel-vm" host alias in ~/.ssh/config (root@198.251.72.41).
+# Docroot: /var/www/cit  |  Nginx site: /etc/nginx/sites-available/cit
 
 $ErrorActionPreference = 'Stop'
 $src  = $PSScriptRoot
 $zip  = Join-Path (Split-Path $src -Parent) "cit-site-$(Get-Date -Format yyyyMMdd-HHmm).zip"
 $name = Split-Path $zip -Leaf
-$url  = 'http://198.251.72.41/cit/'
+$url  = 'https://cit.198-251-72-41.nip.io/'
 
 Write-Host "1/4 Building $zip"
 $html = Get-ChildItem -Path $src -File -Filter *.html | Where-Object Name -notlike '.tmp*' | ForEach-Object Name
@@ -36,6 +37,7 @@ $remote = @(
     'mkdir /var/www/cit.new'
     "unzip -q /tmp/$name -d /var/www/cit.new"
     "rm /tmp/$name"
+    'mkdir -p /var/www/cit.new/acme'
     'chown -R www-data:www-data /var/www/cit.new'
     'find /var/www/cit.new -type d -exec chmod 755 {} +'
     'find /var/www/cit.new -type f -exec chmod 644 {} +'

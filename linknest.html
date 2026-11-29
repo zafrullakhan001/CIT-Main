@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LinkNest — Self-Hosted Application Portal &amp; URL Governance | CraniumIT</title>
-  <meta name="description" content="LinkNest turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Self-hosted, LDAP &amp; SAML SSO, uptime monitoring, SSL and URL-safety intelligence, version history and audit — for small teams through to global enterprises running thousands of links." />
+  <meta name="description" content="LinkNest 4.0 turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Free forever self-hosted (LDAP, SAML, Passkeys, TOTP 2FA, MCP, space sync) — optional CraniumIT cloud billed as an org annual subscription, not per user." />
   <meta name="theme-color" content="#040814" />
   <link rel="canonical" href="https://craniumit.com/linknest.html" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -12,11 +12,11 @@
   <meta property="og:site_name" content="CraniumIT" />
   <meta property="og:url" content="https://craniumit.com/linknest.html" />
   <meta property="og:title" content="LinkNest — Self-Hosted Application Portal &amp; URL Governance | CraniumIT" />
-  <meta property="og:description" content="LinkNest turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Self-hosted, LDAP &amp; SAML SSO, uptime monitoring, SSL and URL-safety intelligence, version history and audit — for small teams through to global enterprises running thousands of links." />
+  <meta property="og:description" content="LinkNest 4.0 turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Free forever self-hosted — optional CraniumIT cloud billed as an org annual subscription, not per user." />
   <meta property="og:image" content="https://craniumit.com/assets/img/brand/og-craniumit.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LinkNest — Self-Hosted Application Portal &amp; URL Governance | CraniumIT" />
-  <meta name="twitter:description" content="LinkNest turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Self-hosted, LDAP &amp; SAML SSO, uptime monitoring, SSL and URL-safety intelligence, version history and audit — for small teams through to global enterprises running thousands of links." />
+  <meta name="twitter:description" content="LinkNest 4.0 turns hundreds of internal application URLs into one curated, searchable, permissioned and health-checked launch portal. Free forever self-hosted — optional CraniumIT cloud billed as an org annual subscription, not per user." />
   <meta name="twitter:image" content="https://craniumit.com/assets/img/brand/og-craniumit.jpg" />
   <link rel="alternate" type="text/plain" title="LLM index" href="https://craniumit.com/llms.txt" />
   <link rel="alternate" type="application/json" title="Site index API" href="https://craniumit.com/api/site-index.json" />
@@ -81,9 +81,10 @@
     "@type": "SoftwareApplication",
     "@id": "https://craniumit.com/linknest.html#software",
     "name": "LinkNest",
-    "description": "Self-hosted application portal and URL governance with SSO, health checks and audit.",
+    "description": "Application portal and URL governance with SSO, health checks, MCP and audit. Free self-hosted; optional org-flat cloud SaaS.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
+    "softwareVersion": "4.0",
     "publisher": {
         "@id": "https://craniumit.com/#organization"
     },
@@ -99,18 +100,18 @@
     "mainEntity": [
         {
             "@type": "Question",
-            "name": "Must LinkNest run on our servers?",
+            "name": "Is LinkNest free to self-host?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. LinkNest is self-hosted so link data, permissions and audit logs stay inside your environment."
+                "text": "Yes. Self-hosted and on-prem deployments are free forever with the full feature set. You only pay if CraniumIT hosts LinkNest as SaaS or cloud for your organisation."
             }
         },
         {
             "@type": "Question",
-            "name": "Does it support LDAP and SAML?",
+            "name": "Does it support LDAP, SAML, Passkeys and 2FA?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. SSO integrates with LDAP and SAML identity providers for the same login your staff already use."
+                "text": "Yes. Local accounts, LDAP, SAML 2.0 SSO, optional Passkeys / WebAuthn, and optional per-user TOTP 2FA with recovery codes and trusted browsers."
             }
         },
         {
@@ -118,7 +119,7 @@
             "name": "How does URL health monitoring work?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Scheduled checks verify endpoints, TLS and response codes; unhealthy links surface in admin views and optional notifications."
+                "text": "Scheduled checks verify endpoints, TLS and response codes; unhealthy links surface in admin views and optional notifications. Speed tests cover internet, this server, or a custom probe host."
             }
         },
         {
@@ -126,7 +127,7 @@
             "name": "Can we govern thousands of links?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Categories, permissions, version history and search are built for large enterprise catalogs."
+                "text": "Yes. Categories, permissions, version history, space sync, link topics and search are built for large enterprise catalogs."
             }
         },
         {
@@ -134,7 +135,7 @@
             "name": "Where are pricing details?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "See linknest-pricing.html for Community through Enterprise support tiers."
+                "text": "See linknest-pricing.html — free self-hosted forever; cloud plans are organisation annual fees by user band, not per-user seats. Enterprise cloud is quote-only via sales."
             }
         }
     ]
@@ -363,17 +364,19 @@
 <!-- ================= PAGE HERO ================= -->
   <section class="page-hero page-hero--photo page-hero--linknest">
     <div class="container">
-      <span class="eyebrow">LinkNest Platform</span>
+      <span class="eyebrow">LinkNest Platform · 4.0</span>
       <h1>One front door for the thousands of URLs your business runs on</h1>
       <p>
-        LinkNest is a self-hosted application portal and URL governance platform.
+        LinkNest is an application portal and URL governance platform.
         It turns a sprawl of internal links — ERP, CRM, HR, ticketing, dashboards,
         monitoring, warehouse tools and vendor portals — into one curated,
-        searchable, permissioned and health-checked launch page.
+        searchable, permissioned and health-checked launch page. Self-host free forever,
+        or let CraniumIT run cloud SaaS for a flat organisation fee.
       </p>
       <div class="page-hero__actions">
         <a href="contact.html" class="btn btn--accent">Request a Demo</a>
-        <a href="#capabilities" class="btn btn--ghost">Explore Features</a>
+        <a href="#whats-new" class="btn btn--ghost">What&rsquo;s New in 4.0</a>
+        <a href="linknest-pricing.html" class="btn btn--ghost">Free Self-Hosted · Cloud Plans</a>
       </div>
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
@@ -387,6 +390,7 @@
   <div class="jump-bar-wrap">
     <div class="container">
       <nav class="jump-bar" aria-label="On this page">
+        <a href="#whats-new">What&rsquo;s new</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#features">Features</a>
         <a href="#enterprise">Enterprise</a>
@@ -404,11 +408,11 @@
       <div class="at-a-glance reveal">
           <div>
             <span class="eyebrow">Deployment</span>
-            <p>Self-hosted PHP application on your infrastructure.</p>
+            <p>Free self-hosted on your infrastructure, or optional CraniumIT cloud SaaS.</p>
           </div>
           <div>
             <span class="eyebrow">Air-gap</span>
-            <p>Runs without external SaaS — ideal for regulated intranets.</p>
+            <p>On-prem and air-gap ready — no mandatory cloud dependency.</p>
           </div>
           <div>
             <span class="eyebrow">Best for</span>
@@ -416,7 +420,7 @@
           </div>
           <div>
             <span class="eyebrow">Pricing</span>
-            <p><a href="linknest-pricing.html">LinkNest support &amp; pricing</a></p>
+            <p><a href="linknest-pricing.html">Free self-hosted · org cloud plans</a></p>
           </div>
       </div>
     </div>
@@ -438,20 +442,21 @@
         <p>
           LinkNest gives every application one canonical, permissioned home inside a
           shared <strong>Space</strong>, and gives IT a console to monitor, scope, version
-          and audit it. It is a single PHP&nbsp;+&nbsp;SQLite application with a React UI that
-          you host on your own server — no SaaS dependency, no per-user licensing, and
-          no data leaving your network.
+          and audit it. It is a single PHP&nbsp;+&nbsp;SQLite application with a React UI —
+          free forever when you self-host, with no per-user licensing. Prefer not to run
+          servers? Optional CraniumIT cloud SaaS is billed as a flat organisation fee.
         </p>
         <ul class="split__list">
           <li><span class="tick">&#10003;</span> Every application gets one official URL, in a Space your teams can actually find</li>
           <li><span class="tick">&#10003;</span> <span>Health, latency, certificate expiry and safety grading shown <em>before</em> someone clicks</span></li>
           <li><span class="tick">&#10003;</span> Role, group, invitation and rule-based access on every space and every link</li>
-          <li><span class="tick">&#10003;</span> Self-hosted on Windows&nbsp;/&nbsp;XAMPP, Apache or Docker — and it works fully air-gapped</li>
+          <li><span class="tick">&#10003;</span> Self-hosted on Windows&nbsp;/&nbsp;XAMPP, Apache or Docker — air-gap ready — or CraniumIT-managed cloud</li>
         </ul>
         <div class="sector__tags">
-          <span>Self-Hosted</span>
+          <span>Free Self-Hosted</span>
           <span>No Per-User Licence</span>
           <span>Air-Gap Ready</span>
+          <span>Optional Cloud SaaS</span>
         </div>
       </div>
       <div class="media-frame reveal reveal--right">
@@ -526,8 +531,71 @@
     </div>
   </section>
 
+  <!-- ================= WHAT'S NEW IN 4.0 ================= -->
+  <section class="section" id="whats-new">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">LinkNest 4.0</span>
+        <h2>What&rsquo;s new in the latest major release</h2>
+        <p>
+          Built for teams already running LinkNest in production — additive schema,
+          no breaking changes, same spaces and history after upgrade.
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <h3>TOTP two-factor authentication</h3>
+          <p>
+            Optional per-user TOTP after Local or LDAP password login, with recovery
+            codes, 30-day trusted browsers and admin reset — alongside Passkeys /
+            WebAuthn already in the platform.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Space sync across instances</h3>
+          <p>
+            After you export and import a space, pull updates from the source
+            instance so multi-site clones and branded folders stay aligned without
+            re-copying content by hand.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Link topics with revision history</h3>
+          <p>
+            Information, Notes and Maintenance topics on each link, with revisions —
+            so operators see the right context before they click.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Message Board upgrades</h3>
+          <p>
+            Per-tab messages, show-on-card banners, place notices above or below
+            tabs, choose fonts and sizes, and run a seamless marquee when you need
+            attention on the shop floor.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Speed test &amp; System Runtime</h3>
+          <p>
+            Probe internet, this server or a custom allow-listed host. Admins get a
+            read-only System Runtime panel for PHP, Node, web server and SQLite
+            versions with vendor patch guidance.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Archive &amp; Recycle Bin clarity</h3>
+          <p>
+            Archived-space banners show who archived and when; soft-deleted spaces
+            open as a read-only preview with Restore or Delete forever — so lifecycle
+            mistakes are recoverable.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= UNIQUE FEATURES ================= -->
-  <section class="section" id="capabilities">
+  <section class="section section--soft" id="capabilities">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">What Makes It Different</span>
@@ -601,8 +669,9 @@
           <p>
             Local accounts, <strong>LDAP</strong> bind and search with group mapping and
             display-name sync so real names appear next to login ids, <strong>SAML 2.0</strong>
-            single sign-on with SP metadata and connection testing, and optional
-            <strong>Passkeys / WebAuthn</strong> — plus login allow-lists, browser
+            single sign-on with SP metadata and connection testing, optional
+            <strong>Passkeys / WebAuthn</strong>, and optional <strong>TOTP 2FA</strong>
+            with recovery codes and trusted browsers — plus login allow-lists, browser
             fingerprint locking and a self-registration approval queue.
           </p>
         </article>
@@ -629,9 +698,10 @@
           <p>
             In-app application updates from GitHub commits or releases, with an
             automatic SQLite snapshot and one-click database restore. Database
-            snapshot / export / import / vacuum, index optimisation, an Apache
-            monitoring dashboard (mod_status, top access-log paths, OPcache, PHP
-            memory, disk, log purge) and built-in load-test tooling.
+            snapshot / export / import / vacuum, index optimisation, cross-instance
+            space sync, a System Runtime panel, an Apache monitoring dashboard
+            (mod_status, top access-log paths, OPcache, PHP memory, disk, log purge)
+            and built-in load-test tooling.
           </p>
         </article>
 
@@ -666,7 +736,7 @@
   </section>
 
   <!-- ================= CAPABILITY CATALOGUE ================= -->
-  <section class="section section--soft" id="features">
+  <section class="section" id="features">
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Feature Catalogue</span>
@@ -727,8 +797,8 @@
           <div>
             <h3>Access, identity &amp; security</h3>
             <p>
-              Four authentication routes — local, LDAP, SAML 2.0 SSO and optional
-              Passkeys / WebAuthn — with guest mode for kiosks and shop-floor
+              Local accounts, LDAP, SAML 2.0 SSO, optional Passkeys / WebAuthn and
+              optional TOTP 2FA — with guest mode for kiosks and shop-floor
               displays, a pending-user approval queue, blocked-user and login
               allow-lists, fingerprint locking, roles with widget and space
               permissions, teams, user groups and per-user granular space-admin
@@ -743,10 +813,12 @@
             <h3>Governance, audit &amp; lifecycle</h3>
             <p>
               Every save creates a version you can compare side by side, tag, comment
-              and lock, then restore. Recycle bin, archive, scheduled and expired tabs
-              keep the active portal clean, while scheduled publishing and expiry make
-              campaign or seasonal applications appear and disappear automatically. A
-              per-space message board carries notices to the people who need them.
+              and lock, then restore. Recycle bin and archive banners, scheduled and
+              expired tabs, and link topics (Information, Notes, Maintenance) with
+              revision history keep the estate documented. A per-space Message Board —
+              with per-tab scoping, card banners, fonts and marquee — carries notices
+              to the people who need them. Space sync keeps imported spaces updated
+              from their source instance.
             </p>
           </div>
         </article>
@@ -759,8 +831,9 @@
               Built-in uptime monitors for HTTP(S), keyword, header, port, ping, DNS,
               SSL and JSON checks, with intervals, timeouts, warning thresholds,
               maintenance windows, status board, uptime calendar and incident history.
-              A notification engine with per-monitor rules, templates, multiple SMTP
-              servers, a Python outbox and recovery e-mails.
+              Speed tests for internet, this server or a custom host. A notification
+              engine with per-monitor rules, templates, multiple SMTP servers, a Python
+              outbox and recovery e-mails with downtime detail.
             </p>
           </div>
         </article>
@@ -956,8 +1029,9 @@
         <span class="eyebrow">Platform &amp; Deployment</span>
         <h2>Boring where it counts — easy to run, easy to recover</h2>
         <p>
-          Built on a stack your team already knows, with no managed service in the
-          middle and no mandatory cloud dependency.
+          Built on a stack your team already knows. Self-host on your network with no
+          mandatory cloud dependency — or choose optional CraniumIT-managed SaaS when
+          you would rather not run the servers.
         </p>
       </div>
 
@@ -1028,9 +1102,10 @@
           </span>
           <h3>Yours, on your own network</h3>
           <p>
-            No per-user licence, no seat counting and no vendor holding your link
-            inventory. All data stays in your own SQLite file, and the platform keeps
-            working with the internet unplugged.
+            Self-hosted is free forever — no per-user licence and no seat counting.
+            All data stays in your own SQLite file, and the platform keeps working with
+            the internet unplugged. Cloud SaaS, when you want it, is a flat organisation
+            fee — still not billed per user.
           </p>
         </article>
       </div>
@@ -1092,24 +1167,24 @@
       </div>
       <div class="faq reveal">
           <details open>
-            <summary>Must LinkNest run on our servers?</summary>
-            <p>Yes. LinkNest is self-hosted so link data, permissions and audit logs stay inside your environment.</p>
+            <summary>Is LinkNest free to self-host?</summary>
+            <p>Yes. Self-hosted and on-prem deployments — including air-gapped installs — are free forever with the full feature set. You only pay if CraniumIT hosts LinkNest as SaaS or cloud for your organisation.</p>
           </details>
           <details>
-            <summary>Does it support LDAP and SAML?</summary>
-            <p>Yes. SSO integrates with LDAP and SAML identity providers for the same login your staff already use.</p>
+            <summary>Does it support LDAP, SAML, Passkeys and 2FA?</summary>
+            <p>Yes. Local accounts, LDAP, SAML 2.0 SSO, optional Passkeys / WebAuthn, and optional per-user TOTP 2FA with recovery codes and trusted browsers.</p>
           </details>
           <details>
             <summary>How does URL health monitoring work?</summary>
-            <p>Scheduled checks verify endpoints, TLS and response codes; unhealthy links surface in admin views and optional notifications.</p>
+            <p>Scheduled checks verify endpoints, TLS and response codes; unhealthy links surface in admin views and optional notifications. Speed tests cover internet, this server, or a custom probe host.</p>
           </details>
           <details>
             <summary>Can we govern thousands of links?</summary>
-            <p>Yes. Categories, permissions, version history and search are built for large enterprise catalogs.</p>
+            <p>Yes. Categories, permissions, version history, space sync, link topics and search are built for large enterprise catalogs.</p>
           </details>
           <details>
             <summary>Where are pricing details?</summary>
-            <p>See linknest-pricing.html for Community through Enterprise support tiers.</p>
+            <p>See <a href="linknest-pricing.html">LinkNest pricing</a> — free self-hosted forever; cloud plans are organisation annual fees by user band (not per-user seats). Enterprise cloud is quote-only via the sales team.</p>
           </details>
       </div>
     </div>

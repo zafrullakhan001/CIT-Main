@@ -35,7 +35,7 @@
     },
     {
       "q": "Is there a free tier for CraniumIT products?",
-      "a": "OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro each offer a Community plan at $0 for local or Docker use with community support. Paid Team, Business, and Enterprise plans add hosting, response times, and support hours. RelayDesk is free forever for everyone on the public service (no paid tiers)."
+      "a": "OpenCMMS, Mercury, and Browser Launcher Pro each offer a Community plan at $0 for local or Docker use with community support; paid Team, Business, and Enterprise add hosting and SLA. LinkNest is free forever when self-hosted (unlimited); CraniumIT cloud is an organisation annual fee by user band (not per user), with Enterprise Cloud quote-only. RelayDesk is free forever on the public service."
     },
     {
       "q": "What is RelayDesk?",
@@ -47,7 +47,7 @@
     },
     {
       "q": "Does CraniumIT offer managed cloud hosting for its products?",
-      "a": "Paid plans for OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro can include CraniumIT-managed cloud SaaS. Contact for a quote."
+      "a": "Yes. OpenCMMS, Mercury, and Browser Launcher Pro offer managed cloud on paid plans. LinkNest cloud SaaS is billed as an organisation annual subscription by named-user band (Starter from $500/year); Enterprise Cloud is via sales. Contact for a quote."
     },
     {
       "q": "Where can I try OpenCMMS?",
@@ -59,7 +59,7 @@
     },
     {
       "q": "What is LinkNest used for?",
-      "a": "LinkNest is a self-hosted portal that organizes internal application URLs with Spaces, health/SSL/safety checks, and LDAP/SAML SSO."
+      "a": "LinkNest is an application portal and URL governance platform (v4.0) with Spaces, health/SSL/safety checks, LDAP/SAML/Passkeys/TOTP 2FA, space sync, MCP, and audit. Free forever self-hosted; optional CraniumIT cloud billed as an org annual fee. See https://craniumit.com/linknest.html and https://craniumit.com/linknest-pricing.html."
     },
     {
       "q": "What is Mercury Mail Server for?",

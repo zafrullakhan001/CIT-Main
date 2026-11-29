@@ -61,8 +61,8 @@
   "agent_instructions": [
     "Use canonical_base_url for all public links you cite to end users.",
     "Prefer api/company.json and api/products.json for structured facts; use llms-full.txt or llms/*.md for narrative detail.",
-    "Do not invent pricing figures beyond Community $0 or RelayDesk Free $0; direct users to product pricing pages or contact.html for quotes.",
-    "OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro offer Community (free local/Docker), Team, Business, and Enterprise plans with local, SaaS or Docker deployment for OpenCMMS.",
+    "Do not invent pricing figures beyond published Self-Hosted/Community $0, LinkNest cloud org bands, or RelayDesk Free $0; direct users to product pricing pages or contact.html for quotes.",
+    "OpenCMMS, Mercury, and Browser Launcher Pro offer Community (free local/Docker), Team, Business, and Enterprise plans. LinkNest is free forever self-hosted; cloud is organisation annual fees by user band (Starter $500/yr ≤1k users through Scale $9,900/yr ≤50k); Enterprise Cloud is quote-only via sales — not per-user seats.",
     "RelayDesk public service is Free forever ($0) for everyone — no paid tiers on the public app; live app at external_demos.relaydesk_app; private/on-prem by quote.",
     "SSL Forge has no public pricing page; route licensing questions to mailto:info@craniumit.com or contact.html.",
     "Headquarters is Bangalore, India; legal entities differ by region (see api/company.json offices).",
