@@ -1,0 +1,103 @@
+{
+  "name": "Cranium Information Technology",
+  "short_name": "CraniumIT",
+  "tagline": "Edifies Technology",
+  "canonical_url": "https://craniumit.com",
+  "description": "IT solutions and services company offering cybersecurity, infrastructure, consulting, outsourcing, custom software, and proprietary products for regulated and enterprise clients.",
+  "email": "info@craniumit.com",
+  "offices": [
+    {
+      "region": "India",
+      "role": "headquarters",
+      "legal_entity": "Cranium Information Technology",
+      "address_lines": [
+        "47 Nandidurga Road",
+        "Bangalore 560046",
+        "India"
+      ],
+      "phone": "+91 97315 99227",
+      "timezone_note": "IST"
+    },
+    {
+      "region": "UAE",
+      "legal_entity": "Cranium IT FZE",
+      "address_lines": [
+        "Rakez Free Trade Zone",
+        "Dubai 10055",
+        "UAE"
+      ],
+      "phone": "+971 56 242 1671"
+    },
+    {
+      "region": "USA",
+      "legal_entity": "Cranium IT INC.",
+      "address_lines": [
+        "10292 Center Drive",
+        "Villa Park, CA 92861",
+        "USA"
+      ],
+      "phone": "+1 415 767 5737"
+    }
+  ],
+  "leadership": [
+    {
+      "name": "Junaid Ahmed",
+      "title": "Managing Director"
+    },
+    {
+      "name": "Dr. Ebenezer Bobson",
+      "title": "Director"
+    },
+    {
+      "name": "Mahmood Ashraf",
+      "title": "Director"
+    },
+    {
+      "name": "James Stokes",
+      "title": "Director"
+    }
+  ],
+  "clients": [
+    "Forvia",
+    "Collabera",
+    "Blueprint",
+    "Aaseya",
+    "Inteva",
+    "India Today",
+    "Free Will",
+    "Nikon",
+    "Oracle",
+    "PwC",
+    "Targus",
+    "Yash",
+    "Kyndryl"
+  ],
+  "certifications": [
+    {
+      "name": "ISO",
+      "description": "ISO certified organization",
+      "document_url": "https://craniumit.com/assets/docs/craniumit-iso-certificates.pdf"
+    }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/icranium",
+    "instagram": "https://www.instagram.com/craniuminformationtechnology/",
+    "x": "https://x.com/craniumIT",
+    "linkedin": "https://www.linkedin.com/company/cranium-information-technology"
+  },
+  "contacts": {
+    "general_email": "info@craniumit.com",
+    "contact_page": "https://craniumit.com/contact.html",
+    "business_hours": "Mon–Fri 9:00–18:00 (regional); 24/7 SOC for managed security engagements"
+  },
+  "industries_served": [
+    "Automotive & Manufacturing",
+    "Defence",
+    "Finance",
+    "Healthcare",
+    "AI & Machine Learning",
+    "Education"
+  ],
+  "service_lines_count": 6,
+  "products_count": 5
+}

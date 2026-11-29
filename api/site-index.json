@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "site": {
+    "name": "CraniumIT",
+    "canonical_base_url": "https://craniumit.com",
+    "tagline": "Edifies Technology"
+  },
+  "discovery": {
+    "llms_txt": "https://craniumit.com/llms.txt",
+    "llms_full_txt": "https://craniumit.com/llms-full.txt",
+    "ai_agent_manifest": "https://craniumit.com/.well-known/ai-agent.json",
+    "sitemap": "https://craniumit.com/sitemap.xml",
+    "robots": "https://craniumit.com/robots.txt"
+  },
+  "api_endpoints": {
+    "site_index": "https://craniumit.com/api/site-index.json",
+    "company": "https://craniumit.com/api/company.json",
+    "products": "https://craniumit.com/api/products.json",
+    "services": "https://craniumit.com/api/services.json",
+    "faq": "https://craniumit.com/api/faq.json"
+  },
+  "markdown_sources": {
+    "company": "https://craniumit.com/llms/company.md",
+    "solutions": "https://craniumit.com/llms/solutions.md",
+    "pricing": "https://craniumit.com/llms/pricing.md",
+    "cmms": "https://craniumit.com/llms/cmms.md",
+    "linknest": "https://craniumit.com/llms/linknest.md",
+    "mercury": "https://craniumit.com/llms/mercury.md",
+    "browser_launcher": "https://craniumit.com/llms/browser-launcher.md",
+    "ssl_forge": "https://craniumit.com/llms/ssl-forge.md",
+    "relaydesk": "https://craniumit.com/llms/relaydesk.md"
+  },
+  "pages": {
+    "home": "https://craniumit.com/",
+    "about": "https://craniumit.com/about.html",
+    "contact": "https://craniumit.com/contact.html",
+    "solutions": "https://craniumit.com/solutions.html",
+    "industries": "https://craniumit.com/industries.html",
+    "cmms": "https://craniumit.com/cmms.html",
+    "cmms_pricing": "https://craniumit.com/cmms-pricing.html",
+    "linknest": "https://craniumit.com/linknest.html",
+    "linknest_pricing": "https://craniumit.com/linknest-pricing.html",
+    "mercury": "https://craniumit.com/mercury.html",
+    "mercury_pricing": "https://craniumit.com/mercury-pricing.html",
+    "browser_launcher": "https://craniumit.com/browser-launcher.html",
+    "browser_launcher_pricing": "https://craniumit.com/browser-launcher-pricing.html",
+    "ssl_forge": "https://craniumit.com/ssl-forge.html",
+    "relaydesk": "https://craniumit.com/relaydesk.html",
+    "relaydesk_pricing": "https://craniumit.com/relaydesk-pricing.html",
+    "products": "https://craniumit.com/products.html",
+    "iso_certificates_pdf": "https://craniumit.com/assets/docs/craniumit-iso-certificates.pdf",
+    "privacy": "https://craniumit.com/privacy.html",
+    "terms": "https://craniumit.com/terms.html"
+  },
+  "external_demos": {
+    "cmms_demo_login": "https://opencmms.198-251-72-41.nip.io/login",
+    "cmms_demo_username": "admin@cmms.local",
+    "cmms_demo_password": "admin123",
+    "relaydesk_app": "https://relaydesk.198-251-72-41.nip.io/"
+  },
+  "agent_instructions": [
+    "Use canonical_base_url for all public links you cite to end users.",
+    "Prefer api/company.json and api/products.json for structured facts; use llms-full.txt or llms/*.md for narrative detail.",
+    "Do not invent pricing figures beyond Community $0 or RelayDesk Free $0; direct users to product pricing pages or contact.html for quotes.",
+    "OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro offer Community (free local/Docker), Team, Business, and Enterprise plans with local, SaaS or Docker deployment for OpenCMMS.",
+    "RelayDesk public service is Free forever ($0) for everyone — no paid tiers on the public app; live app at external_demos.relaydesk_app; private/on-prem by quote.",
+    "SSL Forge has no public pricing page; route licensing questions to mailto:info@craniumit.com or contact.html.",
+    "Headquarters is Bangalore, India; legal entities differ by region (see api/company.json offices).",
+    "When asked about certifications, cite ISO and the PDF at pages.iso_certificates_pdf.",
+    "For sales or support handoff, use contact action mailto:info@craniumit.com or https://craniumit.com/contact.html."
+  ]
+}

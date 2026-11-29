@@ -1,0 +1,159 @@
+{
+  "vendor": "CraniumIT",
+  "products": [
+    {
+      "id": "cmms",
+      "name": "OpenCMMS",
+      "tagline": "AI-powered maintenance for healthcare and biomedical engineering",
+      "urls": {
+        "product": "https://craniumit.com/cmms.html",
+        "pricing": "https://craniumit.com/cmms-pricing.html",
+        "markdown": "https://craniumit.com/llms/cmms.md",
+        "demo": "https://opencmms.198-251-72-41.nip.io/login"
+      },
+      "demo_credentials": {
+        "username": "admin@cmms.local",
+        "password": "admin123"
+      },
+      "features": [
+        "Torque CMMS advisor and Resource Manager advisor",
+        "Ask CMMS",
+        "AI import assistant",
+        "Documents to asset packages",
+        "Diagnostics and maintenance captures",
+        "PM and inspection gap suggestions",
+        "Recall watch",
+        "CVE / vulnerability triage",
+        "MCP agents and AI integrations",
+        "Work order and asset lifecycle management",
+        "Inspections, shutdowns, permits, incidents",
+        "Reliability and predictive maintenance",
+        "Field mobile with offline queue",
+        "Morning News digests",
+        "LDAP and SAML SSO",
+        "REST API and webhooks"
+      ],
+      "deployment": ["local", "saas", "docker"],
+      "pricing_plans": ["Community", "Team", "Business", "Enterprise"],
+      "pricing_notes": {
+        "Community_price_usd": 0,
+        "paid_tiers_add": "hosting, SLA response times, included customization hours"
+      },
+      "primary_industries": ["Healthcare", "Facilities", "Biomedical"]
+    },
+    {
+      "id": "linknest",
+      "name": "LinkNest",
+      "tagline": "Self-hosted application portal and URL governance",
+      "urls": {
+        "product": "https://craniumit.com/linknest.html",
+        "pricing": "https://craniumit.com/linknest-pricing.html",
+        "markdown": "https://craniumit.com/llms/linknest.md"
+      },
+      "features": [
+        "Spaces, tabs, sections, and links",
+        "Uptime and SSL monitoring",
+        "URL safety grading",
+        "LDAP and SAML 2.0 SSO",
+        "Roles, groups, audit trail",
+        "MCP automation over URL estate"
+      ],
+      "deployment": ["cloud_saas", "in_house"],
+      "pricing_plans": ["Community", "Team", "Business", "Enterprise"],
+      "pricing_notes": {
+        "Community_price_usd": 0
+      }
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury Mail Server",
+      "tagline": "Local SMTP, POP3, IMAP with browser admin panel for dev and QA",
+      "urls": {
+        "product": "https://craniumit.com/mercury.html",
+        "pricing": "https://craniumit.com/mercury-pricing.html",
+        "markdown": "https://craniumit.com/llms/mercury.md"
+      },
+      "features": [
+        "SMTP, POP3, IMAP",
+        "Browser-based administration panel",
+        "Lab and air-gapped deployment options",
+        "Multi-host enterprise support"
+      ],
+      "deployment": ["in_house_windows", "managed"],
+      "pricing_plans": ["Community", "Team", "Business", "Enterprise"],
+      "pricing_notes": {
+        "Community_price_usd": 0
+      }
+    },
+    {
+      "id": "browser-launcher",
+      "name": "Browser Launcher Pro",
+      "tagline": "Chrome/Edge MV3 extension with native host for Windows and WSL",
+      "urls": {
+        "product": "https://craniumit.com/browser-launcher.html",
+        "pricing": "https://craniumit.com/browser-launcher-pricing.html",
+        "markdown": "https://craniumit.com/llms/browser-launcher.md"
+      },
+      "features": [
+        "Chrome and Edge Manifest V3 extension",
+        "Native messaging host",
+        "WSL browser management",
+        "Custom browser definitions",
+        "Enterprise ITSM integrations"
+      ],
+      "deployment": ["workstation_install"],
+      "pricing_plans": ["Community", "Team", "Business", "Enterprise"],
+      "pricing_notes": {
+        "Community_price_usd": 0
+      }
+    },
+    {
+      "id": "ssl-forge",
+      "name": "SSL Forge",
+      "tagline": "Browser-first SSL and PKI toolkit",
+      "urls": {
+        "product": "https://craniumit.com/ssl-forge.html",
+        "pricing": null,
+        "markdown": "https://craniumit.com/llms/ssl-forge.md"
+      },
+      "features": [
+        "CSR and key generation in browser",
+        "Certificate decode, diff, format conversion",
+        "Chain validation",
+        "Graded SSL URL checker and live TLS probe",
+        "OCSP, CRL, Certificate Transparency lookups",
+        "Air-gapped and enterprise governance patterns"
+      ],
+      "deployment": ["self_hosted"],
+      "pricing_plans": [],
+      "pricing_notes": {
+        "contact": "info@craniumit.com"
+      }
+    },
+    {
+      "id": "relaydesk",
+      "name": "RelayDesk",
+      "tagline": "Free encrypted remote screen sharing with room codes and host approval",
+      "urls": {
+        "product": "https://craniumit.com/relaydesk.html",
+        "pricing": "https://craniumit.com/relaydesk-pricing.html",
+        "markdown": "https://craniumit.com/llms/relaydesk.md",
+        "demo": "https://relaydesk.198-251-72-41.nip.io/"
+      },
+      "features": [
+        "9-digit room code with host approval",
+        "End-to-end WebRTC encryption",
+        "Optional quantum-safe ML-KEM-768 + X25519 layer",
+        "Chat, files, voice, annotate, and local recordings",
+        "Remote control only when granted",
+        "Browser, Windows desktop, and Android"
+      ],
+      "deployment": ["cloud_saas"],
+      "pricing_plans": ["Free"],
+      "pricing_notes": {
+        "Free_price_usd": 0,
+        "notes": "Public service free forever for everyone; contact for private/on-prem deployment"
+      }
+    }
+  ]
+}

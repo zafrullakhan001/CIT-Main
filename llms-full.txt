@@ -1,0 +1,148 @@
+# CraniumIT — Full knowledge base
+
+> Machine-readable overview of Cranium Information Technology (CraniumIT), tagline **Edifies Technology**. Canonical site: https://craniumit.com · Email: info@craniumit.com · Structured APIs: https://craniumit.com/api/
+
+---
+
+## 1. Company
+
+**Names:** Cranium Information Technology; **CraniumIT**  
+**Tagline:** Edifies Technology  
+**Mission:** Deliver top-tier IT solutions, support, and security upgrades; bridge businesses and cutting-edge technology with scalable, future-proof strategies.  
+**ISO:** Certified — PDF at https://craniumit.com/assets/docs/craniumit-iso-certificates.pdf
+
+### Offices
+
+| Region | Legal entity | Address | Phone |
+|--------|--------------|---------|-------|
+| India (HQ) | Cranium Information Technology | 47 Nandidurga Road, Bangalore 560046, India | +91 97315 99227 |
+| UAE | Cranium IT FZE | Rakez Free Trade Zone, Dubai 10055, UAE | +971 56 242 1671 |
+| USA | Cranium IT INC. | 10292 Center Drive, Villa Park, CA 92861, USA | +1 415 767 5737 |
+
+### Leadership
+
+- **Junaid Ahmed** — Managing Director  
+- **Dr. Ebenezer Bobson** — Director  
+- **Mahmood Ashraf** — Director  
+- **James Stokes** — Director  
+
+### Clients (representative)
+
+Forvia, Collabera, Blueprint Technologies, Aaseya, Inteva Products, India Today, Free Will Solutions, Kyndryl, Nikon, Oracle, PwC, Targus, Yash Technologies
+
+### Social
+
+- Facebook: https://www.facebook.com/icranium  
+- Instagram: https://www.instagram.com/craniuminformationtechnology/  
+- X: https://x.com/craniumIT  
+- LinkedIn: https://www.linkedin.com/company/cranium-information-technology  
+
+### Contact
+
+- Email: info@craniumit.com  
+- Form: https://craniumit.com/contact.html  
+- Hours: Mon–Fri 9:00–18:00 (regional); 24/7 SOC for managed security  
+
+---
+
+## 2. Services (6)
+
+Detail: https://craniumit.com/solutions.html
+
+1. **Cyber Security** — Threat detection, VA/PT, 24/7 monitoring, GRC, IAM, training  
+2. **Project Implementation** — Architecture, PM, integration, migration, QA, rollout  
+3. **IT Infrastructure** — Network, compute, cloud/hybrid, DR, monitoring  
+4. **Consulting Services** — Strategy roadmaps, assessments, vendor advisory, change  
+5. **Outsourcing & Contracting** — Managed IT, staff aug, retainers, delivery teams  
+6. **Custom Software Development** — Web/mobile/enterprise apps, APIs, DevOps  
+
+---
+
+## 3. Industries (6)
+
+https://craniumit.com/industries.html
+
+- Automotive & Manufacturing  
+- Defence  
+- Finance  
+- Healthcare  
+- AI & Machine Learning  
+- Education  
+
+---
+
+## 4. Products (6)
+
+### 4.1 OpenCMMS
+
+- **Pages:** https://craniumit.com/cmms.html · https://craniumit.com/cmms-pricing.html  
+- **Demo:** https://opencmms.198-251-72-41.nip.io/login  
+- **Demo login:** admin@cmms.local / admin123
+- **Purpose:** AI-powered CMMS for healthcare, biomedical, and facilities maintenance  
+- **Key features:** Torque advisor; Ask CMMS; AI import; documents-to-assets; diagnostics; PM/inspection gap suggestions; recall watch; CVE triage; MCP agents; work orders; assets; inspections; shutdowns/permits; reliability; field mobile; Morning News; LDAP/SAML SSO; API/webhooks  
+- **Usability:** Role-adaptive nav; Ctrl+K search; customizable dashboard; 60+ regional presets; mobile offline queue  
+- **Deployment:** Local, SaaS (CraniumIT-managed), or Docker (including HA)  
+- **Plans:** Community $0; Team; Business; Enterprise  
+
+### 4.2 LinkNest
+
+- **Pages:** https://craniumit.com/linknest.html · https://craniumit.com/linknest-pricing.html  
+- **Purpose:** Self-hosted application portal and URL governance  
+- **Key features:** Spaces; link health; SSL; URL safety; LDAP/SAML SSO; audit; MCP  
+- **Deployment:** Self-hosted or managed cloud  
+- **Plans:** Community $0; Team; Business; Enterprise  
+
+### 4.3 Mercury Mail Server
+
+- **Pages:** https://craniumit.com/mercury.html · https://craniumit.com/mercury-pricing.html  
+- **Purpose:** SMTP, POP3, IMAP + browser panel for dev/QA/labs  
+- **Deployment:** Windows hosts — in-house or managed  
+- **Plans:** Community $0; Team; Business; Enterprise  
+
+### 4.4 Browser Launcher Pro
+
+- **Pages:** https://craniumit.com/browser-launcher.html · https://craniumit.com/browser-launcher-pricing.html  
+- **Purpose:** Chrome/Edge MV3 extension + native host for Windows/WSL browsers  
+- **Plans:** Community $0; Team; Business; Enterprise  
+
+### 4.5 SSL Forge
+
+- **Page:** https://craniumit.com/ssl-forge.html (no separate pricing page)  
+- **Purpose:** Browser-first SSL/PKI — CSR, validation, chain tools, CT/OCSP/CRL  
+- **Licensing:** Contact info@craniumit.com  
+
+### 4.6 RelayDesk
+
+- **Pages:** https://craniumit.com/relaydesk.html · https://craniumit.com/relaydesk-pricing.html  
+- **Live app:** https://relaydesk.198-251-72-41.nip.io/  
+- **Purpose:** Free encrypted remote screen sharing with room codes and host approval  
+- **Plans:** Free forever ($0) for everyone on the public service; private/on-prem by quote  
+
+---
+
+## 5. Pricing pattern (OpenCMMS, LinkNest, Mercury, Browser Launcher)
+
+- **Community:** $0 USD, full features, local or Docker, community support  
+- **Team / Business / Enterprise:** Paid support; optional CraniumIT SaaS hosting; SLA tiers; included customization hours  
+- **RelayDesk:** Free forever on the public service (no paid tiers); private deploy by quote  
+- **Quote:** https://craniumit.com/contact.html  
+
+---
+
+## 6. Agent resources
+
+| Resource | URL |
+|----------|-----|
+| llms.txt | https://craniumit.com/llms.txt |
+| This file | https://craniumit.com/llms-full.txt |
+| AI manifest | https://craniumit.com/.well-known/ai-agent.json |
+| Site index JSON | https://craniumit.com/api/site-index.json |
+| Company JSON | https://craniumit.com/api/company.json |
+| Products JSON | https://craniumit.com/api/products.json |
+| Services JSON | https://craniumit.com/api/services.json |
+| FAQ JSON | https://craniumit.com/api/faq.json |
+| Markdown folder | https://craniumit.com/llms/ |
+
+---
+
+*Last compiled for AI-agent consumption. Prefer JSON APIs for facts; HTML pages for marketing nuance.*

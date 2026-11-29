@@ -1,0 +1,47 @@
+{
+  "name": "CraniumIT",
+  "description": "AI-agent discovery manifest for Cranium Information Technology (CraniumIT) — Edifies Technology. Use these URLs for company facts, products, services, FAQs, and contact routing.",
+  "canonical_url": "https://craniumit.com",
+  "version": "1.0",
+  "urls": {
+    "llms_txt": "https://craniumit.com/llms.txt",
+    "llms_full_txt": "https://craniumit.com/llms-full.txt",
+    "sitemap": "https://craniumit.com/sitemap.xml",
+    "api": {
+      "site_index": "https://craniumit.com/api/site-index.json",
+      "company": "https://craniumit.com/api/company.json",
+      "products": "https://craniumit.com/api/products.json",
+      "services": "https://craniumit.com/api/services.json",
+      "faq": "https://craniumit.com/api/faq.json"
+    },
+    "markdown": {
+      "company": "https://craniumit.com/llms/company.md",
+      "solutions": "https://craniumit.com/llms/solutions.md",
+      "pricing": "https://craniumit.com/llms/pricing.md",
+      "cmms": "https://craniumit.com/llms/cmms.md",
+      "linknest": "https://craniumit.com/llms/linknest.md",
+      "mercury": "https://craniumit.com/llms/mercury.md",
+      "browser_launcher": "https://craniumit.com/llms/browser-launcher.md",
+      "ssl_forge": "https://craniumit.com/llms/ssl-forge.md",
+      "relaydesk": "https://craniumit.com/llms/relaydesk.md"
+    }
+  },
+  "actions": {
+    "contact_email": {
+      "type": "mailto",
+      "url": "mailto:info@craniumit.com",
+      "label": "Email CraniumIT"
+    },
+    "contact_form": {
+      "type": "https",
+      "url": "https://craniumit.com/contact.html",
+      "label": "Contact form"
+    }
+  },
+  "organization": {
+    "legal_name": "Cranium Information Technology",
+    "short_name": "CraniumIT",
+    "tagline": "Edifies Technology",
+    "email": "info@craniumit.com"
+  }
+}

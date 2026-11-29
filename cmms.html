@@ -3,134 +3,454 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI CMMS for Healthcare &amp; Biomedical Engineering | CraniumIT</title>
-  <meta name="description" content="CraniumIT CMMS with built-in AI: maintenance management for hospitals, clinical engineering and facilities teams — ask your data, AI-drafted imports, web recall watch and CVE triage, plus asset register, work orders, calibration, IoT and audit-ready reporting." />
-  <meta name="theme-color" content="#050b1f" />
+  <title>OpenCMMS + AI Powered | Maintenance Management You Own | CraniumIT</title>
+  <meta name="description" content="OpenCMMS + AI Powered: maintenance management for hospitals, clinical engineering and facilities — Torque advisor, Ask CMMS, MCP agents, predictive maintenance, ERP connectors, work orders, calibration, IoT and audit-ready reporting. Host locally, as SaaS, or on Docker." />
+  <meta name="theme-color" content="#040814" />
+  <link rel="canonical" href="https://craniumit.com/cmms.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CraniumIT" />
+  <meta property="og:url" content="https://craniumit.com/cmms.html" />
+  <meta property="og:title" content="OpenCMMS + AI Powered | Maintenance Management You Own | CraniumIT" />
+  <meta property="og:description" content="OpenCMMS + AI Powered: maintenance management for hospitals, clinical engineering and facilities — Torque advisor, Ask CMMS, MCP agents, predictive maintenance, ERP connectors, work orders, calibration, IoT and audit-ready reporting. Host locally, as SaaS, or on Docker." />
+  <meta property="og:image" content="https://craniumit.com/assets/img/solutions/solutions-software.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OpenCMMS + AI Powered | Maintenance Management You Own | CraniumIT" />
+  <meta name="twitter:description" content="OpenCMMS + AI Powered: maintenance management for hospitals, clinical engineering and facilities — Torque advisor, Ask CMMS, MCP agents, predictive maintenance, ERP connectors, work orders, calibration, IoT and audit-ready reporting. Host locally, as SaaS, or on Docker." />
+  <meta name="twitter:image" content="https://craniumit.com/assets/img/solutions/solutions-software.jpg" />
+  <link rel="alternate" type="text/plain" title="LLM index" href="https://craniumit.com/llms.txt" />
+  <link rel="alternate" type="application/json" title="Site index API" href="https://craniumit.com/api/site-index.json" />
+  <link rel="manifest" href="site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://craniumit.com/#organization",
+        "name": "Cranium Information Technology",
+        "alternateName": "CraniumIT",
+        "url": "https://craniumit.com",
+        "email": "info@craniumit.com",
+        "description": "Edifies Technology — cybersecurity, IT infrastructure, consulting, outsourcing, custom software, and enterprise products.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "47 Nandidurga Road",
+          "addressLocality": "Bangalore",
+          "postalCode": "560046",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.facebook.com/icranium",
+          "https://www.instagram.com/craniuminformationtechnology/",
+          "https://x.com/craniumIT",
+          "https://www.linkedin.com/company/cranium-information-technology"
+        ]
+      },
+{
+    "@type": "BreadcrumbList",
+    "@id": "https://craniumit.com/cmms.html#breadcrumb",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://craniumit.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://craniumit.com/products.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "OpenCMMS",
+            "item": "https://craniumit.com/cmms.html"
+        }
+    ]
+},
+{
+    "@type": "SoftwareApplication",
+    "@id": "https://craniumit.com/cmms.html#software",
+    "name": "OpenCMMS + AI Powered",
+    "alternateName": "OpenCMMS",
+    "description": "AI-powered computerized maintenance management for healthcare, biomedical engineering and facilities — permission-aware AI, predictive maintenance, ERP connectors and audit-ready reporting. Deploy locally, as SaaS, or on Docker.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "publisher": {
+        "@id": "https://craniumit.com/#organization"
+    },
+    "url": "https://craniumit.com/cmms.html",
+    "offers": {
+        "@type": "Offer",
+        "url": "https://craniumit.com/cmms-pricing.html"
+    }
+},
+{
+    "@type": "FAQPage",
+    "@id": "https://craniumit.com/cmms.html#faq",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Can OpenCMMS run entirely on our own servers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. OpenCMMS runs as a local install, on Docker (including high-availability), or as CraniumIT-managed SaaS. Community is free; paid plans add support and optional cloud hosting, with the same feature set."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the AI require sending patient data to the cloud?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. AI is optional. You bring your own model — including local Ollama or LM Studio — and keys are encrypted. Ask CMMS and Torque respect the same roles and audit trail as the rest of OpenCMMS."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a live demo?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Try the hosted demo at https://opencmms.198-251-72-41.nip.io/login — sign in with admin@cmms.local / admin123 to explore the same OpenCMMS product your team would use."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What makes OpenCMMS different for hospitals?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Device profiles include UDI, GMDN, calibration, electrical safety, recalls and patient-safety fields — plus Torque briefings, Ask CMMS, recall watch and CVE triage for connected medical devices. Your data stays on your infrastructure."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How is pricing structured?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every feature — including AI — is included on every plan; you pay for hosting, response times and customization hours. See cmms-pricing.html for Team, Business and Enterprise examples."
+            }
+        }
+    ]
+}
+    ]
+  }
+  </script>
 </head>
 <body>
 
-  <!-- ================= HEADER ================= -->
-  <header class="header">
-    <div class="container header__inner">
-      <a href="index.html" class="logo" aria-label="CraniumIT home">
-        <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
-      </a>
-
-      <nav class="nav" id="primary-nav" aria-label="Main navigation">
-        <a href="index.html" class="nav__link">Home</a>
-
-        <div class="nav__item">
-          <a href="solutions.html" class="nav__link">
-            Solutions <span class="nav__toggle-caret">&#9662;</span>
-          </a>
-          <div class="dropdown">
-            <a href="solutions.html#cybersecurity">Cyber Security</a>
-            <a href="solutions.html#project-implementation">Project Implementation</a>
-            <a href="solutions.html#it-infrastructure">IT Infrastructure</a>
-            <a href="solutions.html#consulting">Consulting Services</a>
-            <a href="solutions.html#outsourcing">Outsourcing &amp; Contracting</a>
-            <a href="solutions.html#custom-software">Custom Software Development</a>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="CraniumIT home">
+      <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT &mdash; Edifies Technology" width="1550" height="512" />
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav__link">Home</a>
+      <div class="nav__item">
+        <a href="solutions.html" class="nav__link nav__trigger" aria-haspopup="true" aria-expanded="false">Solutions <span class="nav__toggle-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="dropdown mega" role="region" aria-label="Solutions menu">
+          <div class="mega__header">
+            <div class="mega__header-copy">
+              <span class="mega__eyebrow">Services &amp; Capabilities</span>
+              <span class="mega__sub">Security, infrastructure and delivery built for regulated enterprises</span>
+            </div>
+            <a class="mega__all" href="solutions.html">All solutions <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="mega__grid">
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#cybersecurity">Cyber Security</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">24/7 threat detection, SOC operations and compliance</span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#project-implementation">Project Implementation</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">End-to-end rollout with clear milestones and ownership</span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#it-infrastructure">IT Infrastructure</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Resilient networks, hybrid cloud and core platforms</span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#consulting">Consulting Services</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Architecture and IT strategy aligned to outcomes</span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#outsourcing">Outsourcing &amp; Contracting</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Flexible, vetted engineering and operations talent</span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="solutions.html#custom-software">Custom Software</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Bespoke web applications, portals and integrations</span>
+              </div>
+            </div>
           </div>
         </div>
-
-        <div class="nav__item">
-          <button type="button" class="nav__link is-active">
-            Our Products <span class="nav__toggle-caret">&#9662;</span>
-          </button>
-          <div class="dropdown">
-            <div class="dropdown__group">
-              <a class="dropdown__parent" href="cmms.html">CMMS Platform <span class="dropdown__caret" aria-hidden="true">&#8250;</span></a>
-              <div class="dropdown__sub">
-                <a href="cmms-pricing.html">CMMS Pricing</a>
-              </div>
-            </div>
-            <div class="dropdown__group">
-              <a class="dropdown__parent" href="mercury.html">Mercury Mail Server <span class="dropdown__caret" aria-hidden="true">&#8250;</span></a>
-              <div class="dropdown__sub">
-                <a href="mercury-pricing.html">Mercury Pricing</a>
-              </div>
-            </div>
-            <div class="dropdown__group">
-              <a class="dropdown__parent" href="linknest.html">LinkNest Platform <span class="dropdown__caret" aria-hidden="true">&#8250;</span></a>
-              <div class="dropdown__sub">
-                <a href="linknest-pricing.html">LinkNest Pricing</a>
-              </div>
-            </div>
-            <div class="dropdown__group">
-              <a class="dropdown__parent" href="browser-launcher.html">Browser Launcher Pro <span class="dropdown__caret" aria-hidden="true">&#8250;</span></a>
-              <div class="dropdown__sub">
-                <a href="browser-launcher-pricing.html">Browser Launcher Pricing</a>
-              </div>
-            </div>
-            <a href="ssl-forge.html">SSL Forge</a>
-          </div>
-        </div>
-
-        <a href="industries.html" class="nav__link">Industries</a>
-        <a href="about.html" class="nav__link">About Us</a>
-        <a href="contact.html" class="nav__link">Contact</a>
-      </nav>
-
-      <div class="header__cta">
-        <a href="contact.html" class="btn btn--accent btn--sm">Contact Us</a>
-        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
-          <span></span>
-        </button>
       </div>
+      <div class="nav__item">
+        <button type="button" class="nav__link nav__trigger is-active" aria-haspopup="true" aria-expanded="false">Our Products <span class="nav__toggle-caret" aria-hidden="true">&#9662;</span></button>
+        <div class="dropdown mega" role="region" aria-label="Products menu">
+          <div class="mega__header">
+            <div class="mega__header-copy">
+              <span class="mega__eyebrow">CraniumIT Software Suite</span>
+              <span class="mega__sub">Self-hosted, air-gap ready platforms with transparent pricing</span>
+            </div>
+            <a class="mega__all" href="products.html">Compare all products <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="mega__grid">
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="cmms.html">OpenCMMS</a>
+                  <span class="mega__badge">AI</span>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">AI-powered CMMS — local, SaaS or Docker</span>
+                <span class="mega__meta"><a href="cmms-pricing.html">Pricing</a><a href="https://opencmms.198-251-72-41.nip.io/login" target="_blank" rel="noopener noreferrer">Live Demo</a></span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="linknest.html">LinkNest</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Enterprise application portal &amp; URL governance</span>
+                <span class="mega__meta"><a href="linknest-pricing.html">Pricing</a></span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="mercury.html">Mercury Mail Server</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Local SMTP &middot; POP3 &middot; IMAP stack for dev &amp; QA</span>
+                <span class="mega__meta"><a href="mercury-pricing.html">Pricing</a></span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="2" y1="8" x2="22" y2="8"/><line x1="6" y1="5.5" x2="6.01" y2="5.5"/><line x1="9.5" y1="5.5" x2="9.51" y2="5.5"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="browser-launcher.html">Browser Launcher Pro</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Windows &amp; WSL browser fleet launch and updates</span>
+                <span class="mega__meta"><a href="browser-launcher-pricing.html">Pricing</a></span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="ssl-forge.html">SSL Forge</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Browser-first SSL / PKI certificate toolkit</span>
+                <span class="mega__meta"><a href="contact.html?product=ssl-forge">Request Demo</a></span>
+              </div>
+            </div>
+            <div class="mega__card">
+              <span class="mega__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><circle cx="8" cy="10" r="1.5"/><circle cx="16" cy="10" r="1.5"/><path d="M10 10h4"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="relaydesk.html">RelayDesk</a>
+                  <span class="mega__badge">Free</span>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Encrypted remote screen sharing with a room code</span>
+                <span class="mega__meta"><a href="relaydesk-pricing.html">Pricing</a><a href="https://relaydesk.198-251-72-41.nip.io/" target="_blank" rel="noopener noreferrer">Open App</a></span>
+              </div>
+            </div>
+            <div class="mega__card mega__card--accent">
+              <span class="mega__icon mega__icon--accent" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </span>
+              <div class="mega__body">
+                <div class="mega__title-row">
+                  <a class="mega__title" href="products.html">All Products</a>
+                  <span class="mega__arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <span class="mega__desc">Compare deployment, air-gap readiness and pricing</span>
+                <span class="mega__meta"><a href="products.html">Open Catalog</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="industries.html" class="nav__link">Industries</a>
+      <a href="about.html" class="nav__link">About Us</a>
+      <a href="contact.html" class="nav__link">Contact</a>
+    </nav>
+    <div class="header__cta">
+      <a href="contact.html" class="btn btn--accent btn--sm">Contact Us</a>
+      <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- ================= PAGE HERO ================= -->
+
+  <main id="main-content">
+
+<!-- ================= PAGE HERO ================= -->
   <section class="page-hero page-hero--photo page-hero--cmms">
     <div class="container">
-      <span class="eyebrow">CMMS Platform &middot; AI Built In</span>
-      <h1>AI-powered maintenance management for healthcare &amp; biomedical engineering</h1>
+      <span class="eyebrow">OpenCMMS &middot; AI Powered</span>
+      <h1>Maintenance management you own — with AI that knows your data</h1>
       <p>
-        One platform for every medical device, building system and work order — now
-        with AI that answers questions from your own data, drafts imports and device
-        records, and watches recalls and vulnerabilities for you. Clinical engineering
-        and facilities teams keep equipment safe, compliant and available for patient care.
+        One platform for every medical device, building system and work order.
+        OpenCMMS + AI Powered answers questions from records your team can already
+        see, drafts imports, watches recalls and vulnerabilities, and keeps clinical
+        engineering and facilities equipment safe, compliant and available for
+        patient care. Host it locally, as SaaS, or on Docker.
       </p>
       <div class="page-hero__actions">
-        <a href="https://cmms.198-251-72-41.nip.io/login" class="btn btn--accent" target="_blank" rel="noopener noreferrer">Try Live Demo</a>
+        <a href="https://opencmms.198-251-72-41.nip.io/login" class="btn btn--accent" target="_blank" rel="noopener noreferrer">Try Live Demo</a>
         <a href="#ai" class="btn btn--ghost">Explore the AI</a>
         <a href="cmms-pricing.html" class="btn btn--ghost">See Pricing</a>
         <a href="contact.html" class="btn btn--ghost">Request a Demo</a>
       </div>
+      <p class="demo-login">
+        Demo login: <code>admin@cmms.local</code> / <code>admin123</code>
+      </p>
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="sep">/</span>
-        <a href="solutions.html">Solutions</a>
+        <a href="products.html">Products</a>
         <span class="sep">/</span>
-        <span>CMMS Platform</span>
+        <span>OpenCMMS</span>
       </nav>
     </div>
   </section>
+  <div class="jump-bar-wrap">
+    <div class="container">
+      <nav class="jump-bar" aria-label="On this page">
+        <a href="#usability">Usability</a>
+        <a href="#ai">AI</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#deploy">Deploy</a>
+        <a href="#biomedical">Clinical</a>
+        <a href="#transformation">Impact</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section section--compact" aria-labelledby="at-a-glance-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 id="at-a-glance-heading">At a glance</h2>
+      </div>
+      <div class="at-a-glance reveal">
+          <div>
+            <span class="eyebrow">Deployment</span>
+            <p>Local install, Docker (including high availability), or CraniumIT-managed SaaS.</p>
+          </div>
+          <div>
+            <span class="eyebrow">Air-gap</span>
+            <p>On-prem OpenCMMS and local-model AI keep PHI and records on your network.</p>
+          </div>
+          <div>
+            <span class="eyebrow">Best for</span>
+            <p>Hospitals, biomedical / HTM, facilities and multi-site plant maintenance.</p>
+          </div>
+          <div>
+            <span class="eyebrow">Live demo</span>
+            <p><a href="https://opencmms.198-251-72-41.nip.io/login" target="_blank" rel="noopener noreferrer">Open demo</a> — <code>admin@cmms.local</code> / <code>admin123</code> · <a href="cmms-pricing.html">Pricing</a></p>
+          </div>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ================= WHAT IT IS ================= -->
   <section class="section">
     <div class="container split split--media">
       <div class="split__body reveal reveal--left">
-        <span class="eyebrow">What Is CMMS</span>
+        <span class="eyebrow">What Is OpenCMMS</span>
         <h2>Replace spreadsheets, paper logs and phone calls with one source of truth</h2>
         <p>
-          A Computerized Maintenance Management System (CMMS) tracks every asset you
-          own, every job done on it and every part used. Our CMMS was designed around
-          the realities of hospitals and multi-site healthcare networks — where a
-          missed calibration or a slow repair directly affects patients.
+          OpenCMMS is a computerized maintenance management system for every asset,
+          job and part in one application. It was designed around hospitals and
+          multi-site networks — where a missed calibration or a slow repair directly
+          affects patients — and for facilities teams that need the same discipline
+          on infrastructure they control.
         </p>
         <ul class="split__list">
           <li><span class="tick">&#10003;</span> A complete register of medical, facility and IT assets across every site</li>
           <li><span class="tick">&#10003;</span> Corrective, preventive, predictive, emergency and inspection work in one queue</li>
           <li><span class="tick">&#10003;</span> Calibration, safety testing, service contracts and recalls tracked per device</li>
-          <li><span class="tick">&#10003;</span> AI that answers questions from your records and drafts imports, recalls and vulnerability triage for you</li>
-          <li><span class="tick">&#10003;</span> A full audit trail of who did what, when — ready for inspectors and auditors</li>
+          <li><span class="tick">&#10003;</span> Optional AI — Torque, Ask CMMS, MCP — that respects permissions and drafts for human approval</li>
+          <li><span class="tick">&#10003;</span> Deploy locally, as SaaS, or on Docker — with a full audit trail ready for inspectors</li>
         </ul>
       </div>
       <div class="media-frame reveal reveal--right">
@@ -139,58 +459,123 @@
     </div>
   </section>
 
+  <!-- ================= USABILITY ================= -->
+  <section class="section section--soft" id="usability">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Built for Daily Work</span>
+        <h2>Usability that technicians and managers actually use</h2>
+        <p>
+          OpenCMMS adapts to each role, keeps navigation fast, and gets field teams
+          productive without a week of classroom training.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+          </span>
+          <h3>Role-adaptive navigation</h3>
+          <p>Technicians see “My work” first; managers get the full catalog. Favorites, recent pages and pinned views keep every shift one click from the jobs that matter.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>Global search &amp; Ctrl+K</h3>
+          <p>Find assets, work orders, parts and people instantly. Keyboard menu search jumps straight to the screen you need — without hunting through nested menus.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </span>
+          <h3>Customizable dashboard</h3>
+          <p>Each user arranges KPI cards, charts and “needs attention” lists. Start the day on what is overdue, unassigned or out of stock — not a static homepage.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </span>
+          <h3>Getting started checklist</h3>
+          <p>Guided setup for sites, roles, asset codes and first PM plans — plus an in-app help centre so new hires learn in context, not from a separate wiki.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <h3>60+ regional presets</h3>
+          <p>Currency, date formats, units of measure and tax labels for more than sixty countries — so multi-site rollouts feel local without custom builds.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          </span>
+          <h3>Field mobile that stays usable</h3>
+          <p>Phone-ready technician UI with barcode, camera, GPS and an offline queue for basements and plant floors. Field app languages include English, Spanish, French, Arabic, Chinese and Hindi.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= AI BUILT IN ================= -->
   <section class="section band-dark" id="ai">
     <div class="container">
       <div class="section-head section-head--light reveal">
-        <span class="eyebrow">AI, Built In</span>
-        <h2>AI that works on your maintenance data — on your terms</h2>
+        <span class="eyebrow">AI Powered</span>
+        <h2>AI that knows your maintenance data and respects permissions</h2>
         <p>
-          CraniumIT CMMS ships with AI features that read and act on your live records,
+          OpenCMMS ships with optional AI that reads and acts on your live records —
           not a chatbot bolted on. Connect the model you already trust, keep the key
-          encrypted, and let a person approve every change.
+          encrypted, and let a person approve every change. The rest of the platform
+          works without AI if you prefer.
         </p>
       </div>
 
       <div class="grid grid-3">
         <article class="card card--feature reveal">
           <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><circle cx="12" cy="12" r="4"/><path d="M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+          </span>
+          <h3>Torque, the CMMS advisor</h3>
+          <p>Role-based morning briefings for admins, managers and technicians — severity, metrics and a link to act on each finding. Resource Manager advisor flags unassignable work, skill gaps and capacity pressure.</p>
+        </article>
+
+        <article class="card card--feature reveal">
+          <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M18.5 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>
           </span>
           <h3>Ask CMMS</h3>
-          <p>Ask a question in plain English and get an answer grounded in your own records. The assistant retrieves matching rows from the live database, replies with tables, draws a chart when you ask for one, and lists the source records under every answer.</p>
+          <p>Ask a question in plain English and get an answer grounded only in records the person asking is allowed to see. Replies include tables, charts on request and the source records under every answer.</p>
         </article>
 
         <article class="card card--feature reveal">
           <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 3.9L17.5 8.5l-3.9 1.6L12 14l-1.6-3.9L6.5 8.5l3.9-1.6z"/><path d="M5.5 16.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg>
           </span>
-          <h3>AI import assistant</h3>
-          <p>Describe the sites, asset categories, equipment models or assets you need, and the assistant drafts them as ready-to-import rows. It reuses locations and categories you already have, and can look up real facility names and addresses from the web for well-known organisations.</p>
+          <h3>AI import &amp; documents</h3>
+          <p>Describe sites, categories, models or assets — or upload a manual, nameplate photo or invoice — and OpenCMMS drafts ready-to-import rows or a full asset package with PM checklists for human review before commit.</p>
         </article>
 
         <article class="card card--feature reveal">
           <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
           </span>
-          <h3>Documents to asset packages</h3>
-          <p>Upload a manual, spec sheet, nameplate photo or invoice and the AI drafts a whole asset package — category, equipment model, the asset record, required skills and the manufacturer's preventive-maintenance schedule with checklist — for you to review before importing.</p>
+          <h3>Diagnostics &amp; captures</h3>
+          <p>Advisory diagnostic investigations with cited causes and steps, plus photo and voice maintenance captures. Findings stay advisory until someone approves a work order — with a deterministic fallback when AI is offline.</p>
         </article>
 
         <article class="card card--feature reveal">
           <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
           </span>
-          <h3>Recall watch</h3>
-          <p>Watch official sources for recent medical-device recalls and field-safety notices that name the manufacturers you own. A notice is only recorded when it matches an in-service asset, and admins and managers are emailed the moment something new turns up.</p>
-        </article>
-
-        <article class="card card--feature reveal">
-          <span class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9.5 12l1.8 1.8 3.2-3.6"/></svg>
-          </span>
-          <h3>Vulnerability triage</h3>
-          <p>Your devices' manufacturers, models and firmware or OS versions are checked against the NIST NVD and the CISA Known Exploited Vulnerabilities catalogue, then the AI decides which CVEs actually affect the installed version. Urgent and zero-day findings get a daily email; managers get the full open list every Monday.</p>
+          <h3>Recall watch &amp; CVE triage</h3>
+          <p>Watch official sources for recalls that match in-service assets, and match NVD / CISA KEV findings to the manufacturers, models and firmware you own. Urgent hits get a daily email; managers get the full open list weekly.</p>
         </article>
 
         <article class="card card--feature reveal">
@@ -198,7 +583,15 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 4v4"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
           </span>
           <h3>AI agents &amp; MCP</h3>
-          <p>Expose the CMMS to Cursor, Claude Desktop and other MCP clients so an assistant can read and update records with exactly the permissions of its token's user — including asking it to build and email a report file for you.</p>
+          <p>Expose OpenCMMS to Cursor, Claude Desktop and other MCP clients so an assistant can read and update records with exactly the permissions of its token’s user — including building and emailing a report file — every change audited.</p>
+        </article>
+
+        <article class="card card--feature reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M9 16l2 2 4-4"/></svg>
+          </span>
+          <h3>PM &amp; inspection gap suggestions</h3>
+          <p>AI proposes missing preventive schedules and inspection checklists for equipment models you already own — so coverage grows by review and approve, not by blank templates.</p>
         </article>
       </div>
 
@@ -206,9 +599,9 @@
         <p>
           Bring your own model — OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI,
           xAI Grok, OpenRouter, DeepSeek, Groq, Mistral, Perplexity or any OpenAI-compatible
-          endpoint — or run a local model with Ollama or LM Studio to keep every record on
-          your own network. Keys are encrypted, the AI runs under the same roles and audit
-          trail as the rest of the CMMS, and it always drafts for a person to approve.
+          endpoint — or run local Ollama / LM Studio for semantic search with no cloud AI
+          account. Keys are encrypted, AI runs under the same roles and audit trail as the
+          rest of OpenCMMS, and it always drafts for a person to approve.
         </p>
       </div>
     </div>
@@ -221,8 +614,8 @@
         <span class="eyebrow">Core Capabilities</span>
         <h2>Everything your maintenance operation needs</h2>
         <p>
-          From the asset register to the technician's phone, every module works
-          together so nothing falls through the cracks.
+          From the asset register to the technician’s phone, every OpenCMMS module
+          works together so nothing falls through the cracks.
         </p>
       </div>
 
@@ -253,10 +646,18 @@
 
         <article class="card reveal">
           <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3-4 3 3 4-6"/></svg>
+          </span>
+          <h3>Predictive Maintenance</h3>
+          <p>Explainable asset health scores and a risk queue with data-quality gates — convert recommended work to orders deliberately, not through a black-box model.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
           </span>
-          <h3>Smart Assignment &amp; Scheduling</h3>
-          <p>Jobs are matched to the right technician by skill, area coverage and remaining capacity, with a drag-and-drop planner and vacation cover built in.</p>
+          <h3>Capacity Planning &amp; Assignment</h3>
+          <p>Finite-capacity schedule plans, skill and area auto-assignment, Resource Manager and vacation cover — draft crew plans, then publish when reviewed.</p>
         </article>
 
         <article class="card reveal">
@@ -285,19 +686,139 @@
 
         <article class="card reveal">
           <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6H4z"/><path d="M4 14h16v6H4z"/><path d="M8 7h.01M8 17h.01"/></svg>
+          </span>
+          <h3>ERP Connectors</h3>
+          <p>Two-way connectors for SAP S/4HANA &amp; ECC, Oracle EBS, Workday and PeopleSoft — labour, costs, parts and purchase requisitions without middleware.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
           </span>
-          <h3>Reports &amp; Analytics</h3>
-          <p>20+ ready-made reports — PM compliance, downtime, costs, repeat failures, warranty watch, assets without PM — plus a no-code report builder.</p>
+          <h3>Reports &amp; Fast Analytics</h3>
+          <p>20+ ready-made reports and a no-code builder, backed by a dedicated analytics warehouse so heavy roll-ups stay fast at tens of thousands of assets.</p>
         </article>
 
         <article class="card reveal">
           <span class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
           </span>
-          <h3>Alerts &amp; Daily Digest</h3>
-          <p>Email, SMS, WhatsApp, Teams, Slack, push and voice alerts with escalation — and a "Morning News" digest of what is due, overdue and at risk today.</p>
+          <h3>Alerts &amp; Morning News</h3>
+          <p>Nine channels — email, SMS, WhatsApp, Telegram, Teams, Slack, push and voice — with escalation, plus a Morning News digest of what is due, overdue and at risk today.</p>
         </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <h3>Identity &amp; Compliance</h3>
+          <p>LDAP, SAML, passkeys and 2FA in the base product, plus audit trail, e-signatures and a compliance overview mapped to the standards surveyors ask about.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg>
+          </span>
+          <h3>Inspections</h3>
+          <p>Reusable inspection templates with seven response types, coverage views by make and model, and AI suggestions for gaps — so audits and rounds stay consistent.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.3"/><path d="M14 14l6 6"/><path d="M14 20v-6h6"/></svg>
+          </span>
+          <h3>Shutdowns, Permits &amp; Incidents</h3>
+          <p>Plan outages, control permits to work, and log HSE incidents alongside maintenance — so safety and downtime planning live in the same system as the work queue.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3-4 3 3 4-6"/></svg>
+          </span>
+          <h3>Reliability &amp; PM Optimization</h3>
+          <p>Failure modes, maintenance strategies and PM optimization reviews help you reduce wasteful schedules while protecting assets that drive patient care and uptime.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Service Requests &amp; Surveys</h3>
+          <p>Anyone can report a problem; status updates go out automatically. When the job closes, a short satisfaction survey captures how the requester rated the work.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </span>
+          <h3>Budgets, Stocktakes &amp; Approvals</h3>
+          <p>Track spend against budgets, run stocktakes, and route purchase approvals — so parts, contractors and capital requests stay controlled without a separate finance spreadsheet.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
+          </span>
+          <h3>Job Plans &amp; Failure Codes</h3>
+          <p>Standardize how work is done with reusable job plans, and capture failure codes so repeat problems become reliability insights instead of tribal knowledge.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </span>
+          <h3>Lifecycle &amp; Capital Planning</h3>
+          <p>Depreciation, lifecycle economics and capital planning views help finance and clinical engineering decide repair versus replace with evidence, not anecdotes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEPLOY ================= -->
+  <section class="section" id="deploy">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Deployment</span>
+        <h2>Local, SaaS or Docker — same OpenCMMS</h2>
+        <p>
+          Choose how you run it. Every option includes the same modules and AI features;
+          you decide where data lives and who owns uptime.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3>Local</h3>
+          <p>Install on your own servers for full data residency, air-gapped networks and IT teams that prefer to own backups, identity and updates in-house.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </span>
+          <h3>SaaS</h3>
+          <p>CraniumIT-managed cloud hosting with backups and updates handled for you — ideal when you want OpenCMMS without standing up infrastructure.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7l8.7 5 8.7-5M12 22V12"/></svg>
+          </span>
+          <h3>Docker</h3>
+          <p>Containerized deploy for single hosts or high-availability clusters — scale the app, keep sessions sticky, and run the scheduler and queue as first-class services.</p>
+        </article>
+      </div>
+
+      <div class="section-head reveal" style="margin-top:2rem">
+        <p>
+          Prefer air-gap AI? Bring your own model — including on-network options — so
+          semantic search and advisors never need a public cloud AI account. Keys stay
+          encrypted; people approve every write.
+        </p>
       </div>
     </div>
   </section>
@@ -319,7 +840,7 @@
         <div class="sector__body">
           <p>
             Generic maintenance tools treat an infusion pump like a ceiling fan.
-            Our CMMS carries the regulatory and safety data that clinical engineering
+            OpenCMMS carries the regulatory and safety data that clinical engineering
             and Healthcare Technology Management (HTM) teams are accountable for.
           </p>
           <ul class="feature-list">
@@ -349,10 +870,10 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Business Impact</span>
-        <h2>How CMMS transforms healthcare &amp; biomedical operations</h2>
+        <h2>How OpenCMMS transforms healthcare &amp; biomedical operations</h2>
         <p>
           The value is not the software — it is safer patients, fewer surprises and
-          a maintenance budget you can explain.
+          a maintenance budget you can explain, on infrastructure you own.
         </p>
       </div>
 
@@ -377,7 +898,7 @@
           <span class="advantage__num">03</span>
           <div>
             <h3>Higher device availability</h3>
-            <p>Downtime is measured on every job, repeat failures surface in reports and IoT alerts catch problems early — so you fix causes, not symptoms.</p>
+            <p>Downtime is measured on every job, explainable health scores surface risk early and IoT alerts catch problems before they cancel procedures.</p>
           </div>
         </article>
 
@@ -401,7 +922,7 @@
           <span class="advantage__num">06</span>
           <div>
             <h3>Lower, predictable maintenance cost</h3>
-            <p>Labour, parts and downtime cost are captured per asset, with depreciation and stock reorder points — data to justify repair-versus-replace decisions.</p>
+            <p>Labour, parts and downtime cost are captured per asset, with depreciation, stock reorder points and ERP posting — data to justify repair-versus-replace decisions.</p>
           </div>
         </article>
 
@@ -409,7 +930,7 @@
           <span class="advantage__num">07</span>
           <div>
             <h3>One view across a hospital network</h3>
-            <p>Roll up assets, backlog, costs and downtime by region, facility and department to compare sites and direct resources where they matter most.</p>
+            <p>Roll up assets, backlog, costs and downtime by region, facility and department — analytics warehouse reports stay fast as the fleet grows.</p>
           </div>
         </article>
 
@@ -417,15 +938,15 @@
           <span class="advantage__num">08</span>
           <div>
             <h3>Secure and in your control</h3>
-            <p>Role-based access, LDAP and SAML single sign-on, passwordless passkeys, and the option to host on your own infrastructure so data stays where you need it.</p>
+            <p>Role-based access, LDAP and SAML single sign-on, passwordless passkeys, and local or Docker deploy so data residency and backups stay under your IT team.</p>
           </div>
         </article>
 
         <article class="advantage reveal">
           <span class="advantage__num">09</span>
           <div>
-            <h3>AI that drafts, so people just approve</h3>
-            <p>Cut the weeks of typing that stall a rollout: AI drafts your sites, categories, equipment models and whole device records from a sentence or an uploaded manual — and nothing is written until a person imports it.</p>
+            <h3>Torque briefs; people approve</h3>
+            <p>Start the day with Torque’s findings and Ask CMMS answers — AI drafts sites, imports and diagnostics, and nothing is written until a person imports or approves it.</p>
           </div>
         </article>
 
@@ -478,7 +999,7 @@
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Delivered By CraniumIT</span>
-        <h2>From spreadsheets to live CMMS</h2>
+        <h2>From spreadsheets to live OpenCMMS</h2>
         <p>Our team handles rollout end to end, so your engineers keep working while we switch you over.</p>
       </div>
 
@@ -517,123 +1038,136 @@
       </div>
     </div>
   </section>
-
-  <!-- ================= CTA ================= -->
-  <section class="section">
+  <section class="section section--soft" id="faq">
     <div class="container">
-      <div class="cta cta--photo reveal">
-        <h2>See the AI CMMS with your own equipment data</h2>
-        <p>Open the live demo, or book a walkthrough with our team and find out how quickly your hospital or biomedical department can go live — with AI answering questions from your assets, work orders and parts.</p>
-        <div class="page-hero__actions">
-          <a href="https://cmms.198-251-72-41.nip.io/login" class="btn btn--accent" target="_blank" rel="noopener noreferrer">Try Live Demo</a>
-          <a href="cmms-pricing.html" class="btn btn--outline">See Pricing</a>
-        </div>
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq reveal">
+          <details open>
+            <summary>Can OpenCMMS run entirely on our own servers?</summary>
+            <p>Yes. OpenCMMS runs as a local install, on Docker (including high availability), or as CraniumIT-managed SaaS. Community is free; paid plans add support and optional cloud hosting, with the same feature set.</p>
+          </details>
+          <details>
+            <summary>Does the AI require sending patient data to the cloud?</summary>
+            <p>No. AI is optional. You bring your own model — including local Ollama or LM Studio — and keys are encrypted. Ask CMMS and Torque respect the same roles and audit trail as the rest of OpenCMMS.</p>
+          </details>
+          <details>
+            <summary>Is there a live demo?</summary>
+            <p>Yes. Open <a href="https://opencmms.198-251-72-41.nip.io/login" target="_blank" rel="noopener noreferrer">https://opencmms.198-251-72-41.nip.io/login</a> and sign in with <code>admin@cmms.local</code> / <code>admin123</code>.</p>
+          </details>
+          <details>
+            <summary>What makes OpenCMMS different for hospitals?</summary>
+            <p>Device profiles include UDI, GMDN, calibration, electrical safety, recalls and patient-safety fields — plus Torque briefings, Ask CMMS, recall watch and CVE triage for connected medical devices. Your data stays on your infrastructure.</p>
+          </details>
+          <details>
+            <summary>How is pricing structured?</summary>
+            <p>Every feature — including AI — is included on every plan; you pay for hosting, response times and customization hours. See cmms-pricing.html for Team, Business and Enterprise examples.</p>
+          </details>
       </div>
     </div>
   </section>
 
-  <!-- ================= FOOTER ================= -->
-  <footer class="footer">
+
+  <!-- ================= CTA ================= -->
+  <section class="related-band" aria-labelledby="related-products-heading">
     <div class="container">
-      <div class="footer__grid">
-        <div>
-          <a href="index.html" class="logo">
-            <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT — Edifies Technology" width="1550" height="512" />
-          </a>
-          <p>
-            Edifies Technology. We help businesses scale, optimize, and secure their
-            digital operations with innovative, reliable and secure IT solutions.
-          </p>
-          <div class="socials">
-            <a href="https://www.facebook.com/icranium" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
-            <a href="https://www.instagram.com/craniuminformationtechnology/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-            <a href="https://x.com/craniumIT" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
-            <a href="https://www.linkedin.com/company/cranium-information-technology" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
-          </div>
-        </div>
-
-        <div>
-          <h4>Quick Links</h4>
-          <ul class="footer__links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="solutions.html">Solutions</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Solutions</h4>
-          <ul class="footer__links">
-            <li><a href="solutions.html#cybersecurity">Cyber Security</a></li>
-            <li><a href="solutions.html#project-implementation">Project Implementation</a></li>
-            <li><a href="solutions.html#it-infrastructure">IT Infrastructure</a></li>
-            <li><a href="solutions.html#consulting">Consulting Services</a></li>
-            <li><a href="solutions.html#custom-software">Custom Software</a></li>
-          </ul>
-          <h4 class="footer__subhead">Our Products</h4>
-          <ul class="footer__links">
-            <li>
-              <a href="cmms.html">CMMS Platform</a>
-              <ul class="footer__links">
-                <li><a href="cmms-pricing.html">CMMS Pricing</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="mercury.html">Mercury Mail Server</a>
-              <ul class="footer__links">
-                <li><a href="mercury-pricing.html">Mercury Pricing</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="linknest.html">LinkNest Platform</a>
-              <ul class="footer__links">
-                <li><a href="linknest-pricing.html">LinkNest Pricing</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="browser-launcher.html">Browser Launcher Pro</a>
-              <ul class="footer__links">
-                <li><a href="browser-launcher-pricing.html">Browser Launcher Pricing</a></li>
-              </ul>
-            </li>
-            <li><a href="ssl-forge.html">SSL Forge</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Get in Touch</h4>
-          <ul class="footer__contact">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
-              <a href="mailto:info@craniumit.com">info@craniumit.com</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/></svg>
-              <a href="tel:+919731599227">+91 97315 99227</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>India &middot; UAE &middot; USA</span>
-            </li>
-          </ul>
-        </div>
+      <div class="section-head section-head--light reveal">
+        <span class="eyebrow">CraniumIT Products</span>
+        <h2 id="related-products-heading">Explore related products</h2>
       </div>
-
-      <div class="footer__bottom">
-        <span>&copy; <span data-year>2026</span> CraniumIT. All Rights Reserved.</span>
-        <span>
-          <a href="#">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="#">Privacy Policy</a>
-        </span>
+      <div class="mega__grid reveal">
+            <div class="mega__card"><div class="mega__title-row"><a class="mega__title" href="linknest.html">LinkNest</a><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Application portal &amp; URL governance</span><span class="mega__meta"><a href="linknest-pricing.html">Pricing</a></span></div>
+            <div class="mega__card"><div class="mega__title-row"><a class="mega__title" href="mercury.html">Mercury Mail Server</a><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Local SMTP &middot; POP3 &middot; IMAP</span><span class="mega__meta"><a href="mercury-pricing.html">Pricing</a></span></div>
+            <div class="mega__card"><div class="mega__title-row"><a class="mega__title" href="browser-launcher.html">Browser Launcher Pro</a><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Windows &amp; WSL browser control</span><span class="mega__meta"><a href="browser-launcher-pricing.html">Pricing</a></span></div>
+            <div class="mega__card"><div class="mega__title-row"><a class="mega__title" href="ssl-forge.html">SSL Forge</a><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Browser-first SSL / PKI toolkit</span><span class="mega__meta"><a href="contact.html?product=ssl-forge">Request Demo</a></span></div>
+            <div class="mega__card"><div class="mega__title-row"><a class="mega__title" href="relaydesk.html">RelayDesk</a><span class="mega__badge">Free</span><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Free encrypted remote screen sharing</span><span class="mega__meta"><a href="relaydesk-pricing.html">Pricing</a><a href="https://relaydesk.198-251-72-41.nip.io/" target="_blank" rel="noopener noreferrer">Open App</a></span></div>
+            <div class="mega__card mega__card--accent"><div class="mega__title-row"><a class="mega__title" href="products.html">All Products</a><span class="mega__arrow" aria-hidden="true">&rarr;</span></div><span class="mega__desc">Compare deployment, air-gap readiness and pricing</span><span class="mega__meta"><a href="products.html">Open Catalog</a></span></div>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <button class="to-top" aria-label="Back to top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-  </button>
+  <section class="section">
+    <div class="container">
+      <div class="cta cta--photo reveal">
+        <h2>See OpenCMMS + AI Powered with your own equipment data</h2>
+        <p>Open the live demo, or book a walkthrough with our team and find out how quickly your hospital or biomedical department can go live — with Torque, Ask CMMS and MCP answering questions from your assets, work orders and parts. Host locally, as SaaS, or on Docker.</p>
+        <div class="page-hero__actions">
+          <a href="https://opencmms.198-251-72-41.nip.io/login" class="btn btn--accent" target="_blank" rel="noopener noreferrer">Try Live Demo</a>
+          <a href="cmms-pricing.html" class="btn btn--outline">See Pricing</a>
+        </div>
+        <p class="demo-login demo-login--on-light">
+          Demo login: <code>admin@cmms.local</code> / <code>admin123</code>
+        </p>
+      </div>
+    </div>
+  </section>
+  </main>
 
-  <script src="js/script.js"></script>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="logo">
+          <img class="logo__img" src="assets/img/brand/logo-landscape-white.png" alt="CraniumIT &mdash; Edifies Technology" width="1550" height="512" />
+        </a>
+        <p>Edifies Technology. We help businesses scale, optimize, and secure their digital operations with innovative, reliable and secure IT solutions.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/icranium" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-3.5H13V7.2c0-1 .3-1.7 1.8-1.7H17V2.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.8H7v3.5h3V22z"/></svg></a>
+          <a href="https://www.instagram.com/craniuminformationtechnology/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://x.com/craniumIT" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.2l-7 8 8.3 10h-6.5l-5.1-6.2L4.6 21H1.4l7.5-8.6L1 3h6.7l4.6 5.7zM16.3 19h1.8L7.8 4.9H5.9z"/></svg></a>
+          <a href="https://www.linkedin.com/company/cranium-information-technology" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul class="footer__links">
+          <li><a href="solutions.html#cybersecurity">Cyber Security</a></li>
+          <li><a href="solutions.html#project-implementation">Project Implementation</a></li>
+          <li><a href="solutions.html#it-infrastructure">IT Infrastructure</a></li>
+          <li><a href="solutions.html#consulting">Consulting Services</a></li>
+          <li><a href="solutions.html#custom-software">Custom Software</a></li>
+        </ul>
+        <h4 class="footer__subhead">Our Products</h4>
+        <ul class="footer__links">
+          <li><a href="cmms.html">OpenCMMS</a> &middot; <a href="cmms-pricing.html">Pricing</a></li>
+          <li><a href="mercury.html">Mercury Mail Server</a> &middot; <a href="mercury-pricing.html">Pricing</a></li>
+          <li><a href="linknest.html">LinkNest Platform</a> &middot; <a href="linknest-pricing.html">Pricing</a></li>
+          <li><a href="browser-launcher.html">Browser Launcher Pro</a> &middot; <a href="browser-launcher-pricing.html">Pricing</a></li>
+          <li><a href="relaydesk.html">RelayDesk</a> &middot; <a href="relaydesk-pricing.html">Pricing</a></li>
+          <li><a href="ssl-forge.html">SSL Forge</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul class="footer__contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg><a href="mailto:info@craniumit.com">info@craniumit.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919731599227">+91 97315 99227</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>India &middot; UAE &middot; USA</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> CraniumIT. All Rights Reserved.</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="sitemap.xml">Sitemap</a> &nbsp;&middot;&nbsp; <a href="llms.txt">AI / LLMs Index</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="js/script.js?v=20261129"></script>
 </body>
 </html>

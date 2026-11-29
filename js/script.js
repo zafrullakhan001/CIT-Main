@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CraniumIT — Site Interactions
+   CraniumIT — Site Interactions (Mission-Control)
    ========================================================================== */
 (function () {
   "use strict";
@@ -20,6 +20,13 @@
   var burger = document.querySelector(".nav-burger");
   var nav = document.querySelector(".nav");
 
+  function closeNav() {
+    if (!nav || !burger) return;
+    nav.classList.remove("is-open");
+    burger.classList.remove("is-open");
+    burger.setAttribute("aria-expanded", "false");
+  }
+
   if (burger && nav) {
     burger.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
@@ -29,9 +36,10 @@
 
     nav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        nav.classList.remove("is-open");
-        burger.classList.remove("is-open");
-        burger.setAttribute("aria-expanded", "false");
+        if (link.classList.contains("nav__trigger") && window.matchMedia("(max-width: 960px)").matches) {
+          return;
+        }
+        closeNav();
       });
     });
 
@@ -41,11 +49,108 @@
         !nav.contains(e.target) &&
         !burger.contains(e.target)
       ) {
-        nav.classList.remove("is-open");
-        burger.classList.remove("is-open");
-        burger.setAttribute("aria-expanded", "false");
+        closeNav();
       }
     });
+  }
+
+  /* ---------- Mega-menu / dropdown interactions ---------- */
+  var navItems = Array.prototype.slice.call(document.querySelectorAll(".nav__item"));
+
+  function closeAllMenus(exceptItem) {
+    navItems.forEach(function (other) {
+      if (other === exceptItem) return;
+      other.classList.remove("is-open");
+      var t = other.querySelector(":scope > .nav__link, :scope > button.nav__link");
+      if (t) t.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  navItems.forEach(function (item) {
+    var trigger = item.querySelector(":scope > .nav__link, :scope > button.nav__link");
+    var panel = item.querySelector(".dropdown, .mega");
+    if (!trigger || !panel) return;
+    var openedByHoverAt = 0;
+    var leaveTimer = null;
+
+    trigger.setAttribute("aria-haspopup", "true");
+    if (!trigger.hasAttribute("aria-expanded")) {
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+    function clearLeaveTimer() {
+      if (leaveTimer) {
+        window.clearTimeout(leaveTimer);
+        leaveTimer = null;
+      }
+    }
+
+    function setOpen(open) {
+      if (open) closeAllMenus(item);
+      item.classList.toggle("is-open", open);
+      trigger.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    trigger.addEventListener("click", function (e) {
+      var isMobile = window.matchMedia("(max-width: 960px)").matches;
+      if (trigger.tagName === "BUTTON" || isMobile) {
+        e.preventDefault();
+        clearLeaveTimer();
+        if (!isMobile && item.classList.contains("is-open") && Date.now() - openedByHoverAt < 400) {
+          return;
+        }
+        var nextOpen = !item.classList.contains("is-open");
+        setOpen(nextOpen);
+        if (!nextOpen && document.activeElement === trigger) {
+          trigger.blur();
+        }
+      }
+    });
+
+    item.addEventListener("mouseenter", function () {
+      if (window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 961px)").matches) {
+        clearLeaveTimer();
+        if (!item.classList.contains("is-open")) {
+          openedByHoverAt = Date.now();
+        }
+        setOpen(true);
+      }
+    });
+    item.addEventListener("mouseleave", function () {
+      if (window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 961px)").matches) {
+        clearLeaveTimer();
+        leaveTimer = window.setTimeout(function () {
+          leaveTimer = null;
+          setOpen(false);
+          if (item.contains(document.activeElement)) {
+            document.activeElement.blur();
+          }
+        }, 160);
+      }
+    });
+  });
+
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".nav__item")) {
+      closeAllMenus(null);
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      var openItem = document.querySelector(".nav__item.is-open");
+      closeAllMenus(null);
+      if (openItem) {
+        var t = openItem.querySelector(":scope > .nav__link, :scope > button.nav__link");
+        if (t && itemContainsFocus(openItem)) t.focus();
+        if (t && document.activeElement === t) t.blur();
+      }
+      closeNav();
+    }
+  });
+
+  function itemContainsFocus(el) {
+    return el && document.activeElement && el.contains(document.activeElement);
   }
 
   /* ---------- Back to top ---------- */
@@ -57,8 +162,9 @@
 
   /* ---------- Scroll reveal ---------- */
   var revealEls = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  if ("IntersectionObserver" in window && revealEls.length) {
+  if ("IntersectionObserver" in window && revealEls.length && !reduceMotion) {
     var observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -119,9 +225,8 @@
     });
   }
 
-  /* ---------- Hero panel tilt (pointer parallax) ---------- */
+  /* ---------- Hero panel tilt ---------- */
   var tiltPanel = document.querySelector(".hero__panel");
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
   if (tiltPanel && !reduceMotion && finePointer) {
@@ -142,6 +247,91 @@
     });
   }
 
+  /* ---------- Product tabs ---------- */
+  var tabRoot = document.querySelector("[data-product-tabs]");
+  if (tabRoot) {
+    var buttons = tabRoot.querySelectorAll("[data-tab]");
+    var panels = tabRoot.querySelectorAll("[data-panel]");
+
+    function activateTab(id) {
+      buttons.forEach(function (btn) {
+        var on = btn.getAttribute("data-tab") === id;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      panels.forEach(function (panel) {
+        var on = panel.getAttribute("data-panel") === id;
+        panel.classList.toggle("is-active", on);
+        if (on) panel.removeAttribute("hidden");
+        else panel.setAttribute("hidden", "");
+      });
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activateTab(btn.getAttribute("data-tab"));
+      });
+    });
+
+    var initial = tabRoot.querySelector(".product-tabs__btn.is-active");
+    activateTab(initial ? initial.getAttribute("data-tab") : buttons[0].getAttribute("data-tab"));
+  }
+
+  /* ---------- Fit selector ---------- */
+  var fit = document.querySelector("[data-fit-selector]");
+  if (fit) {
+    var result = fit.querySelector("[data-fit-result]");
+    var map = {
+      healthcare: {
+        title: "AI CMMS Platform",
+        blurb: "Maintenance, calibration, recalls and CVE triage for clinical engineering and facilities.",
+        href: "cmms.html"
+      },
+      enterprise: {
+        title: "LinkNest",
+        blurb: "One curated, permissioned and health-checked front door for every internal application URL.",
+        href: "linknest.html"
+      },
+      developers: {
+        title: "Mercury Mail Server",
+        blurb: "A complete local SMTP, POP3 and IMAP stack for development, QA, labs and training.",
+        href: "mercury.html"
+      },
+      browsers: {
+        title: "Browser Launcher Pro",
+        blurb: "Launch, version-track and update Windows and WSL browsers from one local control panel.",
+        href: "browser-launcher.html"
+      },
+      security: {
+        title: "SSL Forge",
+        blurb: "Generate, inspect, validate and govern certificates without private keys leaving the browser.",
+        href: "ssl-forge.html"
+      },
+      screenshare: {
+        title: "RelayDesk",
+        blurb: "Free encrypted remote screen sharing with a room code, host approval, and optional quantum-safe layer.",
+        href: "relaydesk.html"
+      }
+    };
+
+    fit.querySelectorAll("[data-fit]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        fit.querySelectorAll("[data-fit]").forEach(function (b) {
+          b.classList.remove("is-active");
+        });
+        btn.classList.add("is-active");
+        var pick = map[btn.getAttribute("data-fit")];
+        if (result && pick) {
+          result.innerHTML =
+            "<strong>" + pick.title + "</strong>" +
+            "<p>" + pick.blurb + "</p>" +
+            '<a class="btn btn--accent btn--sm" href="' + pick.href + '">Explore ' + pick.title + "</a>";
+          result.hidden = false;
+        }
+      });
+    });
+  }
+
   /* ---------- Contact form (client-side demo) ---------- */
   var form = document.querySelector("[data-contact-form]");
 
@@ -155,7 +345,10 @@
     var productMap = {
       mercury: "Mercury Mail Server",
       linknest: "LinkNest / Application Portal",
-      browserlauncher: "Browser Launcher Pro"
+      browserlauncher: "Browser Launcher Pro",
+      cmms: "CMMS / Maintenance Management",
+      sslforge: "SSL Forge",
+      relaydesk: "RelayDesk"
     };
     var productName = productMap[productKey];
 

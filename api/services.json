@@ -1,0 +1,91 @@
+{
+  "canonical_url": "https://craniumit.com/solutions.html",
+  "services": [
+    {
+      "id": "cyber-security",
+      "name": "Cyber Security",
+      "anchor": "https://craniumit.com/solutions.html#cybersecurity",
+      "summary": "Advanced protection against cyber threats with proactive defence, continuous monitoring, and rapid incident response.",
+      "deliverables": [
+        "Threat detection, vulnerability assessment, and penetration testing",
+        "24/7 security monitoring and rapid incident response",
+        "Governance, risk and compliance (GRC) frameworks",
+        "Digital identity protection and access management",
+        "Security awareness training and audits"
+      ],
+      "tags": ["24/7 SOC", "Penetration Testing", "GRC & Compliance"]
+    },
+    {
+      "id": "project-implementation",
+      "name": "Project Implementation",
+      "anchor": "https://craniumit.com/solutions.html#project-implementation",
+      "summary": "End-to-end planning, deployment, and management of IT initiatives.",
+      "deliverables": [
+        "Requirements analysis and solution architecture",
+        "Structured project management and delivery",
+        "System integration, migration, and rollout",
+        "Testing, quality assurance, and user enablement",
+        "Post-deployment support and optimisation"
+      ],
+      "tags": ["Solution Architecture", "System Integration", "Managed Rollout"]
+    },
+    {
+      "id": "it-infrastructure",
+      "name": "IT Infrastructure",
+      "anchor": "https://craniumit.com/solutions.html#it-infrastructure",
+      "summary": "Scalable, secure, high-performance networks, servers, cloud, and data centre designs.",
+      "deliverables": [
+        "Network design, deployment, and optimisation",
+        "Server, storage, and virtualization solutions",
+        "Cloud infrastructure and migration (public, private, hybrid)",
+        "Backup, disaster recovery, and business continuity",
+        "Performance monitoring and capacity planning"
+      ],
+      "tags": ["Cloud & Hybrid", "Networking", "Data Centre"]
+    },
+    {
+      "id": "consulting",
+      "name": "Consulting Services",
+      "anchor": "https://craniumit.com/solutions.html#consulting",
+      "summary": "Expert guidance to optimize IT investments and align technology with business goals.",
+      "deliverables": [
+        "IT strategy and digital transformation roadmaps",
+        "Technology assessment and cost optimisation",
+        "Vendor selection and procurement advisory",
+        "Process improvement and automation",
+        "Change management and adoption support"
+      ],
+      "tags": ["IT Strategy", "Roadmaps", "Cost Optimisation"]
+    },
+    {
+      "id": "outsourcing",
+      "name": "Outsourcing & Contracting",
+      "anchor": "https://craniumit.com/solutions.html#outsourcing",
+      "summary": "Flexible staff augmentation, managed IT, and delivery teams.",
+      "deliverables": [
+        "Managed IT services and remote support",
+        "Staff augmentation and dedicated teams",
+        "Short-term contracts and long-term retainers",
+        "Project-based and outcome-based engagements",
+        "Talent sourcing across security, cloud, and software"
+      ],
+      "tags": ["Staff Augmentation", "Managed IT", "Retainers"]
+    },
+    {
+      "id": "custom-software",
+      "name": "Custom Software Development",
+      "anchor": "https://craniumit.com/solutions.html#custom-software",
+      "summary": "Bespoke software tailored to organisational workflows.",
+      "deliverables": [
+        "Web, mobile, and enterprise application development",
+        "API design, integration, and microservices",
+        "UI/UX design and product prototyping",
+        "Data engineering, analytics, and AI/ML solutions",
+        "Ongoing maintenance, support, and enhancement",
+        "OpenCMMS for facilities and biomedical engineering teams",
+        "LinkNest platform for organisations with many internal application URLs"
+      ],
+      "tags": ["Web & Mobile", "APIs", "AI & ML"]
+    }
+  ]
+}

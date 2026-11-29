@@ -1,0 +1,89 @@
+{
+  "canonical_url": "https://craniumit.com/contact.html",
+  "faqs": [
+    {
+      "q": "What is CraniumIT?",
+      "a": "Cranium Information Technology (CraniumIT) is an IT solutions company with the tagline Edifies Technology. It delivers cybersecurity, infrastructure, consulting, outsourcing, custom software, and six proprietary products."
+    },
+    {
+      "q": "What is CraniumIT's email address?",
+      "a": "General enquiries: info@craniumit.com."
+    },
+    {
+      "q": "Where is CraniumIT headquartered?",
+      "a": "Headquarters is at 47 Nandidurga Road, Bangalore 560046, India. Additional offices are in Dubai, UAE and Villa Park, California, USA."
+    },
+    {
+      "q": "What phone number should I use for the India office?",
+      "a": "+91 97315 99227."
+    },
+    {
+      "q": "What services does CraniumIT offer?",
+      "a": "Six service lines: Cyber Security, Project Implementation, IT Infrastructure, Consulting Services, Outsourcing & Contracting, and Custom Software Development."
+    },
+    {
+      "q": "What industries does CraniumIT serve?",
+      "a": "Automotive & Manufacturing, Defence, Finance, Healthcare, AI & Machine Learning, and Education."
+    },
+    {
+      "q": "Is CraniumIT ISO certified?",
+      "a": "Yes. ISO certificate documentation is published at https://craniumit.com/assets/docs/craniumit-iso-certificates.pdf."
+    },
+    {
+      "q": "What products does CraniumIT sell?",
+      "a": "OpenCMMS, LinkNest, Mercury Mail Server, Browser Launcher Pro, SSL Forge, and RelayDesk."
+    },
+    {
+      "q": "Is there a free tier for CraniumIT products?",
+      "a": "OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro each offer a Community plan at $0 for local or Docker use with community support. Paid Team, Business, and Enterprise plans add hosting, response times, and support hours. RelayDesk is free forever for everyone on the public service (no paid tiers)."
+    },
+    {
+      "q": "What is RelayDesk?",
+      "a": "RelayDesk is free encrypted remote screen sharing with a 9-digit room code and host approval. Live app: https://relaydesk.198-251-72-41.nip.io/. Product: https://craniumit.com/relaydesk.html. Pricing: https://craniumit.com/relaydesk-pricing.html."
+    },
+    {
+      "q": "Can CraniumIT products run on my own servers?",
+      "a": "Yes. OpenCMMS, LinkNest, and related products support local and Docker in-house hosting. Mercury targets Windows hosts you control. SSL Forge is designed for self-hosted and air-gapped certificate workflows."
+    },
+    {
+      "q": "Does CraniumIT offer managed cloud hosting for its products?",
+      "a": "Paid plans for OpenCMMS, LinkNest, Mercury, and Browser Launcher Pro can include CraniumIT-managed cloud SaaS. Contact for a quote."
+    },
+    {
+      "q": "Where can I try OpenCMMS?",
+      "a": "Live demo: https://opencmms.198-251-72-41.nip.io/login — username admin@cmms.local / password admin123. Product details: https://craniumit.com/cmms.html."
+    },
+    {
+      "q": "What AI features does OpenCMMS include?",
+      "a": "Torque advisor, Ask CMMS, AI import, documents-to-assets, diagnostics and captures, PM and inspection gap suggestions, recall watch, CVE triage, and MCP agents for approved assistants."
+    },
+    {
+      "q": "What is LinkNest used for?",
+      "a": "LinkNest is a self-hosted portal that organizes internal application URLs with Spaces, health/SSL/safety checks, and LDAP/SAML SSO."
+    },
+    {
+      "q": "What is Mercury Mail Server for?",
+      "a": "Mercury provides SMTP, POP3, and IMAP with a web panel for development, QA, and lab email testing on Windows hosts."
+    },
+    {
+      "q": "What is Browser Launcher Pro?",
+      "a": "A Chrome/Edge MV3 extension with a native host to launch and manage browsers on Windows and WSL, aimed at enterprise support workflows."
+    },
+    {
+      "q": "Does SSL Forge have a public pricing page?",
+      "a": "No. See https://craniumit.com/ssl-forge.html and email info@craniumit.com for licensing."
+    },
+    {
+      "q": "How do I request a quote?",
+      "a": "Use https://craniumit.com/contact.html or email info@craniumit.com. Pricing pages support query parameters such as plan=Business."
+    },
+    {
+      "q": "Where can AI agents find structured data about CraniumIT?",
+      "a": "Start with https://craniumit.com/llms.txt, https://craniumit.com/.well-known/ai-agent.json, and JSON files under https://craniumit.com/api/."
+    },
+    {
+      "q": "Who leads CraniumIT?",
+      "a": "Junaid Ahmed (Managing Director) and Directors Dr. Ebenezer Bobson, Mahmood Ashraf, and James Stokes."
+    }
+  ]
+}

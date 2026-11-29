@@ -1,0 +1,58 @@
+# CraniumIT
+
+> Cranium Information Technology (CraniumIT) — tagline *Edifies Technology* — helps businesses scale, optimize, and secure digital operations with cybersecurity, IT infrastructure, consulting, outsourcing, and custom software. HQ Bangalore; offices in UAE and USA. ISO certified. Own products: OpenCMMS, LinkNest, Mercury Mail Server, Browser Launcher Pro, SSL Forge, RelayDesk.
+
+## Canonical & machine-readable
+
+- [Full knowledge base](https://craniumit.com/llms-full.txt): Single-file markdown overview for LLM ingestion
+- [AI agent manifest](https://craniumit.com/.well-known/ai-agent.json): Discovery endpoints and contact actions
+- [Sitemap](https://craniumit.com/sitemap.xml): Public pages index
+
+## Company & contact
+
+- [About CraniumIT](https://craniumit.com/about.html): Mission, vision, leadership, clients, ISO certification
+- [Contact](https://craniumit.com/contact.html): Email info@craniumit.com, global offices, enquiry form
+- [Company facts (markdown)](https://craniumit.com/llms/company.md): Offices, leadership, social, certifications
+- [Company facts (JSON)](https://craniumit.com/api/company.json): Structured org data for agents
+
+## Solutions & industries
+
+- [Solutions](https://craniumit.com/solutions.html): Six service lines with deliverables
+- [Solutions (markdown)](https://craniumit.com/llms/solutions.md): Service summaries and deliverables
+- [Services (JSON)](https://craniumit.com/api/services.json): Six services with deliverable lists
+- [Industries](https://craniumit.com/industries.html): Automotive & Manufacturing, Defence, Finance, Healthcare, AI & ML, Education
+
+## Products
+
+- [OpenCMMS](https://craniumit.com/cmms.html): AI-powered maintenance for healthcare/biomedical — local, SaaS or Docker
+- [OpenCMMS pricing](https://craniumit.com/cmms-pricing.html): Community $0; Team, Business, Enterprise (local, SaaS or Docker)
+- [OpenCMMS (markdown)](https://craniumit.com/llms/cmms.md): Features, usability, AI, demo, deployment
+- [LinkNest](https://craniumit.com/linknest.html): Self-hosted app portal and URL governance
+- [LinkNest pricing](https://craniumit.com/linknest-pricing.html)
+- [LinkNest (markdown)](https://craniumit.com/llms/linknest.md)
+- [Mercury Mail Server](https://craniumit.com/mercury.html): Local SMTP/POP3/IMAP + browser panel for dev/QA/labs
+- [Mercury pricing](https://craniumit.com/mercury-pricing.html)
+- [Mercury (markdown)](https://craniumit.com/llms/mercury.md)
+- [Browser Launcher Pro](https://craniumit.com/browser-launcher.html): Chrome/Edge MV3 extension + native host (Windows/WSL)
+- [Browser Launcher pricing](https://craniumit.com/browser-launcher-pricing.html)
+- [Browser Launcher (markdown)](https://craniumit.com/llms/browser-launcher.md)
+- [SSL Forge](https://craniumit.com/ssl-forge.html): Browser-first SSL/PKI toolkit (no separate pricing page)
+- [SSL Forge (markdown)](https://craniumit.com/llms/ssl-forge.md)
+- [RelayDesk](https://craniumit.com/relaydesk.html): Free encrypted remote screen sharing with room codes
+- [RelayDesk pricing](https://craniumit.com/relaydesk-pricing.html): Free forever for everyone
+- [RelayDesk (markdown)](https://craniumit.com/llms/relaydesk.md)
+- [RelayDesk live app](https://relaydesk.198-251-72-41.nip.io/)
+- [Products (JSON)](https://craniumit.com/api/products.json): All six products normalized
+- [Pricing overview (markdown)](https://craniumit.com/llms/pricing.md): Plan tiers across products
+
+## APIs & FAQ
+
+- [Site index (JSON)](https://craniumit.com/api/site-index.json): Page map, API endpoints, agent instructions
+- [FAQ (JSON)](https://craniumit.com/api/faq.json): Common questions on company, products, hosting, contact
+
+## Optional
+
+- [ISO certificates (PDF)](https://craniumit.com/assets/docs/craniumit-iso-certificates.pdf)
+- [Privacy](https://craniumit.com/privacy.html)
+- [Terms](https://craniumit.com/terms.html)
+- [OpenCMMS live demo](https://opencmms.198-251-72-41.nip.io/login)

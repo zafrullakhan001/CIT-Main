@@ -1,0 +1,37 @@
+# CraniumIT — https://craniumit.com
+# Machine-readable site guide for LLMs: /llms.txt (https://craniumit.com/llms.txt)
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Disallow: /.tmp
+Disallow: /.tmp*
+
+Sitemap: https://craniumit.com/sitemap.xml

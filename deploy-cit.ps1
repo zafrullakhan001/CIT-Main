@@ -10,7 +10,19 @@ $url  = 'http://198.251.72.41/cit/'
 
 Write-Host "1/4 Building $zip"
 $html = Get-ChildItem -Path $src -File -Filter *.html | Where-Object Name -notlike '.tmp*' | ForEach-Object Name
-tar -a -c -f $zip -C $src @html css js assets
+$extraFiles = @(
+    'robots.txt',
+    'sitemap.xml',
+    'llms.txt',
+    'llms-full.txt',
+    'site.webmanifest',
+    '.htaccess'
+) | Where-Object { Test-Path (Join-Path $src $_) }
+
+$dirs = @('css', 'js', 'assets', 'api', 'llms', '.well-known') |
+    Where-Object { Test-Path (Join-Path $src $_) }
+
+tar -a -c -f $zip -C $src @html @extraFiles @dirs
 if ($LASTEXITCODE) { throw 'Building the zip failed' }
 
 Write-Host '2/4 Uploading to VPS'
