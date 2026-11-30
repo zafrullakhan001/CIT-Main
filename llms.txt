@@ -30,6 +30,7 @@
 - [LinkNest](https://craniumit.com/linknest.html): Self-hosted app portal and URL governance
 - [LinkNest pricing](https://craniumit.com/linknest-pricing.html)
 - [LinkNest (markdown)](https://craniumit.com/llms/linknest.md)
+- [LinkNest live demo](https://linknest.198-251-72-41.nip.io/#/)
 - [Mercury Mail Server](https://craniumit.com/mercury.html): Local SMTP/POP3/IMAP + browser panel for dev/QA/labs
 - [Mercury pricing](https://craniumit.com/mercury-pricing.html)
 - [Mercury (markdown)](https://craniumit.com/llms/mercury.md)
@@ -38,6 +39,7 @@
 - [Browser Launcher (markdown)](https://craniumit.com/llms/browser-launcher.md)
 - [SSL Forge](https://craniumit.com/ssl-forge.html): Browser-first SSL/PKI toolkit (no separate pricing page)
 - [SSL Forge (markdown)](https://craniumit.com/llms/ssl-forge.md)
+- [SSL Forge live demo](https://ssl-forge.198-251-72-41.nip.io/)
 - [RelayDesk](https://craniumit.com/relaydesk.html): Free encrypted remote screen sharing with room codes
 - [RelayDesk pricing](https://craniumit.com/relaydesk-pricing.html): Free forever for everyone
 - [RelayDesk (markdown)](https://craniumit.com/llms/relaydesk.md)

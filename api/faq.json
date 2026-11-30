@@ -59,7 +59,7 @@
     },
     {
       "q": "What is LinkNest used for?",
-      "a": "LinkNest is an application portal and URL governance platform (v4.0) with Spaces, health/SSL/safety checks, LDAP/SAML/Passkeys/TOTP 2FA, space sync, MCP, and audit. Free forever self-hosted; optional CraniumIT cloud billed as an org annual fee. See https://craniumit.com/linknest.html and https://craniumit.com/linknest-pricing.html."
+      "a": "LinkNest is an application portal and URL governance platform (v4.0) with Spaces, full-width sections, rich-text read aloud, health/SSL/safety checks, LDAP/SAML/Passkeys/TOTP 2FA, space sync, MCP, and audit. Free forever self-hosted; optional CraniumIT cloud billed as an org annual fee. Live demo: https://linknest.198-251-72-41.nip.io/#/ — product: https://craniumit.com/linknest.html — pricing: https://craniumit.com/linknest-pricing.html."
     },
     {
       "q": "What is Mercury Mail Server for?",
@@ -71,7 +71,7 @@
     },
     {
       "q": "Does SSL Forge have a public pricing page?",
-      "a": "No. See https://craniumit.com/ssl-forge.html and email info@craniumit.com for licensing."
+      "a": "No. See https://craniumit.com/ssl-forge.html and email info@craniumit.com for licensing. Live demo: https://ssl-forge.198-251-72-41.nip.io/."
     },
     {
       "q": "How do I request a quote?",

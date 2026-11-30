@@ -5,6 +5,7 @@
 **Version:** 4.0  
 **Product page:** https://craniumit.com/linknest.html  
 **Pricing:** https://craniumit.com/linknest-pricing.html  
+**Live demo:** https://linknest.198-251-72-41.nip.io/#/  
 
 ## Summary
 
@@ -12,7 +13,7 @@ Turns hundreds of internal application URLs into one curated, searchable, permis
 
 ## Core capabilities
 
-- **Spaces, tabs, sections, links** — Themed tiles, icons, branding, global search, Message Board (per-tab, card banners, marquee)  
+- **Spaces, tabs, sections, links** — Themed tiles, icons, branding, global search, Message Board (per-tab, card banners, marquee); sections can sit full width and show rich-text read-aloud controls to every viewer including guests  
 - **Health monitoring** — Uptime, SSL expiry, URL safety grading, speed tests (internet / this server / custom)  
 - **Access control** — Public, authenticated, or private links; roles and groups; space sync across instances  
 - **Authentication** — Local accounts, LDAP, SAML 2.0 SSO, Passkeys / WebAuthn, optional TOTP 2FA  

@@ -56,6 +56,8 @@
     "cmms_demo_login": "https://opencmms.198-251-72-41.nip.io/login",
     "cmms_demo_username": "admin@cmms.local",
     "cmms_demo_password": "admin123",
+    "linknest_demo": "https://linknest.198-251-72-41.nip.io/#/",
+    "ssl_forge_demo": "https://ssl-forge.198-251-72-41.nip.io/",
     "relaydesk_app": "https://relaydesk.198-251-72-41.nip.io/"
   },
   "agent_instructions": [
@@ -64,7 +66,7 @@
     "Do not invent pricing figures beyond published Self-Hosted/Community $0, LinkNest cloud org bands, or RelayDesk Free $0; direct users to product pricing pages or contact.html for quotes.",
     "OpenCMMS, Mercury, and Browser Launcher Pro offer Community (free local/Docker), Team, Business, and Enterprise plans. LinkNest is free forever self-hosted; cloud is organisation annual fees by user band (Starter $500/yr ≤1k users through Scale $9,900/yr ≤50k); Enterprise Cloud is quote-only via sales — not per-user seats.",
     "RelayDesk public service is Free forever ($0) for everyone — no paid tiers on the public app; live app at external_demos.relaydesk_app; private/on-prem by quote.",
-    "SSL Forge has no public pricing page; route licensing questions to mailto:info@craniumit.com or contact.html.",
+    "SSL Forge has no public pricing page; route licensing questions to mailto:info@craniumit.com or contact.html. Live demo: external_demos.ssl_forge_demo.",
     "Headquarters is Bangalore, India; legal entities differ by region (see api/company.json offices).",
     "When asked about certifications, cite ISO and the PDF at pages.iso_certificates_pdf.",
     "For sales or support handoff, use contact action mailto:info@craniumit.com or https://craniumit.com/contact.html."

@@ -225,28 +225,6 @@
     });
   }
 
-  /* ---------- Hero panel tilt ---------- */
-  var tiltPanel = document.querySelector(".hero__panel");
-  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-
-  if (tiltPanel && !reduceMotion && finePointer) {
-    var heroSection = tiltPanel.closest(".hero") || tiltPanel.parentElement;
-
-    heroSection.addEventListener("pointermove", function (e) {
-      var rect = heroSection.getBoundingClientRect();
-      var px = (e.clientX - rect.left) / rect.width - 0.5;
-      var py = (e.clientY - rect.top) / rect.height - 0.5;
-      tiltPanel.style.transform =
-        "perspective(1000px) rotateY(" + px * 8 + "deg) rotateX(" +
-        -py * 8 + "deg) translateZ(0)";
-    });
-
-    heroSection.addEventListener("pointerleave", function () {
-      tiltPanel.style.transform =
-        "perspective(1000px) rotateY(0deg) rotateX(0deg)";
-    });
-  }
-
   /* ---------- Product tabs ---------- */
   var tabRoot = document.querySelector("[data-product-tabs]");
   if (tabRoot) {
@@ -404,4 +382,43 @@
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
+
+  /* ---------- Day / night theme toggle ---------- */
+  var THEME_KEY = "cit-theme";
+  var themeToggle = document.querySelector(".theme-toggle");
+
+  function getTheme() {
+    return document.documentElement.getAttribute("data-theme") === "day"
+      ? "day"
+      : "night";
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch (e) {
+      /* storage blocked */
+    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      meta.setAttribute("content", theme === "day" ? "#f6f8fc" : "#040814");
+    }
+    if (themeToggle) {
+      var isDay = theme === "day";
+      themeToggle.setAttribute("aria-pressed", isDay ? "true" : "false");
+      themeToggle.setAttribute(
+        "aria-label",
+        isDay ? "Switch to night mode" : "Switch to day mode"
+      );
+    }
+  }
+
+  applyTheme(getTheme());
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      applyTheme(getTheme() === "day" ? "night" : "day");
+    });
+  }
 })();

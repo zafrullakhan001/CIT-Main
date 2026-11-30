@@ -24,7 +24,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <script src="js/theme-init.js?v=2"></script>
+  <link rel="stylesheet" href="css/styles.css?v=9" />
+  <link rel="stylesheet" href="css/hero-stage.css?v=9" />
+  <link rel="stylesheet" href="css/cta-crew.css?v=1" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png" />
   <script type="application/ld+json">
@@ -102,7 +105,7 @@
             "name": "How do I engage with CraniumIT?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use our contact form or email info@craniumit.com. For products, visit individual product or pricing pages; the OpenCMMS live demo is at https://opencmms.198-251-72-41.nip.io/login."
+              "text": "Use our contact form or email info@craniumit.com. For products, visit individual product or pricing pages; try the OpenCMMS live demo at https://opencmms.198-251-72-41.nip.io/login, the LinkNest live demo at https://linknest.198-251-72-41.nip.io/#/, or the SSL Forge live demo at https://ssl-forge.198-251-72-41.nip.io/."
             }
           }
         ]
@@ -242,7 +245,7 @@
                   <span class="mega__arrow" aria-hidden="true">&rarr;</span>
                 </div>
                 <span class="mega__desc">Enterprise application portal &amp; URL governance</span>
-                <span class="mega__meta"><a href="linknest-pricing.html">Pricing</a></span>
+                <span class="mega__meta"><a href="linknest-pricing.html">Pricing</a><a href="https://linknest.198-251-72-41.nip.io/#/" target="_blank" rel="noopener noreferrer">Live Demo</a></span>
               </div>
             </div>
             <div class="mega__card">
@@ -281,7 +284,7 @@
                   <span class="mega__arrow" aria-hidden="true">&rarr;</span>
                 </div>
                 <span class="mega__desc">Browser-first SSL / PKI certificate toolkit</span>
-                <span class="mega__meta"><a href="contact.html?product=ssl-forge">Request Demo</a></span>
+                <span class="mega__meta"><a href="https://ssl-forge.198-251-72-41.nip.io/" target="_blank" rel="noopener noreferrer">Live Demo</a></span>
               </div>
             </div>
             <div class="mega__card">
@@ -319,6 +322,12 @@
       <a href="contact.html" class="nav__link">Contact</a>
     </nav>
     <div class="header__cta">
+      <button type="button" class="motion-toggle" aria-pressed="true" aria-label="Turn off hero animation" title="Hero animation">
+        <span class="motion-toggle__icon" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Switch to day mode">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+      </button>
       <a href="contact.html" class="btn btn--accent btn--sm">Contact Us</a>
       <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
     </div>
@@ -327,53 +336,197 @@
 
   <main id="main-content">
 
-    <section class="hero hero--home">
+    <section class="hero hero--home" data-hero-stage style="--hx: 72%; --hy: 28%;">
       <span class="hero__blob hero__blob--1" aria-hidden="true"></span>
       <span class="hero__blob hero__blob--2" aria-hidden="true"></span>
+      <div class="hero__spotlight" aria-hidden="true"></div>
+      <canvas class="hero__star-globe" aria-hidden="true"></canvas>
       <div class="container hero__grid">
         <div class="hero__content">
           <p class="hero__brand">CraniumIT</p>
-          <h1>Edifies technology for operations that cannot go dark.</h1>
-          <p class="hero__lead">
-            Cybersecurity, infrastructure and enterprise software — from an ISO-certified partner with teams in India, UAE and the USA — built for hospitals, enterprises and regulated environments.
-          </p>
-          <div class="hero__actions">
-            <a href="contact.html" class="btn btn--accent">Talk to an expert</a>
-            <a href="products.html" class="btn btn--ghost">Browse products</a>
+          <h1><span class="hero__edify" title="Edifies — to enlighten">Edifies</span> technology for operations that cannot go dark.</h1>
+
+          <div class="hero-stage" data-hero-slides tabindex="0">
+            <div class="hero-stage__track" aria-live="polite">
+              <div class="hero-stage__slide is-active" data-slide="0" role="group" aria-roledescription="slide" aria-label="1 of 3: Mission">
+                <p class="hero__lead">
+                  Cybersecurity, infrastructure and enterprise software — from an ISO-certified partner with teams in India, UAE and the USA — built for hospitals, enterprises and regulated environments.
+                </p>
+                <div class="hero__actions">
+                  <a href="contact.html" class="btn btn--accent">Talk to an expert</a>
+                  <a href="products.html" class="btn btn--ghost">Browse products</a>
+                </div>
+              </div>
+
+              <div class="hero-stage__slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="2 of 3: Organisation" hidden>
+                <p class="hero-stage__eyebrow">Organisation</p>
+                <p class="hero__lead">
+                  ISO-certified partner headquartered in Bangalore, with delivery teams in Dubai and California — twenty-plus years protecting hospitals, enterprises and regulated environments.
+                </p>
+                <div class="hero__actions">
+                  <a href="about.html" class="btn btn--accent">About CraniumIT</a>
+                  <a href="contact.html" class="btn btn--ghost">Talk to an expert</a>
+                </div>
+              </div>
+
+              <div class="hero-stage__slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="3 of 3: Products" hidden>
+                <p class="hero-stage__eyebrow">Products</p>
+                <p class="hero__lead">
+                  Self-hosted and air-gap friendly tools for healthcare, enterprises, developers and security teams — built and supported by CraniumIT.
+                </p>
+                <ul class="hero-stage__products">
+                  <li><a href="cmms.html">OpenCMMS</a> — AI-powered maintenance for healthcare</li>
+                  <li><a href="linknest.html">LinkNest</a> — one front door for every internal URL</li>
+                  <li><a href="mercury.html">Mercury</a> — private email on one PC</li>
+                  <li><a href="browser-launcher.html">Browser Launcher Pro</a> — every browser, one panel</li>
+                  <li><a href="ssl-forge.html">SSL Forge</a> — certificate workflows in-browser</li>
+                  <li><a href="relaydesk.html">RelayDesk</a> — free encrypted screen sharing</li>
+                </ul>
+                <div class="hero__actions">
+                  <a href="products.html" class="btn btn--accent">Browse products</a>
+                  <a href="contact.html" class="btn btn--ghost">Talk to an expert</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-stage__controls">
+              <button type="button" class="hero-stage__nav" data-hero-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <div class="hero-stage__dots" role="tablist" aria-label="Hero slides">
+                <button type="button" class="hero-stage__dot is-active" role="tab" aria-selected="true" aria-label="Mission" data-hero-goto="0"></button>
+                <button type="button" class="hero-stage__dot" role="tab" aria-selected="false" aria-label="Organisation" data-hero-goto="1"></button>
+                <button type="button" class="hero-stage__dot" role="tab" aria-selected="false" aria-label="Products" data-hero-goto="2"></button>
+              </div>
+              <button type="button" class="hero-stage__nav" data-hero-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
           </div>
         </div>
-        <div class="hero__visual" aria-label="Security posture overview">
-          <div class="hero__panel">
-            <h4>Live security posture</h4>
-            <div class="shield-row">
-              <span class="icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </span>
-              <div>
-                <div class="t">Threat Detection</div>
-                <div class="s">Real-time monitoring</div>
+
+        <div class="hero__visual" aria-live="polite">
+          <div class="hero-stage__panels" data-hero-panels>
+            <div class="hero__panel is-active" data-panel="0" aria-label="Security posture overview">
+              <h4>Live security posture</h4>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </span>
+                <div>
+                  <div class="t">Threat Detection</div>
+                  <div class="s">Real-time monitoring</div>
+                </div>
+                <span class="ok">Active</span>
               </div>
-              <span class="ok">Active</span>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6h-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/></svg>
+                </span>
+                <div>
+                  <div class="t">Infrastructure Health</div>
+                  <div class="s">Uptime &amp; performance</div>
+                </div>
+                <span class="ok">Stable</span>
+              </div>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 1-5 5 1.5 7L12 18l-6.5 4L7 15l-5-5 7-1z"/></svg>
+                </span>
+                <div>
+                  <div class="t">Compliance Readiness</div>
+                  <div class="s">Governance &amp; risk</div>
+                </div>
+                <span class="ok">Verified</span>
+              </div>
             </div>
-            <div class="shield-row">
-              <span class="icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6h-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/></svg>
-              </span>
-              <div>
-                <div class="t">Infrastructure Health</div>
-                <div class="s">Uptime &amp; performance</div>
+
+            <div class="hero__panel" data-panel="1" aria-label="Organisation facts" hidden>
+              <h4>Global footprint</h4>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <div class="t">ISO Certified</div>
+                  <div class="s">Governance &amp; delivery</div>
+                </div>
+                <span class="ok">Verified</span>
               </div>
-              <span class="ok">Stable</span>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="t">Bangalore HQ</div>
+                  <div class="s">47 Nandidurga Road</div>
+                </div>
+                <span class="ok">India</span>
+              </div>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20"/><path d="M12 2a15 15 0 0 0 0 20"/></svg>
+                </span>
+                <div>
+                  <div class="t">Dubai · California</div>
+                  <div class="s">UAE &amp; USA offices</div>
+                </div>
+                <span class="ok">3 regions</span>
+              </div>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <div>
+                  <div class="t">20+ years</div>
+                  <div class="s">Field-proven delivery</div>
+                </div>
+                <span class="ok">Active</span>
+              </div>
             </div>
-            <div class="shield-row">
-              <span class="icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 1-5 5 1.5 7L12 18l-6.5 4L7 15l-5-5 7-1z"/></svg>
-              </span>
-              <div>
-                <div class="t">Compliance Readiness</div>
-                <div class="s">Governance &amp; risk</div>
+
+            <div class="hero__panel" data-panel="2" aria-label="Product lineup" hidden>
+              <h4>Enterprise software</h4>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+                </span>
+                <div>
+                  <div class="t">OpenCMMS</div>
+                  <div class="s">Healthcare maintenance</div>
+                </div>
+                <span class="ok"><a href="cmms.html">View</a></span>
               </div>
-              <span class="ok">Verified</span>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                </span>
+                <div>
+                  <div class="t">LinkNest</div>
+                  <div class="s">Internal app portal</div>
+                </div>
+                <span class="ok"><a href="linknest.html">View</a></span>
+              </div>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H4z"/><path d="M22 18H2"/><path d="M8 8h8"/><path d="M8 12h5"/></svg>
+                </span>
+                <div>
+                  <div class="t">Mercury · SSL Forge</div>
+                  <div class="s">Mail &amp; certificates</div>
+                </div>
+                <span class="ok"><a href="products.html">All</a></span>
+              </div>
+              <div class="shield-row">
+                <span class="icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                </span>
+                <div>
+                  <div class="t">Browser · RelayDesk</div>
+                  <div class="s">Ops &amp; screen share</div>
+                </div>
+                <span class="ok"><a href="products.html">All</a></span>
+              </div>
             </div>
           </div>
         </div>
@@ -571,6 +724,7 @@
                 <div class="page-hero__actions">
                   <a href="linknest.html" class="btn btn--accent">Product overview</a>
                   <a href="linknest-pricing.html" class="btn btn--ghost">Pricing</a>
+                  <a href="https://linknest.198-251-72-41.nip.io/#/" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Live demo</a>
                 </div>
               </div>
               <div>
@@ -639,6 +793,7 @@
                 </p>
                 <div class="page-hero__actions">
                   <a href="ssl-forge.html" class="btn btn--accent">Product overview</a>
+                  <a href="https://ssl-forge.198-251-72-41.nip.io/" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Live demo</a>
                   <a href="contact.html" class="btn btn--ghost">Request licensing</a>
                 </div>
               </div>
@@ -940,8 +1095,12 @@
             <p>
               Use our <a href="contact.html">contact form</a> or email
               <a href="mailto:info@craniumit.com">info@craniumit.com</a>. For products, visit individual product or pricing pages;
-              the OpenCMMS live demo is at
-              <a href="https://opencmms.198-251-72-41.nip.io/login" target="_blank" rel="noopener noreferrer">cmms demo login</a>.
+              try the OpenCMMS live demo at
+              <a href="https://opencmms.198-251-72-41.nip.io/login" target="_blank" rel="noopener noreferrer">cmms demo login</a>,
+              the LinkNest live demo at
+              <a href="https://linknest.198-251-72-41.nip.io/#/" target="_blank" rel="noopener noreferrer">linknest demo</a>,
+              or the SSL Forge live demo at
+              <a href="https://ssl-forge.198-251-72-41.nip.io/" target="_blank" rel="noopener noreferrer">ssl forge demo</a>.
             </p>
           </details>
         </div>
@@ -950,10 +1109,15 @@
 
     <section class="section section--soft">
       <div class="container">
-        <div class="cta cta--photo reveal">
-          <h2>Let's build the future together</h2>
-          <p>Schedule a call with our experts — services, products, or both.</p>
-          <a href="contact.html" class="btn btn--accent">Schedule a Call</a>
+        <div class="cta cta--photo cta--crew reveal">
+          <figure class="cta-crew">
+            <img src="assets/img/cta/build-crew.svg?v=2" alt="Three teammates launch a paper rocket. One holds up a coffee-stained napkin and says it is the spec. The pilot answers that the rocket is a napkin too. A duck in sunglasses rides in the window, and the person pushing has lost a shoe." width="720" height="560" />
+          </figure>
+          <div class="cta-crew__copy">
+            <h2>Let's build the future together</h2>
+            <p>Schedule a call with our experts — services, products, or both.</p>
+            <a href="contact.html" class="btn btn--accent">Schedule a Call</a>
+          </div>
         </div>
       </div>
     </section>
@@ -1023,6 +1187,7 @@
   </div>
 </footer>
 <button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
-<script src="js/script.js?v=20261129"></script>
+<script src="js/script.js?v=20261130"></script>
+<script src="js/hero-stage.js?v=9"></script>
 </body>
 </html>

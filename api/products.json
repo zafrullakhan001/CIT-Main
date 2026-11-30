@@ -48,10 +48,12 @@
       "urls": {
         "product": "https://craniumit.com/linknest.html",
         "pricing": "https://craniumit.com/linknest-pricing.html",
-        "markdown": "https://craniumit.com/llms/linknest.md"
+        "markdown": "https://craniumit.com/llms/linknest.md",
+        "demo": "https://linknest.198-251-72-41.nip.io/#/"
       },
       "features": [
         "Spaces, tabs, sections, and links",
+        "Full-width sections and rich-text read aloud for all viewers",
         "Uptime, SSL monitoring, and speed tests",
         "URL safety grading",
         "LDAP, SAML 2.0, Passkeys, and TOTP 2FA",
@@ -126,7 +128,8 @@
       "urls": {
         "product": "https://craniumit.com/ssl-forge.html",
         "pricing": null,
-        "markdown": "https://craniumit.com/llms/ssl-forge.md"
+        "markdown": "https://craniumit.com/llms/ssl-forge.md",
+        "demo": "https://ssl-forge.198-251-72-41.nip.io/"
       },
       "features": [
         "CSR and key generation in browser",
