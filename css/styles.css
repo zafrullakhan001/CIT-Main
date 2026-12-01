@@ -44,10 +44,9 @@
   --shadow-lg: 0 20px 48px rgba(4, 8, 20, 0.1);
 
   --maxw: 1180px;
-  --font-body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
-  --font-display: "Space Grotesk", var(--font-body);
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
-    Consolas, monospace;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Bakbak One", "Inter", sans-serif;
+  --font-mono: var(--font-body);
   --font: var(--font-body);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
@@ -113,9 +112,9 @@ h3,
 h4 {
   font-family: var(--font-display);
   color: var(--ink-900);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0;
+  font-weight: 400;
 }
 
 h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
@@ -148,9 +147,9 @@ p { color: var(--ink-500); }
 
 .eyebrow {
   display: inline-block;
-  font-family: var(--font-display);
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--brand-500);
@@ -277,6 +276,64 @@ p { color: var(--ink-500); }
 }
 
 .logo__text span { color: var(--accent-400); }
+
+/* Wordmark: Cranium in off-white, IT and the tagline in the logo cyan */
+.logo__lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo__badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.logo__emblem {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.logo__words {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  line-height: 1;
+}
+
+.logo__name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.28rem;
+  letter-spacing: 0;
+  color: #fcf5f9;
+}
+
+.logo__it {
+  color: #31b3cd;
+}
+
+.logo__tag {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 0.52rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #31b3cd;
+  padding-left: 0.04em;
+}
+
+.header .logo__name { font-size: 1.38rem; }
+.footer .logo__name { font-size: 1.22rem; }
+.footer .logo__badge { width: 38px; height: 38px; }
+.footer .logo__emblem { width: 28px; height: 28px; }
 
 .nav {
   display: flex;
@@ -1036,6 +1093,7 @@ button.nav__link {
 
 .footer h4 {
   color: var(--white);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   margin-bottom: 18px;
   letter-spacing: 0.01em;
@@ -1683,6 +1741,10 @@ button.nav__link {
   .header .logo__img { height: 42px; }
   .footer .logo__img { height: 38px; }
   .logo__img { height: 34px; }
+  .header .logo__name { font-size: 1.12rem; }
+  .header .logo__tag { letter-spacing: 0.1em; font-size: 0.42rem; }
+  .header .logo__badge { width: 34px; height: 34px; }
+  .header .logo__emblem { width: 26px; height: 26px; }
 }
 
 /* ---------- Photo backgrounds ---------- */
@@ -1740,7 +1802,7 @@ button.nav__link {
 }
 
 .demo-login code {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.9em;
   padding: 0.12em 0.4em;
   border-radius: 4px;
@@ -1758,12 +1820,12 @@ button.nav__link {
 }
 
 .at-a-glance code {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.88em;
 }
 
 .faq code {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.9em;
   padding: 0.1em 0.35em;
   border-radius: 4px;
@@ -2144,7 +2206,7 @@ a.team-card__photo:focus-visible {
   padding: 18px 0;
   cursor: pointer;
   list-style: none;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 600;
   color: var(--ink-900);
 }
@@ -3808,7 +3870,7 @@ pre code {
 .spec-table thead th,
 .compare-table thead th {
   background: var(--bg-soft);
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--ink-900);
 }
 
@@ -3951,7 +4013,7 @@ pre code {
    ========================================================================== */
 
 h1, h2, h3, h4 {
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
 }
 
 h1 { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.05; }
@@ -4366,18 +4428,34 @@ a.mega__card {
 
 .hero__brand {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
-  letter-spacing: 0.14em;
+  font-weight: 400;
+  font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+  letter-spacing: 0;
+  text-transform: none;
+  color: #fcf5f9;
+  margin-bottom: 8px;
+  line-height: 1;
+  text-shadow: none;
+}
+
+.hero__brand .logo__it {
+  color: #31b3cd;
+}
+
+.hero__brand-tag {
+  display: block;
+  margin: 10px 0 18px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(0.72rem, 1.1vw, 0.92rem);
+  letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: #35e6bb;
-  margin-bottom: 20px;
-  text-shadow: 0 0 40px rgba(0, 212, 160, 0.35);
+  color: #31b3cd;
 }
 
 .hero--home h1 {
   max-width: 12ch;
-  font-weight: 700;
+  font-weight: 400;
   text-wrap: balance;
 }
 
@@ -4593,7 +4671,7 @@ a.mega__card {
 
 .faq summary {
   cursor: pointer;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 600;
   color: var(--ink-900);
   padding: 14px 0;
@@ -5275,7 +5353,7 @@ a.mega__card {
 }
 
 .hero__brand {
-  animation: brand-glow 4.5s ease-in-out infinite;
+  animation: none;
 }
 
 .shield-row .ok {
@@ -5391,9 +5469,22 @@ html[data-theme="day"] .logo {
   color: var(--ink-900);
 }
 
-html[data-theme="day"] .header .logo__img,
-html[data-theme="day"] .footer .logo__img {
-  filter: brightness(0) saturate(100%);
+html[data-theme="day"] .header .logo__name,
+html[data-theme="day"] .footer .logo__name {
+  color: #0c1526;
+}
+
+html[data-theme="day"] .header .logo__badge,
+html[data-theme="day"] .footer .logo__badge {
+  background: transparent;
+  width: auto;
+  height: auto;
+}
+
+html[data-theme="day"] .header .logo__emblem,
+html[data-theme="day"] .footer .logo__emblem {
+  width: 40px;
+  height: 40px;
 }
 
 html[data-theme="day"] .nav__link {
@@ -5652,8 +5743,15 @@ html[data-theme="day"] .stat__num {
 }
 
 html[data-theme="day"] .hero__brand {
-  color: #067a5c;
+  color: #0c1526;
   text-shadow: none;
+}
+
+html[data-theme="day"] .hero__brand .logo__it,
+html[data-theme="day"] .hero__brand-tag,
+html[data-theme="day"] .logo__it,
+html[data-theme="day"] .logo__tag {
+  color: #0f7490;
 }
 
 html[data-theme="day"] .hero__lead,
