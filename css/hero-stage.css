@@ -137,18 +137,18 @@ html[data-theme="day"] .motion-toggle:hover {
 
 .hero-stage__track {
   position: relative;
-  min-height: 16.5rem;
+  min-height: 33rem;
 }
 
 .hero-stage__slide {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateY(10px);
+  transform: translateY(18px);
   transition:
-    opacity 0.45s var(--ease),
-    transform 0.45s var(--ease),
-    visibility 0s linear 0.45s;
+    opacity 1.6s var(--ease),
+    transform 1.6s var(--ease),
+    visibility 0s linear 1.6s;
 }
 
 .hero-stage__slide.is-active {
@@ -157,8 +157,8 @@ html[data-theme="day"] .motion-toggle:hover {
   pointer-events: auto;
   transform: translateY(0);
   transition:
-    opacity 0.45s var(--ease),
-    transform 0.45s var(--ease),
+    opacity 1.6s var(--ease),
+    transform 1.6s var(--ease),
     visibility 0s linear 0s;
 }
 
@@ -183,7 +183,11 @@ html[data-theme="day"] .motion-toggle:hover {
 }
 
 .hero-stage__slide .hero__lead {
-  margin-top: 0;
+  margin-top: 20px;
+}
+
+.hero-stage__slide h1 + .hero__actions {
+  margin-top: 30px;
 }
 
 .hero-stage__products {
@@ -316,9 +320,9 @@ html[data-theme="day"] .motion-toggle:hover {
 .hero-stage__panels .hero__panel {
   width: 100%;
   transition:
-    opacity 0.45s var(--ease),
-    transform 0.45s var(--ease),
-    visibility 0s linear 0.45s;
+    opacity 1.6s var(--ease),
+    transform 1.6s var(--ease),
+    visibility 0s linear 1.6s;
 }
 
 .hero-stage__panels .hero__panel:not(.is-active) {
@@ -337,8 +341,8 @@ html[data-theme="day"] .motion-toggle:hover {
   pointer-events: auto;
   transform: none;
   transition:
-    opacity 0.45s var(--ease),
-    transform 0.45s var(--ease),
+    opacity 1.6s var(--ease),
+    transform 1.6s var(--ease),
     visibility 0s linear 0s;
 }
 

@@ -20,7 +20,7 @@
   var index = 0;
   var timer = null;
   var paused = false;
-  var AUTOPLAY_MS = 7000;
+  var AUTOPLAY_MS = 12000;
 
   function setSlide(next) {
     if (!total) return;
@@ -29,15 +29,25 @@
     slides.forEach(function (slide, i) {
       var on = i === index;
       slide.classList.toggle("is-active", on);
-      if (on) slide.removeAttribute("hidden");
-      else slide.setAttribute("hidden", "");
+      if (on) {
+        slide.removeAttribute("hidden");
+        slide.removeAttribute("aria-hidden");
+      } else {
+        slide.setAttribute("hidden", "");
+        slide.setAttribute("aria-hidden", "true");
+      }
     });
 
     panels.forEach(function (panel, i) {
-      var on = i === index;
+      var on = panels.length > 0 && i === index % panels.length;
       panel.classList.toggle("is-active", on);
-      if (on) panel.removeAttribute("hidden");
-      else panel.setAttribute("hidden", "");
+      if (on) {
+        panel.removeAttribute("hidden");
+        panel.removeAttribute("aria-hidden");
+      } else {
+        panel.setAttribute("hidden", "");
+        panel.setAttribute("aria-hidden", "true");
+      }
     });
 
     dots.forEach(function (dot, i) {

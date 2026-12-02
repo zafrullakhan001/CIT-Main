@@ -3600,9 +3600,9 @@ pre code {
 }
 
 .mega__title {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.95rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--white);
 }
 
@@ -4274,11 +4274,11 @@ a.mega__card {
 .mega .mega__title,
 .mega__title {
   display: inline-block;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.97rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.25;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
   color: #ffffff;
   margin: 0;
 }
@@ -4454,7 +4454,7 @@ a.mega__card {
 }
 
 .hero--home h1 {
-  max-width: 12ch;
+  max-width: 18ch;
   font-weight: 400;
   text-wrap: balance;
 }
